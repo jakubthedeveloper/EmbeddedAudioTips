@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The same hum with three firmwares</title>
+<desc id="description">Bars of measured level in dBFS. 689 Hz: no fix -42.3, busy tasks -57.5, final -82.1. 100 Hz: -46.5, -87.8, -57.3. All noise together: -37.9, -50.2, -48.8.</desc>
+<rect width="900" height="480" rx="12" fill="#fbf7ec"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">The same hum with three firmwares</text>
+<text x="24" y="58" font-size="13" font-weight="400" text-anchor="start" fill="#6d6558">Measured at the box output through a mixer, VOLUME full, one series of recordings</text>
+<path d="M70,329.286L870,329.286" stroke="#ddd5c3" stroke-width="1"/>
+<text x="61" y="333.286" font-size="12" font-weight="400" text-anchor="end" fill="#6d6558">−90</text>
+<path d="M70,257.857L870,257.857" stroke="#ddd5c3" stroke-width="1"/>
+<text x="61" y="261.857" font-size="12" font-weight="400" text-anchor="end" fill="#6d6558">−70</text>
+<path d="M70,186.429L870,186.429" stroke="#ddd5c3" stroke-width="1"/>
+<text x="61" y="190.429" font-size="12" font-weight="400" text-anchor="end" fill="#6d6558">−50</text>
+<path d="M70,115L870,115" stroke="#ddd5c3" stroke-width="1"/>
+<text x="61" y="119" font-size="12" font-weight="400" text-anchor="end" fill="#6d6558">−30</text>
+<text x="70" y="101" font-size="12" font-weight="400" text-anchor="start" fill="#6d6558">Level in dBFS (a lower bar is quieter)</text>
+<path d="M114.667,365V162.929q0,-4 4,-4H154.667q4,0 4,4V365Z" fill="#8a1c3b"/>
+<text x="136.667" y="150.929" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−42.3</text>
+<path d="M181.333,365V217.214q0,-4 4,-4H221.333q4,0 4,4V365Z" fill="#1c5d99"/>
+<text x="203.333" y="205.214" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−57.5</text>
+<path d="M248,365V305.071q0,-4 4,-4H288q4,0 4,4V365Z" fill="#b5450b"/>
+<text x="270" y="293.071" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−82.1</text>
+<text x="203.333" y="435" font-size="14" font-weight="600" text-anchor="middle" fill="#2b2620">689 Hz: the audio blocks</text>
+<path d="M381.333,365V177.929q0,-4 4,-4H421.333q4,0 4,4V365Z" fill="#8a1c3b"/>
+<text x="403.333" y="165.929" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−46.5</text>
+<path d="M448,365V325.429q0,-4 4,-4H488q4,0 4,4V365Z" fill="#1c5d99"/>
+<text x="470" y="313.429" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−87.8</text>
+<path d="M514.667,365V216.5q0,-4 4,-4H554.667q4,0 4,4V365Z" fill="#b5450b"/>
+<text x="536.667" y="204.5" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−57.3</text>
+<text x="470" y="435" font-size="14" font-weight="600" text-anchor="middle" fill="#2b2620">100 Hz: probably the knob scan</text>
+<path d="M648,365V147.214q0,-4 4,-4H688q4,0 4,4V365Z" fill="#8a1c3b"/>
+<text x="670" y="135.214" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−37.9</text>
+<path d="M714.667,365V191.143q0,-4 4,-4H754.667q4,0 4,4V365Z" fill="#1c5d99"/>
+<text x="736.667" y="179.143" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−50.2</text>
+<path d="M781.333,365V186.143q0,-4 4,-4H821.333q4,0 4,4V365Z" fill="#b5450b"/>
+<text x="803.333" y="174.143" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−48.8</text>
+<text x="736.667" y="435" font-size="14" font-weight="600" text-anchor="middle" fill="#2b2620">all noise together</text>
+<path d="M70,365L870,365" stroke="#6d6558" stroke-width="1"/>
+<text x="136.667" y="384" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">no fix</text>
+<text x="203.333" y="384" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">trial:</text>
+<text x="203.333" y="399.6" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">busy tasks</text>
+<text x="270" y="384" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">final:</text>
+<text x="270" y="399.6" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">idle callback</text>
+<text x="403.333" y="384" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">no fix</text>
+<text x="470" y="384" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">trial:</text>
+<text x="470" y="399.6" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">busy tasks</text>
+<text x="536.667" y="384" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">final:</text>
+<text x="536.667" y="399.6" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">idle callback</text>
+<text x="670" y="384" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">no fix</text>
+<text x="736.667" y="384" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">trial:</text>
+<text x="736.667" y="399.6" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">busy tasks</text>
+<text x="803.333" y="384" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">final:</text>
+<text x="803.333" y="399.6" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">idle callback</text>
+</svg>

@@ -1,0 +1,44 @@
+# Embedded Audio Tips
+
+Problems I ran into while building instruments and effects on the ESP32 and other microcontrollers: what I heard, what I tried, what turned out to be wrong, and what finally worked.
+
+It sits where three things meet: **code**, **electronics** and **music**. A hum can come from a `while` loop. A drum hit can be lost in a resistor. A good delay time is chosen by ear.
+
+You don't need to know all three. Every page starts with what you hear or see, explains the idea in plain words, and leaves the details for the end.
+
+## Contents
+
+### Clean sound
+
+- 01 [The hum that was my own code](tips/01-hum-from-my-own-code.md): a steady tone in the quiet parts came from the processor falling asleep between blocks of audio.
+- 02 [What is that hum? Read its pitch](tips/02-what-is-that-hum.md): how to get from the frequency of a noise to the part that makes it.
+- 03 [Unplug it until it goes quiet](tips/03-unplug-it-until-it-goes-quiet.md): how to find the source by removing one thing at a time, and how a test can mislead you.
+- 04 [Clicks at the edges of a sound](tips/04-clicks-at-the-edges.md): why sounds click when they start, stop or restart.
+- 05 [My box makes a noise when I switch it on](tips/05-noise-at-switch-on.md): the order in which to wake up the codec, the audio stream and the amplifier.
+
+More pages are planned.
+
+## The devices behind these pages
+
+| Device | What it is |
+|---|---|
+| [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) | Delay and reverb box for voice and melodica, with an analog dry path |
+| [RudeBox](https://github.com/jakubthedeveloper/RudeBox) | Drum synthesizer played from a pad |
+| [Samplotron](https://github.com/jakubthedeveloper/Samplotron) | Sampler with a keypad, MIDI and an SD card |
+| ESP32 Oscilloscope | Sound on a small color screen |
+
+## How sure is it?
+
+These are notes from real builds, not laboratory reports. The pages say what was **measured**, **heard** or **calculated**. Your board, power supply and cables may behave differently, so every page also says how to check it on your own bench.
+
+## Diagrams
+
+All diagrams are drawn by the Python scripts in [diagrams/](diagrams/). They need Python 3 and nothing else:
+
+```bash
+python3 diagrams/build.py
+```
+
+## Did it help?
+
+If one of these pages made your box quieter, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper).

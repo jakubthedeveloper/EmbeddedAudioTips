@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">A processor that naps draws its current in pulses</title>
+<desc id="description">An illustration of supply current over five audio blocks. Above, the core works, then sleeps until the next block, so the current drops once in every block. Below, the core stays awake while it waits, so the current is almost steady.</desc>
+<rect width="900" height="470" rx="12" fill="#fbf7ec"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">A processor that naps draws its current in pulses</text>
+<text x="24" y="58" font-size="13" font-weight="400" text-anchor="start" fill="#6d6558">Illustration of the idea, not a measurement</text>
+<text x="60" y="106" font-size="12" font-weight="400" text-anchor="start" fill="#6d6558">Supply current, core sleeps while it waits</text>
+<polyline points="60,209.2 60,141 188,141 188,209.2 220,209.2 220,141 348,141 348,209.2 380,209.2 380,141 508,141 508,209.2 540,209.2 540,141 668,141 668,209.2 700,209.2 700,141 828,141 828,209.2 860,209.2" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M60,225L860,225" stroke="#6d6558" stroke-width="1"/>
+<text x="60" y="244" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">0</text>
+<text x="220" y="244" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">1.45</text>
+<text x="380" y="244" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">2.90</text>
+<text x="540" y="244" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">4.35</text>
+<text x="700" y="244" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">5.80</text>
+<text x="860" y="244" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">7.26</text>
+<text x="124" y="132.6" font-size="13" font-weight="400" text-anchor="middle" fill="#2b2620">works</text>
+<text x="204" y="132.6" font-size="13" font-weight="400" text-anchor="middle" fill="#2b2620">sleeps</text>
+<text x="60" y="286" font-size="12" font-weight="400" text-anchor="start" fill="#6d6558">Supply current, core stays awake while it waits</text>
+<polyline points="60,327.3 60,321 188,321 188,327.3 220,327.3 220,321 348,321 348,327.3 380,327.3 380,321 508,321 508,327.3 540,327.3 540,321 668,321 668,327.3 700,327.3 700,321 828,321 828,327.3 860,327.3" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M60,405L860,405" stroke="#6d6558" stroke-width="1"/>
+<text x="60" y="424" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">0</text>
+<text x="220" y="424" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">1.45</text>
+<text x="380" y="424" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">2.90</text>
+<text x="540" y="424" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">4.35</text>
+<text x="700" y="424" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">5.80</text>
+<text x="860" y="424" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">7.26</text>
+<text x="860" y="445" font-size="12" font-weight="400" text-anchor="end" fill="#6d6558">time in milliseconds: one audio block every 1.45 ms</text>
+<text x="124" y="312.6" font-size="13" font-weight="400" text-anchor="middle" fill="#2b2620">works</text>
+<text x="204" y="312.6" font-size="13" font-weight="400" text-anchor="middle" fill="#2b2620">waits awake</text>
+</svg>
