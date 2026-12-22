@@ -1,7 +1,7 @@
 """Why sleep makes a tone: an illustration, not a measurement.
 
-One block is 64 frames at 44.1 kHz (1.45 ms) and a typical block took about 80 % of
-that before the fix, both from DubVoxBox tasks/D09-steady-cpu-load.md. The current was
+One block is 64 frames at 44.1 kHz (1.45 ms) and the slowest block of a half second usually
+took about 80 % of that before the fix, both from DubVoxBox tasks/D09-steady-cpu-load.md. The current was
 never measured, so its axis has no numbers.
 """
 
@@ -28,7 +28,7 @@ def draw():
         "sleeps until the next block, so the current drops once in every block. Below, the core "
         "stays awake while it waits, so the current is almost steady.",
     )
-    d.text(24, 58, "Illustration of the idea, not a measurement", size=13, color=SOFT)
+    d.text(24, 58, "Illustration of the idea, not a measurement", size=14, color=SOFT)
     ticks = {block * BLOCK_MS: f"{block * BLOCK_MS:.2f}" if block else "0" for block in range(BLOCKS + 1)}
     for top, label, low, waiting in (
         (120, "Supply current, core sleeps while it waits", 0.15, "sleeps"),
@@ -38,6 +38,6 @@ def draw():
         chart.y_axis({}, label)
         chart.curve(steps(low, 0.8), kind="analog")
         chart.x_axis(ticks, "time in milliseconds: one audio block every 1.45 ms" if top == 300 else "")
-        d.text(chart.x(WORK / 2 * BLOCK_MS), chart.y(0.88), "works", size=13, anchor="middle")
-        d.text(chart.x((1 + WORK) / 2 * BLOCK_MS), chart.y(0.88), waiting, size=13, anchor="middle")
+        d.text(chart.x(WORK / 2 * BLOCK_MS), chart.y(0.88), "works", size=14, anchor="middle")
+        d.text(chart.x((1 + WORK) / 2 * BLOCK_MS), chart.y(0.88), waiting, size=14, anchor="middle")
     return d

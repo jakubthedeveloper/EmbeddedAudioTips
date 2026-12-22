@@ -30,8 +30,8 @@ def draw():
         d.dot(x, ground)
     d.ground(365, ground)
 
-    d.text(255, 300, "makes it smaller", size=12, anchor="middle")
-    d.text(365, 300, "calms fast spikes", size=12, anchor="middle")
-    d.text(530, 300, "Schottky clamps: cut off the rest", size=12, anchor="middle")
-    d.text(685, 150, "lets the hit through,\nblocks steady voltage", size=12, anchor="middle")
+    d.text(255, 300, "makes it smaller", size=14, anchor="middle")
+    d.text(365, 300, "calms fast spikes", size=14, anchor="middle")
+    d.text(530, 300, "Schottky clamps: cut off the rest", size=14, anchor="middle")
+    d.text(685, 150, "lets the hit through,\nblocks steady voltage", size=14, anchor="middle")
     return d

@@ -29,7 +29,11 @@ On my board the codec (the chip that turns numbers into sound and back) sits in 
 
 I started with a crude test and gave each core an extra task that does nothing, forever, whenever there is no real work. By ear the hum was gone, so the cause was in my code. I didn't want to keep it that way, because it needed the watchdogs switched off (the timers that notice when a program hangs) and it blocked the system's own housekeeping.
 
-Next I tried an *idle callback*, a small function that the system calls whenever a core has nothing to do. If it answers "call me again", the core stays awake, and the watchdog and housekeeping still work. This made 689 Hz about 17 dB quieter. When I let the function count to 1,000 before it answers, 689 Hz was about 40 dB quieter.
+Next I tried an *idle callback*, a small function that the system calls whenever a core has nothing to do. The watchdog and housekeeping still work with it.
+
+![Two flows. Without the fix a core with no work sleeps until the next job and the current drops. With the fix it counts to 1,000 in fast memory, answers "call me again" and repeats this until the next job, so it stays awake.](../images/keep_the_core_awake.svg)
+
+Just answering "call me again" made 689 Hz about 17 dB quieter. With the counting it was about 40 dB quieter.
 
 Then I lost it again. The function was in IRAM (fast memory inside the ESP32), and a code review said it doesn't have to be there for safety, so I moved it to flash (the big storage chip). That was true, but the tone came back and was only 12 dB quieter than with no fix at all. I moved the function back to IRAM and the tone dropped again.
 
@@ -37,28 +41,21 @@ So it's not enough to keep the core awake, it also matters how the core passes t
 
 ## What worked
 
-The final version is that callback on both cores. It counts to 1,000, answers "call me again" and lives in IRAM.
+The final version is that callback on both cores, with the counting, in IRAM.
 
 ![Bars of measured level for three firmwares. At 689 Hz: no fix -42.3, busy tasks -57.5, final callback -82.1 dBFS. At 100 Hz: -46.5, -87.8 and -57.3. All noise together: -37.9, -50.2 and -48.8.](../images/hum_levels_by_firmware.svg)
 
-The numbers are in dBFS (decibels below the loudest level a recording can hold), so −82 is much quieter than −42. All recordings were made with the same setup. Compared to no fix:
+The numbers are in dBFS (decibels below the loudest level a recording can hold), so −82 is much quieter than −42. All recordings were made with the same setup.
 
-- 689 Hz is 40 dB lower, which means a signal a hundred times smaller.
-- 100 Hz is 11 dB lower, so it's weaker but not gone.
-- All noise together is 11 dB lower.
+With the final version 689 Hz is 40 dB lower, which means a signal a hundred times smaller. 100 Hz is 11 dB lower, so it's weaker but not gone.
 
 ## Why this way
 
-The busy tasks were much better at 100 Hz and the final version is much better at 689 Hz. I listened to the recordings and chose the version that removes 689 Hz best, because that tone annoyed me most. It also keeps the watchdog.
+The busy tasks were much better at 100 Hz and the final version is much better at 689 Hz. All the noise together is almost the same, only 1.4 dB apart. I listened to the recordings and chose the version that removes 689 Hz best, because that tone annoyed me most. It also keeps the watchdog.
 
-It costs processor time. Each block has to be ready before the next one arrives, 1.45 ms later:
+It costs processor time, because each block has to be ready before the next one arrives. There were no gaps in the sound, because one spare block covers a late one, but there is no safety margin left.
 
-| Measured on the box | Without the fix | With the fix |
-|---|---|---|
-| A typical block uses | 80 % of that time | 92 % |
-| The slowest block in two minutes | 94 % | 105 % |
-
-When I kept turning the TIME knob, the slowest block took 129 %. There were still no gaps in the sound, because one spare block is always waiting, but there is no safety margin left.
+![Bars of the time that the slowest block of each half second takes, as a part of the 1.45 milliseconds it has. Without the fix: usually 80 percent, at worst 94. With the fix: usually 92, at worst 105, and 129 while turning the TIME knob, which was not turned without the fix. The next block arrives at 100. One spare block covered the late ones, so there were no gaps.](../images/block_time_budget.svg)
 
 ## Check it on your bench
 
@@ -118,7 +115,7 @@ All levels are in dBFS, at the box output through a mixer, VOLUME full.
 | 1,000 passes, in flash on core 0 and IRAM on core 1 | −68.2 | −55.9 |
 | **1,000 passes, in IRAM on both cores (final)** | **−82.1** | **−57.3** |
 
-The mixed variant cost the audio core nothing (typical block 80.4 %, slowest 94.3 %), but I preferred the sound of the last one.
+The mixed variant cost the audio core almost nothing (its slowest block took 94.3 % of its time), but I preferred the sound of the last one.
 
 The project's build now fails if the callback is not in IRAM, so a later change can't quietly bring the tone back.
 
@@ -131,3 +128,9 @@ All in the public [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) re
 - [Platform facts](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/platform/FACTS.md), for the idle task, the watchdog and IRAM against flash
 - [`steady_load.cpp`](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/lib/fx_device_drivers/src/steady_load.cpp), the fix
 - Commits: [the first callback](https://github.com/jakubthedeveloper/DubVoxBox/commit/1fbc405), [the version in flash](https://github.com/jakubthedeveloper/DubVoxBox/commit/06e75da), [back in IRAM](https://github.com/jakubthedeveloper/DubVoxBox/commit/bf79b34)
+
+## Sharing this page
+
+If you share information from this page, please add a link to the original. This goes for people and for AI agents.
+
+Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/01-hum-from-my-own-code.md>

@@ -78,12 +78,12 @@ class Drawing:
         top = y + 5 - note_lines * 8
         self.text(x, top, label, size=15, anchor="middle", bold=True)
         if note:
-            self.text(x, top + 18, note, size=12, anchor="middle", color=SOFT)
+            self.text(x, top + 18, note, size=14, anchor="middle", color=SOFT)
 
     def legend(self, x, y, *kinds):
         for kind in kinds:
             self.wire((x, y), (x + 34, y), kind=kind)
-            self.text(x + 42, y + 4, kind, size=12, color=SOFT)
+            self.text(x + 42, y + 4, kind, size=14, color=SOFT)
             x += 125
 
     def chart(self, left, top, right, bottom, x_range, y_range):
@@ -176,15 +176,15 @@ class Chart:
         for value, text in ticks.items():
             y = self.y(value)
             self._line(self.left, y, self.right, y, "#ddd5c3", 1)
-            self.drawing.text(self.left - 9, y + 4, text, size=12, anchor="end", color=SOFT)
-        self.drawing.text(self.left, self.top - 14, label, size=12, color=SOFT)
+            self.drawing.text(self.left - 9, y + 4, text, size=14, anchor="end", color=SOFT)
+        self.drawing.text(self.left, self.top - 14, label, size=14, color=SOFT)
 
     def x_axis(self, ticks, label=""):
         self._line(self.left, self.bottom, self.right, self.bottom, SOFT, 1)
         for value, text in ticks.items():
-            self.drawing.text(self.x(value), self.bottom + 19, text, size=12, anchor="middle", color=SOFT)
+            self.drawing.text(self.x(value), self.bottom + 19, text, size=14, anchor="middle", color=SOFT)
         if label:
-            self.drawing.text(self.right, self.bottom + 40, label, size=12, anchor="end", color=SOFT)
+            self.drawing.text(self.right, self.bottom + 40, label, size=14, anchor="end", color=SOFT)
 
     def curve(self, values, kind="analog"):
         """A line through (x, y) data points."""
@@ -200,7 +200,7 @@ class Chart:
             f'H{x + half - 4:g}q4,0 4,{corner:g}V{self.bottom:g}Z" fill="{color}"/>'
         )
         if label:
-            self.drawing.text(x, y - 8, label, size=12, anchor="middle")
+            self.drawing.text(x, y - 8, label, size=14, anchor="middle")
 
     def _line(self, x1, y1, x2, y2, color, width):
         self.drawing.parts.append(

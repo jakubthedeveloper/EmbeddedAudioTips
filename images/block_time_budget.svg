@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">What the fix costs: the time each block takes</title>
+<desc id="description">Bars of the time that the slowest block of a half second takes, as a percentage of the 1.45 milliseconds it has. Without the fix: usually 80, at worst 94. With the fix: usually 92, at worst 105, and 129 while the TIME knob is turned. The limit is 100.</desc>
+<rect width="900" height="460" rx="12" fill="#fbf7ec"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">What the fix costs: the time each block takes</text>
+<text x="24" y="58" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">Measured on the box: the slowest block of each half second</text>
+<path d="M70,320L860,320" stroke="#ddd5c3" stroke-width="1"/>
+<text x="61" y="324" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">0 %</text>
+<path d="M70,245L860,245" stroke="#ddd5c3" stroke-width="1"/>
+<text x="61" y="249" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">50 %</text>
+<path d="M70,170L860,170" stroke="#ddd5c3" stroke-width="1"/>
+<text x="61" y="174" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">100 %</text>
+<text x="70" y="96" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">Part of the 1.45 ms that a block has</text>
+<path d="M134.758,320V204q0,-4 4,-4H192.758q4,0 4,4V320Z" fill="#8a1c3b"/>
+<text x="165.758" y="260" font-size="15" font-weight="600" text-anchor="middle" fill="#fbf7ec">80 %</text>
+<path d="M254.455,320V183q0,-4 4,-4H312.455q4,0 4,4V320Z" fill="#8a1c3b"/>
+<text x="285.455" y="260" font-size="15" font-weight="600" text-anchor="middle" fill="#fbf7ec">94 %</text>
+<path d="M493.848,320V186q0,-4 4,-4H551.848q4,0 4,4V320Z" fill="#b5450b"/>
+<text x="524.848" y="260" font-size="15" font-weight="600" text-anchor="middle" fill="#fbf7ec">92 %</text>
+<path d="M613.545,320V166.5q0,-4 4,-4H671.545q4,0 4,4V320Z" fill="#b5450b"/>
+<text x="644.545" y="260" font-size="15" font-weight="600" text-anchor="middle" fill="#fbf7ec">105 %</text>
+<path d="M733.242,320V130.5q0,-4 4,-4H791.242q4,0 4,4V320Z" fill="#b5450b"/>
+<text x="764.242" y="260" font-size="15" font-weight="600" text-anchor="middle" fill="#fbf7ec">129 %</text>
+<path d="M70,320L860,320" stroke="#6d6558" stroke-width="1"/>
+<text x="165.758" y="339" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">usual</text>
+<text x="285.455" y="339" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">worst</text>
+<text x="524.848" y="339" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">usual</text>
+<text x="644.545" y="339" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">worst</text>
+<text x="764.242" y="339" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">worst, while</text>
+<text x="764.242" y="357.2" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">turning TIME</text>
+<polyline points="70,170 860,170" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="405.152" y="146" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">the next block</text>
+<text x="405.152" y="164.2" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">arrives here</text>
+<text x="225.606" y="392" font-size="14" font-weight="600" text-anchor="middle" fill="#2b2620">without the fix</text>
+<text x="644.545" y="392" font-size="14" font-weight="600" text-anchor="middle" fill="#2b2620">with the fix</text>
+<text x="24" y="422" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">No gaps were heard or counted: one spare block of sound covered the late ones.</text>
+<text x="24" y="444" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">TIME was not turned in the test without the fix.</text>
+</svg>

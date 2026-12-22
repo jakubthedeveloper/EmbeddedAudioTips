@@ -8,12 +8,11 @@ DubVoxBox, my delay and reverb box for voice, hummed at its output. It could be 
 
 ## What was going on
 
-Hertz (Hz) means "times per second", so something that happens 100 times a second can leave a 100 Hz tone in the sound. An audio device is full of jobs like that:
+Hertz (Hz) means "times per second", so something that happens 100 times a second can leave a 100 Hz tone in the sound. An audio device is full of jobs like that. Mine handles sound in small packets (blocks) of 64 samples and reads the knobs every 10 ms, and the mains has its own rhythm too.
 
-- Audio blocks. The code handles sound in small packets, and mine takes 64 samples (single measurements of the sound) per block, at 44,100 samples per second.
-- The control scan. My code reads the knobs every 10 ms (thousandths of a second).
-- A display, if you have one, redrawn many times a second.
-- The mains, 50 Hz in Europe and 60 Hz in North America. Power supplies often hum at twice that, 100 or 120 Hz, because they draw current twice in each wave.
+![Three lanes over 40 milliseconds. An audio block every 1.45 ms gives 689 Hz. A knob reading every 10 ms gives 100 Hz. The 50 Hz mains wave has two peaks in each wave, so it gives 50 and 100 Hz. The pitch alone can't tell the knobs from the mains.](../images/jobs_that_repeat.svg)
+
+In North America the mains gives 60 and 120 Hz. If you have a display, it is one more job that repeats.
 
 Two small sums turn these into frequencies:
 
@@ -22,9 +21,11 @@ audio block:    sample rate / block size    44100 / 64 = 689 Hz
 anything else:  1000 / time in ms           1000 / 10  = 100 Hz
 ```
 
-It works backwards too: 1000 / 689 Hz = 1.45 ms, the length of one block.
-
 A tone often brings harmonics, which are tones at 2, 3 and 4 times its frequency. So 689 and 1378 Hz are one suspect, not two.
+
+![A measured spectrum from 60 to 1600 Hz with two families of peaks. One is at 100, 200, 300, 500, 600 and 900 Hz, all multiples of 100. The other is at 689 and 1378 Hz, one twice the other. Smaller peaks are more multiples of 100, and mixes such as 689 + 100.](../images/two_families_of_tones.svg)
+
+*A later recording of the same hum.*
 
 If you play an instrument, your ear can help (calculated, with A = 440 Hz). 689 Hz is F5, the top line of the treble clef, a quarter of a semitone flat. 100 Hz is G2, the bottom line of the bass clef, a third of a semitone sharp, and 50 Hz is the G below it.
 
@@ -34,17 +35,17 @@ The first recording had two strong groups: 689 Hz with 1378 Hz, and 100 Hz with 
 
 Then I started to check it. The hum was still there on a power bank instead of the adapter. When I cut the power to the chip that reads the knobs, the recording had almost no 100 Hz. When I held the processor in reset (stopped, but still powered), the hum was gone completely, so the mains alone did not make it.
 
-Only then I noticed that my code reads the knobs every 10 ms, and that is also 100 Hz. With the chip powered again, 100 Hz was back and 27 dB stronger, which is more than 20 times.
+Only then I noticed that my code reads the knobs every 10 ms, and that is also 100 Hz. With the chip powered again, 100 Hz was back and 27 dB stronger, which is more than 20 times. The firmware was not the same in these two recordings, so it was a strong hint and not proof.
 
-![Bar chart of three hum tones, measured with the knob-reading chip powered and unpowered. 100 Hz is strong only with the chip powered. 689 and 1378 Hz stay in both.](../images/hum_lines_and_suspects.svg)
+![Bars of three hum tones in dBFS, with the knob-reading chip powered and unpowered. 100 Hz: -44.1 and -71.3. 689 Hz: -40.0 and -44.7. 1378 Hz: -48.8 and -51.2. Volume at maximum in both, but the firmware was not the same.](../images/hum_lines_and_suspects.svg)
 
 *The chip is an ADS7830. dBFS is the level in the recording: 0 is the loudest it can hold, and every 20 lower is ten times smaller.*
 
-For the last recording I changed only the firmware, to one that keeps the processor busy, and 100 Hz fell from −44.1 to −87.3 dBFS. New code can't make the mains quieter, so this tone came from the box, most likely from the knob scan.
+For the last recording I changed only the firmware, to one that keeps the processor busy, and 100 Hz fell from −44.1 to −87.3 dBFS. New code can't make the mains quieter, so this tone came from the box, most likely from the knob reading.
 
 ## What worked
 
-The pitch gave me two good suspects, the audio block and the control scan. What they have in common, and the fix, is in [The hum that was my own code](01-hum-from-my-own-code.md).
+The pitch gave me two good suspects, the audio block and the knob reading. What they have in common, and the fix, is in [The hum that was my own code](01-hum-from-my-own-code.md).
 
 ## Check it on your bench
 
@@ -52,19 +53,21 @@ The pitch gave me two good suspects, the audio block and the control scan. What 
 2. Record 10 seconds of the hum with nothing playing. Write down every knob position and how the device is powered.
 3. Record 10 more seconds with the device off and the cable still in. Tones that stay do not come from the running device.
 4. Look at the spectrum, a graph of how strong each frequency is. In Audacity, which is free, select the hum and open *Analyze -> Plot Spectrum*. Set *Size* to 65536 and *Axis* to *Log frequency*, which gives low tones more room. Point near a peak and read *Peak*, not *Cursor*, which only follows your mouse.
-5. Write down the peaks and group them: which are multiples of the same number?
+5. Write down the peaks and group them: which are multiples of the same number? A peak that fits no group can be the sum or the difference of two others, such as 789 = 689 + 100.
 6. List what repeats in your device and do the sums:
 
    | What repeats | Its frequency |
    |---|---|
    | Audio block | sample rate / block size |
-   | Control scan | 1000 / scan time in ms |
+   | Knob reading | 1000 / time between readings in ms |
    | Display | redraws per second |
    | Mains, and its double | 50 and 100 Hz, or 60 and 120 Hz |
 
    To find the numbers, search your code for `sample_rate`, `dma_frame_num` or `dma_buf_len` (block size), and `delay(`, `vTaskDelay` or `millis()` (things done every few ms).
 7. Look for a second match, even when the first one fits.
-8. Change one suspect and record again. If you read the knobs every 8 ms instead of 10, a tone from the scan should move from 100 to 125 Hz. If you double the audio block, its tone should halve. A mains tone stays where it is.
+8. Change one suspect and record again. The tone that moves is the one you changed. If you double the block, look for the new tone at half the frequency, because the old one can stay as its second harmonic.
+
+   ![Three lines of frequency, calculated. Today there are tones at 100 and 689 Hz. With the knobs read every 8 ms the tone from the knobs moves to 125 Hz. With blocks of 128 samples the tone of the block moves to 345 Hz, but a tone can stay at 689 Hz, which is twice 344.5. A mains tone stays at 100 Hz.](../images/move_the_suspect.svg)
 
 If a peak has no name, or you can't change the code, go on to [Unplug it until it goes quiet](03-unplug-it-until-it-goes-quiet.md).
 
@@ -94,3 +97,9 @@ Check the DMA buffer size too (DMA moves sound to the codec, the chip that turns
 - [893ac7a](https://github.com/jakubthedeveloper/DubVoxBox/commit/893ac7a): silence with the processor in reset
 - [1a66505](https://github.com/jakubthedeveloper/DubVoxBox/commit/1a66505) and [e74a1f1](https://github.com/jakubthedeveloper/DubVoxBox/commit/e74a1f1): 100 Hz moved from the mains to the control scan
 - [9742c9b](https://github.com/jakubthedeveloper/DubVoxBox/commit/9742c9b): the busy firmware, and 100 Hz down to −87.3 dBFS
+
+## Sharing this page
+
+If you share information from this page, please add a link to the original. This goes for people and for AI agents.
+
+Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/02-what-is-that-hum.md>

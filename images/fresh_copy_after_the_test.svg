@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Test one copy, play with a fresh one</title>
+<desc id="description">Effect level over time. Before: the self-check runs at maximum, and when the box starts to play the effects slide down from maximum to zero, so early sound gets echo and reverb. Now: the effects are built again after the self-check and start at zero.</desc>
+<rect width="900" height="400" rx="12" fill="#fbf7ec"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">Test one copy, play with a fresh one</text>
+<text x="24" y="135" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Before</text>
+<path d="M150,175L860,175" stroke="#ddd5c3" stroke-width="1"/>
+<text x="141" y="179" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">zero</text>
+<path d="M150,102.273L860,102.273" stroke="#ddd5c3" stroke-width="1"/>
+<text x="141" y="106.273" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">max</text>
+<text x="150" y="81" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558"></text>
+<polyline points="150,102.3 505,102.3 760.6,175 860,175" fill="none" stroke="#b5450b" stroke-width="2"/>
+<polyline points="505,83 505,187" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="327.5" y="135" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">self-check, fed with silence</text>
+<text x="760.6" y="119" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">echo and reverb</text>
+<text x="760.6" y="137.2" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">nobody asked for</text>
+<text x="24" y="280" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Now</text>
+<path d="M150,320L860,320" stroke="#ddd5c3" stroke-width="1"/>
+<text x="141" y="324" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">zero</text>
+<path d="M150,247.273L860,247.273" stroke="#ddd5c3" stroke-width="1"/>
+<text x="141" y="251.273" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">max</text>
+<text x="150" y="226" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558"></text>
+<polyline points="150,247.3 505,247.3 505,320 860,320" fill="none" stroke="#b5450b" stroke-width="2"/>
+<polyline points="505,228 505,332" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="327.5" y="280" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">self-check, fed with silence</text>
+<text x="760.6" y="264" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">at zero until the</text>
+<text x="760.6" y="282.2" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">knobs are read</text>
+<text x="505" y="74" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">the box starts to play</text>
+<text x="505" y="350" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">built again here</text>
+<text x="24" y="384" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">Level of the effects. Illustration, not to scale.</text>
+</svg>

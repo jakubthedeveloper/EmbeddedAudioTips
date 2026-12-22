@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Two shorts, two very different answers</title>
+<desc id="description">The box with its IN and OUT jacks and the mixer, twice. With the IN jack joined to ground the box still hums, so the hum does not come from the input cable. With the OUT jack joined to ground there is silence, but that silences anything the box makes.</desc>
+<rect width="900" height="370" rx="12" fill="#fbf7ec"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">Two shorts, two very different answers</text>
+<text x="24" y="76" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">IN shorted, its source unplugged: the real test</text>
+<rect x="150" y="95" width="60" height="50" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="180" y="117" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">IN</text>
+<text x="180" y="135" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">jack</text>
+<rect x="230" y="95" width="180" height="50" rx="7" fill="#fffdf7" stroke="#b5450b" stroke-width="2"/>
+<text x="320" y="117" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">the box</text>
+<text x="320" y="135" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">makes the hum</text>
+<rect x="430" y="95" width="60" height="50" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="460" y="117" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">OUT</text>
+<text x="460" y="135" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">jack</text>
+<rect x="610" y="95" width="100" height="50" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="660" y="125" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Mixer</text>
+<polyline points="210,120 230,120" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="410,120 430,120" fill="none" stroke="#b5450b" stroke-width="2"/>
+<polyline points="490,120 610,120" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(610 120) rotate(0)"/>
+<polyline points="180,145 180,166" fill="none" stroke="#2b2620" stroke-width="2"/>
+<path d="M180,166v10M166,176h28M171,181h18M176,186h8" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="730" y="114" font-size="17" font-weight="600" text-anchor="start" fill="#2b2620">hum</text>
+<text x="730" y="136" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">so it is not the</text>
+<text x="730" y="155.5" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">input cable</text>
+<text x="24" y="236" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">OUT shorted: my mistake</text>
+<rect x="150" y="255" width="60" height="50" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="180" y="277" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">IN</text>
+<text x="180" y="295" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">jack</text>
+<rect x="230" y="255" width="180" height="50" rx="7" fill="#fffdf7" stroke="#b5450b" stroke-width="2"/>
+<text x="320" y="277" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">the box</text>
+<text x="320" y="295" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">makes the hum</text>
+<rect x="430" y="255" width="60" height="50" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="460" y="277" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">OUT</text>
+<text x="460" y="295" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">jack</text>
+<rect x="610" y="255" width="100" height="50" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="660" y="285" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Mixer</text>
+<polyline points="210,280 230,280" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="410,280 430,280" fill="none" stroke="#b5450b" stroke-width="2"/>
+<polyline points="490,280 610,280" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(610 280) rotate(0)"/>
+<polyline points="460,305 460,326" fill="none" stroke="#2b2620" stroke-width="2"/>
+<path d="M460,326v10M446,336h28M451,341h18M456,346h8" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="730" y="274" font-size="17" font-weight="600" text-anchor="start" fill="#2b2620">silence</text>
+<text x="730" y="296" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">it silences anything</text>
+<text x="730" y="315.5" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">the box makes</text>
+</svg>
