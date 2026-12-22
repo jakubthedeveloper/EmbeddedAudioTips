@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Two ways out of the same board</title>
+<desc id="description">The codec feeds two outputs. The headphone socket gets the signal before the amplifiers: tip is left, ring is right and sleeve is ground. It goes through a volume potentiometer to the mixer. The speaker terminals come after two Class-D amplifiers that run from 5 volts, and they are for a speaker only. Pin GPIO21 held low keeps these amplifiers off.</desc>
+<rect width="900" height="370" rx="12" fill="#fbf7ec"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">Two ways out of the same board</text>
+<rect x="30" y="137.5" width="120" height="70" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="90" y="161.5" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Codec</text>
+<text x="90" y="179.5" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">makes the</text>
+<text x="90" y="197.7" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">sound signal</text>
+<polyline points="150,160.5 190,160.5 190,110 395,110" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(395 110) rotate(0)"/>
+<polyline points="150,184.5 190,184.5 190,235 225,235" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(225 235) rotate(0)"/>
+<rect x="395" y="77" width="170" height="66" rx="7" fill="#fffdf7" stroke="#b5450b" stroke-width="2"/>
+<text x="480" y="107" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Headphone socket</text>
+<text x="480" y="125" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">left, right, ground</text>
+<polyline points="565,110 605,110" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(605 110) rotate(0)"/>
+<rect x="605" y="77" width="120" height="66" rx="7" fill="#fffdf7" stroke="#b5450b" stroke-width="2"/>
+<text x="665" y="107" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">VOLUME</text>
+<text x="665" y="125" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">potentiometer</text>
+<polyline points="725,110 765,110" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(765 110) rotate(0)"/>
+<rect x="765" y="77" width="110" height="66" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="820" y="107" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Mixer</text>
+<text x="820" y="125" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">line input</text>
+<rect x="225" y="202" width="150" height="66" rx="7" fill="#fffdf7" stroke="#8a1c3b" stroke-width="2"/>
+<text x="300" y="232" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Two amplifiers</text>
+<text x="300" y="250" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">Class-D, 5 V</text>
+<polyline points="375,235 395,235" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#8a1c3b" transform="translate(395 235) rotate(0)"/>
+<rect x="395" y="202" width="170" height="66" rx="7" fill="#fffdf7" stroke="#8a1c3b" stroke-width="2"/>
+<text x="480" y="232" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Speaker terminals</text>
+<text x="480" y="250" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">no ground here</text>
+<polyline points="565,235 765,235" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#8a1c3b" transform="translate(765 235) rotate(0)"/>
+<rect x="765" y="202" width="110" height="66" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="820" y="232" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Speaker</text>
+<text x="820" y="250" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">only this</text>
+<polyline points="300,312 300,268" fill="none" stroke="#1c5d99" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#1c5d99" transform="translate(300 268) rotate(-90)"/>
+<text x="300" y="332" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">GPIO21 low = amplifiers off</text>
+<text x="480" y="332" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">The headphone socket still works with them off.</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">One headphone channel becomes a line output</title>
+<desc id="description">The tip of a stereo plug in the headphone socket goes to one outer lug of the volume potentiometer, the loud end. The wiper, the middle lug, goes to the tip of the output jack. The other outer lug, the quiet end, goes to the star point. The sleeve of the headphone plug, the GND pin of the ESP32, the sleeve of the output jack and the minus of the isolator&#x27;s 5 V output each have their own wire to the star point. The minus of the 9 V adapter does not go there. The star point is not connected to the metal box. The ring stays unconnected.</desc>
+<rect width="900" height="460" rx="12" fill="#fbf7ec"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">One headphone channel becomes a line output</text>
+<text x="24" y="66" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Stereo plug in the headphone socket</text>
+<text x="876" y="66" font-size="15" font-weight="600" text-anchor="end" fill="#2b2620">Output jack, to the mixer</text>
+<circle cx="150" cy="100" r="5" fill="#fbf7ec" stroke="#b5450b" stroke-width="2"/>
+<text x="137" y="105" font-size="14" font-weight="400" text-anchor="end" fill="#2b2620">tip (left)</text>
+<circle cx="150" cy="150" r="5" fill="#fbf7ec" stroke="#2b2620" stroke-width="2"/>
+<text x="137" y="155" font-size="14" font-weight="400" text-anchor="end" fill="#2b2620">ring (right)</text>
+<text x="168" y="155" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">not connected</text>
+<circle cx="150" cy="215" r="5" fill="#fbf7ec" stroke="#2b2620" stroke-width="2"/>
+<text x="137" y="220" font-size="14" font-weight="400" text-anchor="end" fill="#2b2620">sleeve</text>
+<polyline points="155,100 440,100 440,121" fill="none" stroke="#b5450b" stroke-width="2"/>
+<g transform="translate(440 167.5) rotate(90)"><path d="M-47.5,0H-22M22,0H47.5" stroke="#2b2620" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#fbf7ec" stroke="#2b2620" stroke-width="2"/></g>
+<text x="460" y="172.5" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620"></text>
+<polyline points="440,119 440,145" fill="none" stroke="#b5450b" stroke-width="2"/>
+<text x="416" y="163" font-size="14" font-weight="400" text-anchor="end" fill="#2b2620">VOLUME</text>
+<text x="416" y="181.2" font-size="14" font-weight="400" text-anchor="end" fill="#2b2620">potentiometer</text>
+<text x="454" y="132" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">loud end</text>
+<text x="454" y="211" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">quiet end</text>
+<polyline points="745,167 449,167" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(449 167) rotate(180)"/>
+<text x="620" y="157" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">wiper (middle lug)</text>
+<circle cx="750" cy="167" r="5" fill="#fbf7ec" stroke="#b5450b" stroke-width="2"/>
+<text x="763" y="172" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">tip</text>
+<circle cx="750" cy="215" r="5" fill="#fbf7ec" stroke="#2b2620" stroke-width="2"/>
+<text x="763" y="220" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">sleeve</text>
+<polyline points="440,215 440,345" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="155,215 440,345" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="745,215 440,345" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="24" y="317" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Audio board</text>
+<circle cx="150" cy="345" r="5" fill="#fbf7ec" stroke="#2b2620" stroke-width="2"/>
+<text x="137" y="350" font-size="14" font-weight="400" text-anchor="end" fill="#2b2620">ESP32 GND pin</text>
+<polyline points="155,345 440,345" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="876" y="317" font-size="15" font-weight="600" text-anchor="end" fill="#2b2620">Isolator output, 5 V</text>
+<circle cx="750" cy="345" r="5" fill="#fbf7ec" stroke="#2b2620" stroke-width="2"/>
+<text x="763" y="350" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">minus</text>
+<polyline points="745,345 440,345" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="876" y="377" font-size="14" font-weight="400" text-anchor="end" fill="#2b2620">the 9 V adapter&#x27;s minus does not go here</text>
+<circle cx="440" cy="345" r="4" fill="#2b2620"/>
+<path d="M440,345v10M426,355h28M431,360h18M436,365h8" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="440" y="394" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">star point</text>
+<text x="440" y="418" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">not connected to the metal box</text>
+</svg>

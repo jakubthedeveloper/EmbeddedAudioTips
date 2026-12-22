@@ -15,6 +15,14 @@ You don't need to know all three. Every page starts with what you hear or see, e
 - 03 [Unplug it until it goes quiet](tips/03-unplug-it-until-it-goes-quiet.md): how to find the source by removing one thing at a time, and how a test can mislead you.
 - 04 [Clicks at the edges of a sound](tips/04-clicks-at-the-edges.md): why sounds click when they start, stop or restart.
 - 05 [My box makes a noise when I switch it on](tips/05-noise-at-switch-on.md): the order in which to wake up the codec, the audio stream and the amplifier.
+- 06 [A ground loop between my sampler and the mixer](tips/06-ground-loop-with-the-mixer.md): why two devices that share ground twice make noise, and how an isolator in the power path opens the loop.
+- 07 [One ground point, but not the metal box](tips/07-one-ground-point-not-the-box.md): where the ground wires meet in a low-voltage box, and how the screen's noise got into the sound.
+- 08 [Can I connect the speaker terminals to a mixer?](tips/08-speaker-terminals-are-not-a-line-output.md): why neither contact is ground, and how to use the headphone socket instead.
+- 09 [Where did my volume go?](tips/09-where-did-my-volume-go.md): one test tone recorded in two places shows where the level is lost.
+
+### Where analog meets digital
+
+- 10 [Keep the voice analog, make only the echo digital](tips/10-keep-the-voice-analog.md): what a late copy does to a voice, and why my program never sends one.
 
 More pages are planned.
 

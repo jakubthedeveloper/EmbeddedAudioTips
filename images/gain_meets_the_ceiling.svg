@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Turned up in the code: the quiet hits grow, the loud ones can&#x27;t</title>
+<desc id="description">Bars of three drum hits, in the file and with 23 dB added in the code. The hard hit goes from -1 to 0 dBFS, the softer hit from -12 to 0 and the ghost note from -24 to -1. Nothing can go above 0 dBFS, so all three end up almost equally loud.</desc>
+<rect width="900" height="420" rx="12" fill="#fbf7ec"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">Turned up in the code: the quiet hits grow, the loud ones can&#x27;t</text>
+<text x="85" y="72" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">In the file</text>
+<path d="M85,125L435,125" stroke="#ddd5c3" stroke-width="1"/>
+<text x="76" y="129" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">0</text>
+<path d="M85,176.25L435,176.25" stroke="#ddd5c3" stroke-width="1"/>
+<text x="76" y="180.25" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">−10</text>
+<path d="M85,227.5L435,227.5" stroke="#ddd5c3" stroke-width="1"/>
+<text x="76" y="231.5" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">−20</text>
+<path d="M85,278.75L435,278.75" stroke="#ddd5c3" stroke-width="1"/>
+<text x="76" y="282.75" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">−30</text>
+<text x="85" y="111" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558"></text>
+<path d="M85,330L435,330" stroke="#6d6558" stroke-width="1"/>
+<text x="143.333" y="349" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">hard hit</text>
+<text x="260" y="349" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">softer hit</text>
+<text x="376.667" y="349" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">ghost note</text>
+<path d="M115.333,330V134.125q0,-4 4,-4H167.333q4,0 4,4V330Z" fill="#1c5d99"/>
+<text x="143.333" y="154.125" font-size="15" font-weight="600" text-anchor="middle" fill="#fbf7ec">−1</text>
+<path d="M232,330V190.5q0,-4 4,-4H284q4,0 4,4V330Z" fill="#1c5d99"/>
+<text x="260" y="210.5" font-size="15" font-weight="600" text-anchor="middle" fill="#fbf7ec">−12</text>
+<path d="M348.667,330V252q0,-4 4,-4H400.667q4,0 4,4V330Z" fill="#1c5d99"/>
+<text x="376.667" y="272" font-size="15" font-weight="600" text-anchor="middle" fill="#fbf7ec">−24</text>
+<polyline points="85,125 435,125" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="435" y="92" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">0 dBFS: the ceiling</text>
+<text x="515" y="72" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">With 23 dB added in the code</text>
+<path d="M515,125L865,125" stroke="#ddd5c3" stroke-width="1"/>
+<text x="506" y="129" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">0</text>
+<path d="M515,176.25L865,176.25" stroke="#ddd5c3" stroke-width="1"/>
+<text x="506" y="180.25" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">−10</text>
+<path d="M515,227.5L865,227.5" stroke="#ddd5c3" stroke-width="1"/>
+<text x="506" y="231.5" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">−20</text>
+<path d="M515,278.75L865,278.75" stroke="#ddd5c3" stroke-width="1"/>
+<text x="506" y="282.75" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">−30</text>
+<text x="515" y="111" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558"></text>
+<path d="M515,330L865,330" stroke="#6d6558" stroke-width="1"/>
+<text x="573.333" y="349" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">hard hit</text>
+<text x="690" y="349" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">softer hit</text>
+<text x="806.667" y="349" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">ghost note</text>
+<path d="M545.333,330V129q0,-4 4,-4H597.333q4,0 4,4V330Z" fill="#b5450b"/>
+<text x="573.333" y="149" font-size="15" font-weight="600" text-anchor="middle" fill="#fbf7ec">0</text>
+<path d="M662,330V129q0,-4 4,-4H714q4,0 4,4V330Z" fill="#b5450b"/>
+<text x="690" y="149" font-size="15" font-weight="600" text-anchor="middle" fill="#fbf7ec">0</text>
+<path d="M778.667,330V134.125q0,-4 4,-4H830.667q4,0 4,4V330Z" fill="#b5450b"/>
+<text x="806.667" y="154.125" font-size="15" font-weight="600" text-anchor="middle" fill="#fbf7ec">−1</text>
+<polyline points="515,125 865,125" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="865" y="92" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">0 dBFS: the ceiling</text>
+<text x="24" y="392" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">Peaks in dBFS, calculated. The three hits are examples. A limiter stops them at the ceiling.</text>
+</svg>

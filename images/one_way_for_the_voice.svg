@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">How many ways out does the voice have?</title>
+<desc id="description">Three ways to build an echo box. Voice analog and echo digital: the voice comes out on time, there is no comb, and the voice plays on when the program stops. Voice on both paths: it comes out on time and again 7.74 ms later, which makes a comb. Everything digital: no comb, but the voice is 7.74 ms late and stops when the program stops.</desc>
+<rect width="900" height="560" rx="12" fill="#fbf7ec"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">How many ways out does the voice have?</text>
+<text x="490" y="74" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">The voice comes out</text>
+<text x="672" y="74" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">Comb</text>
+<text x="766" y="74" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">Program stops:</text>
+<text x="766" y="92.2" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">the voice</text>
+<polyline points="24,112 876,112" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="24" y="138" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">My box: voice analog, echo digital</text>
+<text x="24" y="171" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">mic</text>
+<polyline points="56,166 398,166" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(398 166) rotate(0)"/>
+<text x="230" y="158" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">voice</text>
+<polyline points="100,166 100,212 128,212" fill="none" stroke="#1c5d99" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#1c5d99" transform="translate(128 212) rotate(0)"/>
+<circle cx="100" cy="166" r="4" fill="#b5450b"/>
+<rect x="128" y="193" width="88" height="38" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
+<text x="172" y="217" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">ESP32</text>
+<polyline points="216,212 375,212 375,169" fill="none" stroke="#1c5d99" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#1c5d99" transform="translate(375 169) rotate(-90)"/>
+<text x="226" y="203" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">echo</text>
+<text x="404" y="171" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">out</text>
+<text x="490" y="171" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">on time</text>
+<text x="672" y="171" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">none</text>
+<text x="766" y="171" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">plays on</text>
+<polyline points="24,254 876,254" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="24" y="280" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Voice on both paths</text>
+<text x="24" y="313" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">mic</text>
+<polyline points="56,308 398,308" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(398 308) rotate(0)"/>
+<text x="230" y="300" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">voice</text>
+<polyline points="100,308 100,354 128,354" fill="none" stroke="#1c5d99" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#1c5d99" transform="translate(128 354) rotate(0)"/>
+<circle cx="100" cy="308" r="4" fill="#b5450b"/>
+<rect x="128" y="335" width="88" height="38" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
+<text x="172" y="359" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">ESP32</text>
+<polyline points="216,354 375,354 375,311" fill="none" stroke="#1c5d99" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#1c5d99" transform="translate(375 311) rotate(-90)"/>
+<text x="226" y="345" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">voice + echo</text>
+<text x="404" y="313" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">out</text>
+<text x="490" y="313" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">on time, and again</text>
+<text x="490" y="332.5" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">7.74 ms later</text>
+<text x="672" y="313" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">yes</text>
+<text x="766" y="313" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">plays on</text>
+<polyline points="24,396 876,396" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="24" y="422" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Everything digital</text>
+<text x="24" y="455" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">mic</text>
+<polyline points="56,450 100,450 100,496 128,496" fill="none" stroke="#1c5d99" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#1c5d99" transform="translate(128 496) rotate(0)"/>
+<rect x="128" y="477" width="88" height="38" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
+<text x="172" y="501" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">ESP32</text>
+<polyline points="216,496 375,496 375,450 398,450" fill="none" stroke="#1c5d99" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#1c5d99" transform="translate(398 450) rotate(0)"/>
+<text x="226" y="487" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">voice + echo</text>
+<text x="404" y="455" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">out</text>
+<text x="490" y="455" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">7.74 ms late</text>
+<text x="672" y="455" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">none</text>
+<text x="766" y="455" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">stops too</text>
+<polyline points="24,540 58,540" fill="none" stroke="#b5450b" stroke-width="2"/>
+<text x="66" y="545" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">straight through, analog</text>
+<polyline points="270,540 304,540" fill="none" stroke="#1c5d99" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="312" y="545" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">through the codec and the processor</text>
+</svg>

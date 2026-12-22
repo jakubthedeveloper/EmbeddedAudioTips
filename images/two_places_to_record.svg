@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">One tone, recorded in two places</title>
+<desc id="description">The sound goes from the program through the codec to the headphone socket of the audio board, then through a transformer and the volume knob to the output jack. Recording 1 is taken at the output jack. Recording 2 is taken at the headphone socket and skips the transformer, the knob and the jack. Both go to the same mixer and computer.</desc>
+<rect width="900" height="410" rx="12" fill="#fbf7ec"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">One tone, recorded in two places</text>
+<polyline points="24,72 24,64 884,64 884,72" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="454" y="56" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">all of this is inside the sampler</text>
+<polyline points="144,145 176,145" fill="none" stroke="#1c5d99" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#1c5d99" transform="translate(176 145) rotate(0)"/>
+<polyline points="276,145 310,145" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(310 145) rotate(0)"/>
+<polyline points="440,145 482,145" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(482 145) rotate(0)"/>
+<polyline points="606,145 636,145" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(636 145) rotate(0)"/>
+<polyline points="728,145 758,145" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(758 145) rotate(0)"/>
+<rect x="24" y="113" width="120" height="64" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
+<text x="84" y="142" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Program</text>
+<text x="84" y="160" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">plays the tone</text>
+<rect x="176" y="113" width="100" height="64" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="226" y="142" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Codec</text>
+<text x="226" y="160" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">the chip</text>
+<rect x="310" y="113" width="130" height="64" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="375" y="142" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Headphone</text>
+<text x="375" y="160" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">socket</text>
+<rect x="482" y="113" width="124" height="64" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="544" y="150" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Transformer</text>
+<rect x="636" y="113" width="92" height="64" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="682" y="142" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Volume</text>
+<text x="682" y="160" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">knob</text>
+<rect x="758" y="113" width="118" height="64" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="817" y="142" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Output</text>
+<text x="817" y="160" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">jack</text>
+<polyline points="458,104 884,104 884,186 458,186 458,104" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="671" y="97" font-size="14" font-weight="600" text-anchor="middle" fill="#2b2620">recording 2 skips this part</text>
+<rect x="480" y="313" width="240" height="64" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="600" y="342" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Mixer and computer</text>
+<text x="600" y="360" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">the recording</text>
+<polyline points="817,177 817,345 720,345" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(720 345) rotate(180)"/>
+<polyline points="375,177 375,345 480,345" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(480 345) rotate(0)"/>
+<text x="805" y="247" font-size="15" font-weight="600" text-anchor="end" fill="#2b2620">Recording 1</text>
+<text x="805" y="267" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">through the whole path</text>
+<text x="363" y="247" font-size="15" font-weight="600" text-anchor="end" fill="#2b2620">Recording 2</text>
+<text x="363" y="267" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">straight from the audio board</text>
+</svg>
