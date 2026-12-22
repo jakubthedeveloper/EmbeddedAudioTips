@@ -30,6 +30,6 @@ def draw():
     d.wire((370, bottom), (415, bottom), kind="digital", arrow=True)
     d.wire((545, bottom), (590, bottom), kind="digital", arrow=True)
     d.wire((680, bottom), (705, bottom), (705, top + 27), kind="analog", arrow=True)
-    d.text(717, 185, "echo and reverb only", size=12)
+    d.text(717, 185, "echo and reverb only", size=14)
     d.legend(30, 300, "analog", "digital")
     return d

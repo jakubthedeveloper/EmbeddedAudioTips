@@ -10,13 +10,13 @@ MS = 12  # pixels in one millisecond
 
 
 def lane(d, y, name, *outline):
-    d.text(LEFT - 12, y - 6, name, size=12, anchor="end", color=SOFT)
+    d.text(LEFT - 12, y - 6, name, size=14, anchor="end", color=SOFT)
     d.wire(*[(x, y - height) for x, height in outline])
 
 
 def row(d, y, title, note, old, new):
     d.text(24, y + 4, title, size=15, bold=True)
-    d.text(24, y + 24, note, size=12, color=SOFT)
+    d.text(24, y + 24, note, size=14, color=SOFT)
     lane(d, y + 12, "old", *old)
     lane(d, y + 50, "new", *new)
 
@@ -38,9 +38,10 @@ def draw():
     def old(*tail):
         return [(LEFT, 0), (LEFT, top), *tail, (LEFT, 0)]
 
-    d.text(HIT, 68, "second hit", size=13, anchor="middle")
+    d.text(HIT, 68, "second hit", size=14, anchor="middle")
     d.wire((HIT, 76), (HIT, 262), kind="power")
-    row(d, 110, "Before", "one voice, so the old\nsound is cut", old((HIT, top), (HIT, 0)), new)
+    row(d, 110, "Before", "one voice, so the\nold sound is cut", old((HIT, top), (HIT, 0)), new)
     row(d, 210, "Today", "the old sound fades\nin 6 ms", old((HIT, top), (HIT + 6 * MS, 0)), ramped)
-    d.text(24, 286, "Illustration, not to scale. Height is loudness, time runs to the right.", size=12, color=SOFT)
+    d.text(HIT + 90, 256, "starts with a 0.8 ms ramp", size=14)
+    d.text(24, 286, "Illustration, not to scale. Height is loudness, time runs to the right.", size=14, color=SOFT)
     return d

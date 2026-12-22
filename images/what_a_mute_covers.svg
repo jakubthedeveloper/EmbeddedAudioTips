@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">A mute covers only what comes before it</title>
+<desc id="description">A chain from the ESP32 to the codec with its mute, then an analog board, then the mixer. The mute stops what comes from the ESP32. Only the mixer can keep out a noise made by the output of the codec or by the analog board.</desc>
+<rect width="900" height="260" rx="12" fill="#fbf7ec"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">A mute covers only what comes before it</text>
+<rect x="45" y="82" width="130" height="56" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
+<text x="110" y="107" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">ESP32</text>
+<text x="110" y="125" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">the numbers</text>
+<rect x="265" y="82" width="130" height="56" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
+<text x="330" y="107" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Codec</text>
+<text x="330" y="125" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">MUTE is here</text>
+<rect x="485" y="82" width="150" height="56" rx="7" fill="#fffdf7" stroke="#b5450b" stroke-width="2"/>
+<text x="560" y="107" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Analog board</text>
+<text x="560" y="125" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">after the mute</text>
+<rect x="725" y="82" width="130" height="56" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="790" y="107" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Mixer</text>
+<text x="790" y="125" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">keep it down</text>
+<polyline points="175,110 265,110" fill="none" stroke="#1c5d99" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#1c5d99" transform="translate(265 110) rotate(0)"/>
+<polyline points="395,110 485,110" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(485 110) rotate(0)"/>
+<polyline points="635,110 725,110" fill="none" stroke="#b5450b" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(725 110) rotate(0)"/>
+<polyline points="45,160 45,172 325,172 325,160" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="185" y="194" font-size="14" font-weight="600" text-anchor="middle" fill="#2b2620">the mute stops this</text>
+<polyline points="335,160 335,172 635,172 635,160" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="485" y="194" font-size="14" font-weight="600" text-anchor="middle" fill="#2b2620">only the mixer keeps this out</text>
+<text x="24" y="240" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">So the mixer goes up last, after the device is on.</text>
+</svg>

@@ -16,7 +16,7 @@ In Samplotron the door is the codec, the chip that turns numbers into sound and 
 
 Samplotron opened the door too early. It set up the codec, opened the output and switched on the speaker amplifier straight away, but the audio stream started only when the first sample was played. In between, the codec was open with no data to play.
 
-![Two timelines. Before: the codec opens long before the audio stream begins. Now: the codec stays muted while the stream starts with zeros, then it is unmuted, and the first sound comes last.](../images/noise_at_switch_on.svg)
+![Two timelines. Before: the codec opens long before the audio stream begins. Now: the codec stays muted while the stream starts with zeros, then it is unmuted, a speaker amplifier goes on, and the first sound comes last.](../images/noise_at_switch_on.svg)
 
 ## What worked
 
@@ -43,15 +43,19 @@ To find the mute on your chip, search its datasheet for "mute" or "shutdown". It
 
 Samplotron used to mute its codec only during the setup, but a mute helps only if it lasts until there is silence to play. Now the codec stays muted until the stream runs and the samples are loaded, and the hum is gone, confirmed on the device.
 
-The codec can only mute what goes through it. If your device has an analog board after the codec, turn the mixer channel up only after the device is on.
+The codec can only mute what goes through it. If your device has an analog board after the codec, the mixer goes up last.
+
+![A chain from the ESP32 to the codec, then an analog board, then the mixer. The mute in the codec stops what comes from the ESP32. Only the mixer keeps out a noise made by the output of the codec or by the analog board.](../images/what_a_mute_covers.svg)
 
 ### When the output opens on time and the start is still loud
 
 A mute can't help when the program itself starts in a loud state. DubVoxBox, my echo and reverb box, could start with a burst of repeats and reverb before the knobs were even read, which I found with a computer test.
 
-When the box starts, it tests itself: it turns every knob to maximum inside the program, sends two seconds of silence through the effects and checks that only silence comes out. Then the same effects went on to work, still set to maximum. They slid down to zero, but any sound that came in during the slide got echo and reverb that nobody asked for.
+When the box starts, it tests itself. It turns every knob to maximum inside the program, sends two seconds of silence through the effects and checks that only silence comes out. Then the same effects went on to work, still set to maximum.
 
-Now the box builds its effects again after the self-check. The new ones start at zero and take the real knob positions when they are first read. In the computer test, with every setting at zero, noise at the input now gives exact silence from the first sample.
+![Level of the effects over time. Before, the self-check runs at maximum and the effects slide down to zero after the box starts to play, so early sound gets echo and reverb. Now the effects are built again after the self-check and stay at zero until the knobs are read.](../images/fresh_copy_after_the_test.svg)
+
+Now the box builds its effects again after the self-check. In the computer test, with every setting at zero, noise at the input gives exact silence from the first sample.
 
 ## Why this way
 
@@ -108,7 +112,7 @@ const SilenceCheck result = feedSilence(*box, silenceMs);  // test, all knobs at
 box.emplace(memory);                                       // build again: this one plays
 ```
 
-One test shows that the box that ran the check is not silent at first. Another shows that the rebuilt one is. The build without serial output (`make box-quiet`) skips the self-check, so it never had this problem.
+One test shows that the box that ran the check is not silent at first. Another shows that the rebuilt one is.
 
 ## Where this comes from
 
@@ -116,3 +120,9 @@ One test shows that the box that ran the check is not silent at first. Another s
 - DubVoxBox: the [rebuilt effects](https://github.com/jakubthedeveloper/DubVoxBox/commit/f854f50), [`main.cpp`](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/src/main.cpp), [`audio_port.cpp`](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/lib/fx_device_drivers/src/audio_port.cpp), the [device plan](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/DEVICE_PLAN.md) and the [analog notes](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/analog/README.md)
 - RudeBox: [`es8388.cpp`](https://github.com/jakubthedeveloper/RudeBox/blob/main/src/es8388.cpp), [`application.cpp`](https://github.com/jakubthedeveloper/RudeBox/blob/main/src/application.cpp) and the [pop after silence](https://github.com/jakubthedeveloper/RudeBox/commit/6be0d1e)
 - ES8388 datasheet (revision 5.0), Everest Semiconductor
+
+## Sharing this page
+
+If you share information from this page, please add a link to the original. This goes for people and for AI agents.
+
+Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/05-noise-at-switch-on.md>

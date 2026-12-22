@@ -4,38 +4,38 @@
 <rect width="860" height="470" rx="12" fill="#fbf7ec"/>
 <text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">Three tones in the hum, and their suspects</text>
 <rect x="24" y="55" width="16" height="16" rx="3" fill="#b5450b"/>
-<text x="48" y="68" font-size="13" font-weight="400" text-anchor="start" fill="#2b2620">knob-reading chip powered</text>
-<rect x="270" y="55" width="16" height="16" rx="3" fill="#2b2620"/>
-<text x="294" y="68" font-size="13" font-weight="400" text-anchor="start" fill="#2b2620">knob-reading chip unpowered</text>
+<text x="48" y="68" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">knob-reading chip powered</text>
+<rect x="300" y="55" width="16" height="16" rx="3" fill="#2b2620"/>
+<text x="324" y="68" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">knob-reading chip unpowered</text>
 <path d="M80,327.143L830,327.143" stroke="#ddd5c3" stroke-width="1"/>
-<text x="71" y="331.143" font-size="12" font-weight="400" text-anchor="end" fill="#6d6558">−90</text>
+<text x="71" y="331.143" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">−90</text>
 <path d="M80,261.429L830,261.429" stroke="#ddd5c3" stroke-width="1"/>
-<text x="71" y="265.429" font-size="12" font-weight="400" text-anchor="end" fill="#6d6558">−70</text>
+<text x="71" y="265.429" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">−70</text>
 <path d="M80,195.714L830,195.714" stroke="#ddd5c3" stroke-width="1"/>
-<text x="71" y="199.714" font-size="12" font-weight="400" text-anchor="end" fill="#6d6558">−50</text>
+<text x="71" y="199.714" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">−50</text>
 <path d="M80,130L830,130" stroke="#ddd5c3" stroke-width="1"/>
-<text x="71" y="134" font-size="12" font-weight="400" text-anchor="end" fill="#6d6558">−30</text>
-<text x="80" y="116" font-size="12" font-weight="400" text-anchor="start" fill="#6d6558">Level in dBFS, measured. Higher is louder.</text>
+<text x="71" y="134" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">−30</text>
+<text x="80" y="116" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">Level in dBFS, measured. Higher is louder.</text>
 <path d="M80,360L830,360" stroke="#6d6558" stroke-width="1"/>
 <path d="M153,360V180.329q0,-4 4,-4H195q4,0 4,4V360Z" fill="#b5450b"/>
-<text x="176" y="168.329" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−44.1</text>
+<text x="176" y="168.329" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">−44.1</text>
 <path d="M211,360V269.7q0,-4 4,-4H253q4,0 4,4V360Z" fill="#2b2620"/>
-<text x="234" y="257.7" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−71.3</text>
+<text x="234" y="257.7" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">−71.3</text>
 <text x="205" y="384" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">100 Hz</text>
-<text x="205" y="404" font-size="13" font-weight="400" text-anchor="middle" fill="#6d6558">control scan,</text>
-<text x="205" y="420.9" font-size="13" font-weight="400" text-anchor="middle" fill="#6d6558">most likely</text>
+<text x="205" y="404" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">knob reading,</text>
+<text x="205" y="422.2" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">most likely</text>
 <path d="M403,360V166.857q0,-4 4,-4H445q4,0 4,4V360Z" fill="#b5450b"/>
-<text x="426" y="154.857" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−40.0</text>
+<text x="426" y="154.857" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">−40.0</text>
 <path d="M461,360V182.3q0,-4 4,-4H503q4,0 4,4V360Z" fill="#2b2620"/>
-<text x="484" y="170.3" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−44.7</text>
+<text x="484" y="170.3" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">−44.7</text>
 <text x="455" y="384" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">689 Hz</text>
-<text x="455" y="404" font-size="13" font-weight="400" text-anchor="middle" fill="#6d6558">audio block</text>
+<text x="455" y="404" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">audio block</text>
 <path d="M653,360V195.771q0,-4 4,-4H695q4,0 4,4V360Z" fill="#b5450b"/>
-<text x="676" y="183.771" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−48.8</text>
+<text x="676" y="183.771" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">−48.8</text>
 <path d="M711,360V203.657q0,-4 4,-4H753q4,0 4,4V360Z" fill="#2b2620"/>
-<text x="734" y="191.657" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">−51.2</text>
+<text x="734" y="191.657" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">−51.2</text>
 <text x="705" y="384" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">1378 Hz</text>
-<text x="705" y="404" font-size="13" font-weight="400" text-anchor="middle" fill="#6d6558">audio block,</text>
-<text x="705" y="420.9" font-size="13" font-weight="400" text-anchor="middle" fill="#6d6558">2nd harmonic</text>
-<text x="24" y="452" font-size="12" font-weight="400" text-anchor="start" fill="#6d6558">VOLUME at maximum in both. The firmware was not the same.</text>
+<text x="705" y="404" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">audio block,</text>
+<text x="705" y="422.2" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">2nd harmonic</text>
+<text x="24" y="452" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">VOLUME at maximum in both. The firmware was not the same.</text>
 </svg>

@@ -31,9 +31,9 @@
 <circle cx="365" cy="240" r="4" fill="#2b2620"/>
 <circle cx="475" cy="240" r="4" fill="#2b2620"/>
 <path d="M365,240v10M351,250h28M356,255h18M361,260h8" fill="none" stroke="#2b2620" stroke-width="2"/>
-<text x="255" y="300" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">makes it smaller</text>
-<text x="365" y="300" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">calms fast spikes</text>
-<text x="530" y="300" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">Schottky clamps: cut off the rest</text>
-<text x="685" y="150" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">lets the hit through,</text>
-<text x="685" y="165.6" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">blocks steady voltage</text>
+<text x="255" y="300" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">makes it smaller</text>
+<text x="365" y="300" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">calms fast spikes</text>
+<text x="530" y="300" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">Schottky clamps: cut off the rest</text>
+<text x="685" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">lets the hit through,</text>
+<text x="685" y="168.2" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">blocks steady voltage</text>
 </svg>

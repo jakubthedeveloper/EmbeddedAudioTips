@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Everything that repeats has a pitch</title>
+<desc id="description">Three lanes over 40 milliseconds. An audio block every 1.45 ms gives 689 Hz. A knob reading every 10 ms gives 100 Hz. The 50 Hz mains wave has two peaks in every 20 ms, up and down, so it gives 50 and 100 Hz. The pitch alone can&#x27;t tell the knobs from the mains.</desc>
+<rect width="900" height="400" rx="12" fill="#fbf7ec"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">Everything that repeats has a pitch</text>
+<text x="24" y="102" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Audio block</text>
+<text x="24" y="122" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">every 1.45 ms</text>
+<text x="876" y="112" font-size="16" font-weight="600" text-anchor="end" fill="#2b2620">689 Hz</text>
+<text x="24" y="192" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Knob reading</text>
+<text x="24" y="212" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">every 10 ms</text>
+<text x="876" y="202" font-size="16" font-weight="600" text-anchor="end" fill="#2b2620">100 Hz</text>
+<text x="24" y="282" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Mains</text>
+<text x="24" y="302" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">50 waves a second,</text>
+<text x="24" y="320.2" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">two peaks in each</text>
+<text x="876" y="292" font-size="16" font-weight="600" text-anchor="end" fill="#2b2620">50 and 100 Hz</text>
+<path d="M180,140L740,140" stroke="#6d6558" stroke-width="1"/>
+<polyline points="180,140 180,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="200.3,140 200.3,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="220.6,140 220.6,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="241,140 241,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="261.3,140 261.3,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="281.6,140 281.6,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="301.9,140 301.9,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="322.2,140 322.2,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="342.5,140 342.5,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="362.9,140 362.9,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="383.2,140 383.2,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="403.5,140 403.5,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="423.8,140 423.8,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="444.1,140 444.1,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="464.4,140 464.4,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="484.8,140 484.8,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="505.1,140 505.1,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="525.4,140 525.4,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="545.7,140 545.7,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="566,140 566,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="586.3,140 586.3,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="606.7,140 606.7,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="627,140 627,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="647.3,140 647.3,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="667.6,140 667.6,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="687.9,140 687.9,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="708.3,140 708.3,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="728.6,140 728.6,86" fill="none" stroke="#2b2620" stroke-width="2"/>
+<path d="M180,230L740,230" stroke="#6d6558" stroke-width="1"/>
+<polyline points="180,230 180,176" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="320,230 320,176" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="460,230 460,176" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="600,230 600,176" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="740,230 740,176" fill="none" stroke="#2b2620" stroke-width="2"/>
+<polyline points="180,290 183.5,287.9 187,285.8 190.5,283.7 194,281.7 197.5,279.7 201,277.7 204.5,275.9 208,274.1 211.5,272.5 215,270.9 218.5,269.5 222,268.2 225.5,267 229,265.9 232.5,265.1 236,264.3 239.5,263.7 243,263.3 246.5,263.1 250,263 253.5,263.1 257,263.3 260.5,263.7 264,264.3 267.5,265.1 271,265.9 274.5,267 278,268.2 281.5,269.5 285,270.9 288.5,272.5 292,274.1 295.5,275.9 299,277.7 302.5,279.7 306,281.7 309.5,283.7 313,285.8 316.5,287.9 320,290 323.5,292.1 327,294.2 330.5,296.3 334,298.3 337.5,300.3 341,302.3 344.5,304.1 348,305.9 351.5,307.5 355,309.1 358.5,310.5 362,311.8 365.5,313 369,314.1 372.5,314.9 376,315.7 379.5,316.3 383,316.7 386.5,316.9 390,317 393.5,316.9 397,316.7 400.5,316.3 404,315.7 407.5,314.9 411,314.1 414.5,313 418,311.8 421.5,310.5 425,309.1 428.5,307.5 432,305.9 435.5,304.1 439,302.3 442.5,300.3 446,298.3 449.5,296.3 453,294.2 456.5,292.1 460,290 463.5,287.9 467,285.8 470.5,283.7 474,281.7 477.5,279.7 481,277.7 484.5,275.9 488,274.1 491.5,272.5 495,270.9 498.5,269.5 502,268.2 505.5,267 509,265.9 512.5,265.1 516,264.3 519.5,263.7 523,263.3 526.5,263.1 530,263 533.5,263.1 537,263.3 540.5,263.7 544,264.3 547.5,265.1 551,265.9 554.5,267 558,268.2 561.5,269.5 565,270.9 568.5,272.5 572,274.1 575.5,275.9 579,277.7 582.5,279.7 586,281.7 589.5,283.7 593,285.8 596.5,287.9 600,290 603.5,292.1 607,294.2 610.5,296.3 614,298.3 617.5,300.3 621,302.3 624.5,304.1 628,305.9 631.5,307.5 635,309.1 638.5,310.5 642,311.8 645.5,313 649,314.1 652.5,314.9 656,315.7 659.5,316.3 663,316.7 666.5,316.9 670,317 673.5,316.9 677,316.7 680.5,316.3 684,315.7 687.5,314.9 691,314.1 694.5,313 698,311.8 701.5,310.5 705,309.1 708.5,307.5 712,305.9 715.5,304.1 719,302.3 722.5,300.3 726,298.3 729.5,296.3 733,294.2 736.5,292.1 740,290" fill="none" stroke="#2b2620" stroke-width="2"/>
+<path d="M180,320L740,320" stroke="#6d6558" stroke-width="1"/>
+<text x="180" y="339" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">0</text>
+<text x="320" y="339" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">10</text>
+<text x="460" y="339" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">20</text>
+<text x="600" y="339" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">30</text>
+<text x="740" y="339" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">40</text>
+<text x="740" y="360" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">time in milliseconds</text>
+<circle cx="250" cy="263" r="4" fill="#b5450b"/>
+<circle cx="390" cy="317" r="4" fill="#b5450b"/>
+<circle cx="530" cy="263" r="4" fill="#b5450b"/>
+<circle cx="670" cy="317" r="4" fill="#b5450b"/>
+<text x="24" y="384" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">Two of them give 100 Hz. The pitch alone can&#x27;t tell the knobs from the mains.</text>
+</svg>

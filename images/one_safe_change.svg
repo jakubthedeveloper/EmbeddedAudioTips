@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">One change, in a safe order</title>
+<desc id="description">A loop of six steps: mixer down, headphones off your ears, power off, change one thing, power on, mixer up slowly. Then listen, write it down and go round again to put it back.</desc>
+<rect width="900" height="270" rx="12" fill="#fbf7ec"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">One change, in a safe order</text>
+<rect x="28" y="70" width="244" height="50" rx="7" fill="#fffdf7" stroke="#8a1c3b" stroke-width="2"/>
+<text x="150" y="100" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">1. mixer down</text>
+<rect x="328" y="70" width="244" height="50" rx="7" fill="#fffdf7" stroke="#8a1c3b" stroke-width="2"/>
+<text x="450" y="100" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">2. headphones off your ears</text>
+<rect x="628" y="70" width="244" height="50" rx="7" fill="#fffdf7" stroke="#8a1c3b" stroke-width="2"/>
+<text x="750" y="100" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">3. power off</text>
+<rect x="628" y="190" width="244" height="50" rx="7" fill="#fffdf7" stroke="#b5450b" stroke-width="2"/>
+<text x="750" y="220" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">4. change ONE thing</text>
+<rect x="328" y="190" width="244" height="50" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="450" y="220" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">5. power on</text>
+<rect x="28" y="190" width="244" height="50" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="150" y="220" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">6. mixer up slowly</text>
+<polyline points="272,95 328,95" fill="none" stroke="#2b2620" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(328 95) rotate(0)"/>
+<polyline points="328,215 272,215" fill="none" stroke="#2b2620" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(272 215) rotate(180)"/>
+<polyline points="572,95 628,95" fill="none" stroke="#2b2620" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(628 95) rotate(0)"/>
+<polyline points="628,215 572,215" fill="none" stroke="#2b2620" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(572 215) rotate(180)"/>
+<polyline points="750,120 750,190" fill="none" stroke="#2b2620" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(750 190) rotate(90)"/>
+<polyline points="150,190 150,120" fill="none" stroke="#2b2620" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(150 120) rotate(-90)"/>
+<text x="164" y="151" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">listen, write it down,</text>
+<text x="164" y="169.2" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">then put it back</text>
+</svg>

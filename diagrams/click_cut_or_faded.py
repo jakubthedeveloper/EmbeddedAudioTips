@@ -26,7 +26,7 @@ def ramp(n):
 def panel(d, left, title, note, values):
     chart = d.chart(left, 125, left + 370, 290, (START, STOP), (-1.1, 1.1))
     d.text(left, 72, title, size=15, bold=True)
-    d.text(left, 92, note, size=13, color=SOFT)
+    d.text(left, 92, note, size=14, color=SOFT)
     chart.y_axis({0: "0"}, "")
     chart.x_axis({-100: "-100", -EDGE: f"-{EDGE}", 0: "end", 50: "+50"}, "samples")
     chart.curve(values, kind="plain")
@@ -44,13 +44,13 @@ def draw():
     playing = range(START, 1)
     cut = [(n, tone(n)) for n in playing] + [(0, 0), (STOP, 0)]
     left = panel(d, 50, "Cut dead", "one step from full height to nothing: a click", cut)
-    d.text(left.x(0) + 10, left.y(0.55), "the jump", size=13)
+    d.text(left.x(0) + 10, left.y(0.55), "the jump", size=14)
 
     faded = [(n, tone(n) * ramp(n)) for n in playing] + [(STOP, 0)]
     right = panel(d, 495, "Faded over 35 samples", "turned down in 0.8 ms, a little on every sample", faded)
     for n in (-EDGE, 0):
         d.wire((right.x(n), 125), (right.x(n), 290), kind="power")
-    d.text(right.x(0) + 10, right.y(0.55), "no jump", size=13)
+    d.text(right.x(0) + 10, right.y(0.55), "no jump", size=14)
     d.text(24, 366, "The tone is an example. The fade is calculated with the formula from the code.",
-           size=12, color=SOFT)
+           size=14, color=SOFT)
     return d

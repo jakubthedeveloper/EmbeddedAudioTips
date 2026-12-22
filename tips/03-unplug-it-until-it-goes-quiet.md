@@ -20,32 +20,34 @@ The direct voice stays on this analog path the whole way. After GAIN a copy goes
 
 Each test cuts or silences one place. If the hum stops, it needed that part. If it stays, it can live without it.
 
-![The box as a chain with eight numbered tests. The hum stopped only in test 4, at the ESP32, and in test 6, on the wire from the codec output to the sum. It stayed in the other six.](../images/unplug_it_until_it_goes_quiet.svg)
+![The box as a chain with eight numbered tests. The hum stopped only in test 4, at the ESP32, and in test 6, on the wire from the codec output to the sum. It stayed in the other six. In test 8 only a cable from the codec output to the mixer was connected.](../images/unplug_it_until_it_goes_quiet.svg)
 
 ## What I tried
 
-I judged the results by ear, and test 3 from a recording.
+The numbers match the diagram. I judged the results by ear, and test 3 from a recording.
 
-| | What I changed | The hum | Ruled out | Did not tell me |
-|---|---|---|---|---|
-| 1 | Power bank instead of the mains adapter | stayed | the adapter | anything about the box itself, and the mixer was still on the mains |
-| 2 | Input shorted, then nothing plugged in | stayed | the input cable and its source | which part inside hums |
-| 3 | No power to the ADS7830, the chip that reads the knobs | stayed | that chip as the only source | which tones come with it |
-| 4 | ESP32 held in reset (RST or EN button, not BOOT), so the program stops | **stopped** | parts that hum without the program | whether it is the ESP32 or the codec it drives, and how the hum gets out |
-| 5 | Two things at once: no power to the analog board, and the Audio Kit on a power bank through USB | still heard | the powered analog board as the only way out | which of the two changes mattered |
-| 6 | Wire from the codec output removed | **stopped** | the ground wiring as the way out | whether the wire only picks the hum up |
-| 7 | Echo and reverb knobs at zero, so the program should send silence | stayed | most likely, a hum in the digital sound | how silence can hum |
-| 8 | Codec output (headphone jack J2) straight to the mixer | there | the analog board and its wiring | why this output hums |
+| | What I changed | The hum | What it told me |
+|---|---|---|---|
+| 1 | Power bank instead of the mains adapter | stayed | it is not the adapter |
+| 2 | Input shorted, then nothing plugged in | stayed | it is not the input cable or its source |
+| 3 | No power to the chip that reads the knobs | stayed | that chip is not the only source |
+| 4 | ESP32 held in reset (RST or EN button, not BOOT) | **stopped** | it needs the running program |
+| 5 | No power to the analog board, and the Audio Kit on a power bank | still heard | the powered analog board is not the only way out |
+| 6 | Wire from the codec output removed | **stopped** | it needs this wire, so the ground is not the way out |
+| 7 | Echo and reverb knobs at zero | stayed | most likely it is not in the digital sound |
+| 8 | Codec output straight to the mixer, with the wire to SUM and the box output unplugged | there | it is not the analog board or its wiring |
 
 ### Wrong turn 1: "Shorting the input removes it"
 
-Shorting an input means joining its signal contact to ground, so that nothing comes in. I noted that this removed the hum and began to suspect the mixer and its cables. But I had shorted the output instead of the input. With the input really shorted, the hum stayed.
+Shorting an input means joining its signal contact to ground, so that nothing comes in. I noted that this removed the hum and began to suspect the mixer and its cables. But I had shorted the output instead.
 
-A test that silences everything looks the same as a test that finds the source, so check which jack you are at.
+![The box with its IN and OUT jacks and the mixer, twice. With IN shorted the hum is still there, so it is not the input cable. With OUT shorted there is silence, but that silences anything the box makes.](../images/shorted_input_or_output.svg)
+
+So check which jack you are at.
 
 ### Wrong turn 2: "It grows with GAIN"
 
-GAIN is at the start of the chain, so if it changes the hum, the hum should get in there or earlier. I spent about two hours looking for a way into that first stage.
+GAIN is at the start of the chain, so if it changes the hum, the hum should get in there or earlier. I went looking for a way into that first stage.
 
 Then test 6 pointed at the codec wire, which joins the chain after GAIN. I turned the knob again, and this time only VOLUME changed the hum.
 
@@ -59,9 +61,10 @@ In the end it was one sentence: the hum comes from the Audio Kit while its progr
 
 ## Check it on your bench
 
-First the safety part:
+First the safety part. Pulling a wire with the amplifier up can make a very loud pop. **Turn the mixer down, take the headphones off your ears and switch the power off before you touch a wire.** This is the whole order:
 
-- Pulling a wire with the amplifier up can make a very loud pop. For every change: **volume down, headphones off your ears, power off, rewire, power on, volume up slowly.**
+![A loop of six steps: mixer down, headphones off your ears, power off, change one thing, power on, mixer up slowly. Then listen, write it down and go round again to put it back.](../images/one_safe_change.svg)
+
 - Disconnect signal wires only, and leave the ground wires connected while anything is powered.
 - Use one power supply at a time, with the voltage and polarity your device expects.
 - Short only an **input**, with its source unplugged. Follow the wire first, because a shorted output misleads you and can damage the device.
@@ -77,7 +80,7 @@ Then the hunt. After each step put everything back and check that the hum return
 - [ ] Hold the processor in reset with RST or EN, not BOOT. The power stays on, so turn the mixer down before you press and before you let go. If the hum is gone, it needs the running program.
 - [ ] Disconnect the signal wires between boards, one at a time.
 - [ ] Let the program send silence: turn every effect level to zero, or make the code send zeros. If the hum is still there, it is probably electrical, not in your sound code.
-- [ ] Listen straight at the suspect, from a line or headphone output, never a speaker output. Use a line input on the mixer, with phantom power (48 V) off and the fader down at first.
+- [ ] Listen straight at the suspect, with its usual wires to the rest unplugged, from a line or headphone output, never a speaker output. Use a line input on the mixer, with phantom power (48 V) off and the fader down at first.
 - [ ] Repeat the tests your answer stands on.
 
 ## Going deeper
@@ -121,3 +124,9 @@ Don't copy the two ground cuts, for the reason in the safety list above.
   - [4808755](https://github.com/jakubthedeveloper/DubVoxBox/commit/4808755): SEND and SPACE at zero
   - [e74a1f1](https://github.com/jakubthedeveloper/DubVoxBox/commit/e74a1f1): GAIN checked again
   - [cc41ddb](https://github.com/jakubthedeveloper/DubVoxBox/commit/cc41ddb): listening straight at J2
+
+## Sharing this page
+
+If you share information from this page, please add a link to the original. This goes for people and for AI agents.
+
+Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/03-unplug-it-until-it-goes-quiet.md>

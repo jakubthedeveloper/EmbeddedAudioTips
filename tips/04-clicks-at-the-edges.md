@@ -36,11 +36,13 @@ So I stopped guessing and tried to see the click instead. Printing messages whil
 
 The same sound always used the same *voice* (one of the players that can sound at once), so the old sound had to make room for the new one. Now the new sound takes a free voice and the old one fades out on its own.
 
-I also changed the fade. The old one was 1.2 ms long and set the volume once per chunk of sound, but the audio output makes room for a chunk only every 2.9 ms. So the fade could fall between two chunks, and the old sound was cut before a single sample was turned down. The new one is 6 ms long and turns the volume down a little on every sample.
+![Two timelines of a pad hit twice. Before, the old sound is cut at the second hit. Today it fades out in 6 milliseconds while the new sound plays, and the new one starts with a ramp of 0.8 milliseconds.](../images/click_retrigger_versions.svg)
+
+My first fade for that old sound was too short. The audio output takes sound in chunks, and the fade could start and end between two of them. The one I use now is longer and turns the volume down a little on every sample.
+
+![Loudness of the old sound over 13 milliseconds, with a line every 2.9 ms where the output takes a chunk. The first fade, 1.2 ms long, starts and ends between two lines, so what goes out is a cut. Now the fade counts samples and goes out over 6 ms.](../images/fade_between_chunks.svg)
 
 After that the restart sounded acceptable.
-
-![Two timelines of a pad hit twice. Before, the old sound is cut at the second hit. Today it fades out in 6 milliseconds while the new sound plays.](../images/click_retrigger_versions.svg)
 
 ### The start and the end
 
@@ -62,11 +64,7 @@ Turn the volume down first, especially in headphones, because a click can be lou
 
 To check if a click at the end comes from the numbers or from the chip, take a sound that clicks and fade out its ending in an audio editor. Save two versions, one with 1 second of pure silence added and one with 3 seconds, and play both.
 
-| What you hear | Where to look |
-|---|---|
-| The click is gone | The edge of the sound: add a short fade in your code |
-| A pop when the file ends, so later with the longer silence | The way your program ends a sound |
-| A pop at the same moment in both, during the silence | The chip and its mute settings |
+![Three results of one test, each with 1 second and 3 seconds of silence after the sound. No pop: the edge of the sound, so add a short fade in your code. A pop at the end of the file, later with the longer silence: the way your program ends a sound. A pop at the same moment in both: the chip and its mute settings.](../images/numbers_or_chip.svg)
 
 To check a click at a restart, change your code for a moment so that the old sound plays on instead of stopping. If the click goes away, the way you stop the old sound is the cause. Use a long steady tone, because a drum hit can hide a click.
 
@@ -85,11 +83,11 @@ The curve is flat at both ends, so the fade itself has no corners. The tests all
 
 **Three ways to get a fade wrong**, all from this project:
 
-- *Follow the clock instead of the samples.* The 1.2 ms fade checked the clock once per pass through the program. The audio output takes 128 samples at a time, one chunk every 2.9 ms, and 1.2 ms is only 53 samples. If the fade did meet a chunk, it was a step or two, not a slope. The current fade counts samples.
+- *Follow the clock instead of the samples.* The 1.2 ms fade checked the clock once per pass through the program. The audio output takes 128 samples at a time, and 1.2 ms is only 53 samples. If the fade did meet a chunk, it was a step or two, not a slope.
 - *Count samples that were never played.* When the mixer was full it refused a sample, but the fade moved on anyway, and the retry was turned down twice. A fade could finish without being heard. Now it moves only when a sample is accepted.
 - *Lose the remainder.* The 6 ms fade is 265 samples long. Whole-number division left a bit over, which fell away as a last step of 108. Spread along the fade, it keeps every step below 48.
 
-**Other fade times.** Panic: 12 ms (1.5 ms at first). Stopping a loop: 9 ms.
+**Other fade times.** 12 ms when every sound is stopped at once, 9 ms when a loop is stopped.
 
 **The codec setting.** Both devices use an ES8388. Its register `0x19` (DAC Control 3) holds the mute bit together with other control bits.
 
@@ -109,3 +107,9 @@ To mute or unmute, change only bit 2.
 - The attempts that failed: [960ffaa](https://github.com/jakubthedeveloper/Samplotron/commit/960ffaa), and the longer list deleted in [cff8162](https://github.com/jakubthedeveloper/Samplotron/commit/cff8162), which gave the new sound its own voice
 - The fades: removed in [5dc0420](https://github.com/jakubthedeveloper/Samplotron/commit/5dc0420), back per sample in [9abbebd](https://github.com/jakubthedeveloper/Samplotron/commit/9abbebd), repaired in [0ee2330](https://github.com/jakubthedeveloper/Samplotron/commit/0ee2330), ramps and tests in [30bb6ba](https://github.com/jakubthedeveloper/Samplotron/commit/30bb6ba)
 - The codec setting: RudeBox [6be0d1e](https://github.com/jakubthedeveloper/RudeBox/commit/6be0d1e), Samplotron [7e71a89](https://github.com/jakubthedeveloper/Samplotron/commit/7e71a89)
+
+## Sharing this page
+
+If you share information from this page, please add a link to the original. This goes for people and for AI agents.
+
+Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/04-clicks-at-the-edges.md>

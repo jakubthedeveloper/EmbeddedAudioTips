@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 546" width="900" height="546" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">Keep the door closed until silence is flowing</title>
-<desc id="description">Two timelines from power-on to the first sound. Before the fix the codec was open long before any audio data arrived. After the fix the codec stays muted, the audio stream starts with zeros, and only then is the codec unmuted. The first sound comes last.</desc>
-<rect width="900" height="440" rx="12" fill="#fbf7ec"/>
+<desc id="description">Two timelines from power-on to the first sound. Before the fix the codec was open long before any audio data arrived. After the fix the codec stays muted, the audio stream starts with zeros, and only then is the codec unmuted. The speaker amplifier goes on after that, and the first sound comes last.</desc>
+<rect width="900" height="546" rx="12" fill="#fbf7ec"/>
 <text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">Keep the door closed until silence is flowing</text>
-<text x="24" y="76" font-size="14" font-weight="600" text-anchor="start" fill="#2b2620">Before: open, with nothing to play</text>
+<text x="24" y="76" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Before: open, with nothing to play</text>
 <text x="24" y="117" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">Codec</text>
 <rect x="153" y="89" width="94" height="46" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
 <text x="200" y="117" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">asleep</text>
@@ -14,34 +14,45 @@
 <text x="415" y="171" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">nothing</text>
 <rect x="683" y="143" width="184" height="46" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
 <text x="775" y="171" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">first sound</text>
-<text x="24" y="240" font-size="14" font-weight="600" text-anchor="start" fill="#2b2620">Now: open only onto silence</text>
-<text x="24" y="281" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">Codec</text>
-<rect x="153" y="253" width="94" height="46" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="200" y="281" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">asleep</text>
-<rect x="253" y="253" width="284" height="46" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="395" y="273" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">MUTED</text>
-<text x="395" y="291" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">door closed</text>
-<rect x="543" y="253" width="324" height="46" rx="7" fill="#fffdf7" stroke="#b5450b" stroke-width="2"/>
-<text x="705" y="281" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">OPEN</text>
-<text x="24" y="335" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">Audio stream</text>
-<rect x="153" y="307" width="229" height="46" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="267.5" y="335" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">nothing</text>
-<rect x="388" y="307" width="289" height="46" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
-<text x="532.5" y="327" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">zeros</text>
-<text x="532.5" y="345" font-size="12" font-weight="400" text-anchor="middle" fill="#6d6558">digital silence</text>
-<rect x="683" y="307" width="184" height="46" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
-<text x="775" y="335" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">first sound</text>
-<polyline points="150,376 870,376" fill="none" stroke="#2b2620" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(870 376) rotate(0)"/>
-<polyline points="150,370 150,382" fill="none" stroke="#2b2620" stroke-width="2"/>
-<text x="150" y="400" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">power on</text>
-<polyline points="250,370 250,382" fill="none" stroke="#2b2620" stroke-width="2"/>
-<text x="250" y="400" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">codec set up</text>
-<polyline points="385,370 385,382" fill="none" stroke="#2b2620" stroke-width="2"/>
-<text x="385" y="400" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">stream starts</text>
-<polyline points="540,370 540,382" fill="none" stroke="#2b2620" stroke-width="2"/>
-<text x="540" y="400" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">unmute</text>
-<polyline points="680,370 680,382" fill="none" stroke="#2b2620" stroke-width="2"/>
-<text x="680" y="400" font-size="12" font-weight="400" text-anchor="middle" fill="#2b2620">first sound</text>
-<text x="870" y="426" font-size="12" font-weight="400" text-anchor="end" fill="#6d6558">order only, not to scale</text>
+<text x="24" y="225" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">Speaker amp</text>
+<rect x="153" y="197" width="94" height="46" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="200" y="225" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">off</text>
+<rect x="253" y="197" width="614" height="46" rx="7" fill="#fffdf7" stroke="#b5450b" stroke-width="2"/>
+<text x="560" y="225" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">ON</text>
+<text x="24" y="290" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Now: open only onto silence</text>
+<text x="24" y="331" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">Codec</text>
+<rect x="153" y="303" width="94" height="46" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="200" y="331" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">asleep</text>
+<rect x="253" y="303" width="284" height="46" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="395" y="323" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">MUTED</text>
+<text x="395" y="341" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">door closed</text>
+<rect x="543" y="303" width="324" height="46" rx="7" fill="#fffdf7" stroke="#b5450b" stroke-width="2"/>
+<text x="705" y="331" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">OPEN</text>
+<text x="24" y="385" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">Audio stream</text>
+<rect x="153" y="357" width="229" height="46" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="267.5" y="385" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">nothing</text>
+<rect x="388" y="357" width="289" height="46" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
+<text x="532.5" y="377" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">zeros</text>
+<text x="532.5" y="395" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">digital silence</text>
+<rect x="683" y="357" width="184" height="46" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
+<text x="775" y="385" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">first sound</text>
+<text x="24" y="439" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">Speaker amp</text>
+<rect x="153" y="411" width="409" height="46" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
+<text x="357.5" y="439" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">off</text>
+<rect x="568" y="411" width="299" height="46" rx="7" fill="#fffdf7" stroke="#b5450b" stroke-width="2"/>
+<text x="717.5" y="431" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">ON</text>
+<text x="717.5" y="449" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">only if you use a speaker</text>
+<polyline points="150,480 870,480" fill="none" stroke="#2b2620" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(870 480) rotate(0)"/>
+<polyline points="150,474 150,486" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="150" y="506" font-size="15" font-weight="400" text-anchor="middle" fill="#2b2620">power on</text>
+<polyline points="250,474 250,486" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="250" y="506" font-size="15" font-weight="400" text-anchor="middle" fill="#2b2620">codec set up</text>
+<polyline points="385,474 385,486" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="385" y="506" font-size="15" font-weight="400" text-anchor="middle" fill="#2b2620">stream starts</text>
+<polyline points="540,474 540,486" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="540" y="506" font-size="15" font-weight="400" text-anchor="middle" fill="#2b2620">unmute</text>
+<polyline points="680,474 680,486" fill="none" stroke="#2b2620" stroke-width="2"/>
+<text x="680" y="506" font-size="15" font-weight="400" text-anchor="middle" fill="#2b2620">first sound</text>
+<text x="870" y="532" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">order only, not to scale</text>
 </svg>
