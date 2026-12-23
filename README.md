@@ -19,6 +19,7 @@ You don't need to know all three. Every page starts with what you hear or see, e
 - 07 [One ground point, but not the metal box](tips/07-one-ground-point-not-the-box.md): where the ground wires meet in a low-voltage box, and how the screen's noise got into the sound.
 - 08 [Can I connect the speaker terminals to a mixer?](tips/08-speaker-terminals-are-not-a-line-output.md): why neither contact is ground, and how to use the headphone socket instead.
 - 09 [Where did my volume go?](tips/09-where-did-my-volume-go.md): one test tone recorded in two places shows where the level is lost.
+- 47 [The chip setting that added noise](tips/47-chip-setting-that-added-noise.md): one setting that looked harmless on paper made my sampler noisy, and how to test a setting alone.
 
 ### Where analog meets digital
 
@@ -42,6 +43,7 @@ You don't need to know all three. Every page starts with what you hear or see, e
 - 24 [Sixteen keys on two wires](tips/24-sixteen-keys-on-two-wires.md): how to read a keypad, why one press can look like several, and where ghost keys come from.
 - 25 [How does a MIDI input work without a shared ground?](tips/25-midi-in-without-a-shared-ground.md): how notes cross on light, and how to test the input with a battery first.
 - 26 [Is this pin of my ESP32 really free?](tips/26-pin-already-taken.md): where to look before you solder to a pin, and how to test it with a multimeter.
+- 46 [Can a car engine set the tempo of a drum machine?](tips/46-drum-machine-and-car-engine.md): how to turn slow answers into a steady MIDI clock, with a made-up engine for your bench and a real one in a parked car.
 
 ### Code that makes sound
 
@@ -67,8 +69,6 @@ You don't need to know all three. Every page starts with what you hear or see, e
 - 43 [Listen before you flash](tips/43-listen-before-you-flash.md): how the same sound code runs on a computer and saves a file that you can hear, and what still has to wait for the board.
 - 44 [Measured, calculated or guessed?](tips/44-measured-calculated-or-guessed.md): a file of facts with a source next to every number, for you and for your AI assistant.
 - 45 [How much process does an AI team need?](tips/45-how-much-process-for-an-ai-team.md): what tests, reviewers and the real box each find, and how to choose between them.
-
-More pages are planned.
 
 ## The devices behind these pages
 

@@ -79,7 +79,7 @@ Then the hunt. After each step put everything back and check that the hum return
 - [ ] Remove the extras one by one: screen, knob reader, lights. Unplug the whole module, not only its power wire. Without the knob reader the program may see any knob position, so keep the volume down.
 - [ ] Hold the processor in reset with RST or EN, not BOOT. The power stays on, so turn the mixer down before you press and before you let go. If the hum is gone, it needs the running program.
 - [ ] Disconnect the signal wires between boards, one at a time.
-- [ ] Let the program send silence: turn every effect level to zero, or make the code send zeros. If the hum is still there, it is probably electrical, not in your sound code.
+- [ ] Let the program send silence: turn every effect level to zero, or make the code send zeros. If the hum is still there, it is probably electrical, not in your sound code. A setting of the audio chip can also add noise, and [The chip setting that added noise](47-chip-setting-that-added-noise.md) shows how to test one.
 - [ ] Listen straight at the suspect, with its usual wires to the rest unplugged, from a line or headphone output, never a speaker output. Use a line input on the mixer, with [phantom power](glossary.md#phantom-power) (48 V) off and the fader down at first.
 - [ ] Repeat the tests your answer stands on.
 

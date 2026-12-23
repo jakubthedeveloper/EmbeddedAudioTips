@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The ticks can&#x27;t wait for the car</title>
+<desc id="description">Three rows over 216 milliseconds. Row 1: the answers of the car come every 36 milliseconds. Row 2, one job for everything: a tick can go out only after an answer, so the ticks come at 0, 36, 72, 72, 108, 108, 144, 180, 180, 216 and 216 milliseconds, some alone and some two at once. Row 3, the clock has a job of its own: a tick comes every 20.8 milliseconds, always the same. At 120 BPM. The 36 milliseconds were measured in the car, the ticks are calculated.</desc>
+<rect width="900" height="400" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The ticks can&#x27;t wait for the car</text>
+<path d="M190,84V336" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="190" y="358" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<path d="M299.8,84V336" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="299.8" y="358" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">36</text>
+<path d="M409.6,84V224M409.6,246V336" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="409.6" y="358" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">72</text>
+<path d="M519.4,84V224M519.4,246V336" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="519.4" y="358" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">108</text>
+<path d="M629.2,84V336" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="629.2" y="358" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">144</text>
+<path d="M739,84V224M739,246V336" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="739" y="358" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">180</text>
+<path d="M848.8,84V224M848.8,246V336" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="848.8" y="358" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">216</text>
+<text x="848.8" y="382" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">milliseconds</text>
+<text x="24" y="112" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Answers</text>
+<text x="24" y="131.5" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">of the car</text>
+<rect x="193" y="96" width="103.8" height="34" rx="6" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="244.9" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">waiting</text>
+<rect x="302.8" y="96" width="103.8" height="34" rx="6" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="354.7" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">waiting</text>
+<rect x="412.6" y="96" width="103.8" height="34" rx="6" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="464.5" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">waiting</text>
+<rect x="522.4" y="96" width="103.8" height="34" rx="6" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="574.3" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">waiting</text>
+<rect x="632.2" y="96" width="103.8" height="34" rx="6" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="684.1" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">waiting</text>
+<rect x="742" y="96" width="103.8" height="34" rx="6" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="793.9" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">waiting</text>
+<text x="24" y="190" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Ticks, one job</text>
+<text x="24" y="209.5" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">for everything</text>
+<rect x="186" y="178" width="8" height="44" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<rect x="295.8" y="178" width="8" height="44" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<rect x="400.1" y="178" width="8" height="44" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<rect x="411.1" y="178" width="8" height="44" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="409.6" y="238" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">two at once</text>
+<rect x="509.9" y="178" width="8" height="44" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<rect x="520.9" y="178" width="8" height="44" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="519.4" y="238" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">two at once</text>
+<rect x="625.2" y="178" width="8" height="44" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<rect x="729.5" y="178" width="8" height="44" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<rect x="740.5" y="178" width="8" height="44" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="739" y="238" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">two at once</text>
+<rect x="839.3" y="178" width="8" height="44" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<rect x="850.3" y="178" width="8" height="44" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="848.8" y="238" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">two at once</text>
+<text x="24" y="280" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Ticks, the clock</text>
+<text x="24" y="299.5" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">has its own job</text>
+<rect x="186" y="268" width="8" height="44" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="249.542" y="268" width="8" height="44" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="313.083" y="268" width="8" height="44" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="376.625" y="268" width="8" height="44" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="440.167" y="268" width="8" height="44" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="503.708" y="268" width="8" height="44" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="567.25" y="268" width="8" height="44" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="630.792" y="268" width="8" height="44" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="694.333" y="268" width="8" height="44" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="757.875" y="268" width="8" height="44" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="821.417" y="268" width="8" height="44" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="464.5" y="328" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">20.8 ms apart</text>
+<text x="24" y="382" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">120 BPM. The 36 ms were measured in the car, the ticks are calculated.</text>
+</svg>

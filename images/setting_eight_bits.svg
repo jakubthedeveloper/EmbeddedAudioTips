@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">One number, eight switches</title>
+<desc id="description">The value 0xAA in register 0x02 of the ES8388, written as eight bits: 1 0 1 0 1 0 1 0. From left to right they are the logic, the state machine, the clock and the reference voltage, each one first for recording and then for playing. All four recording bits are 1, which means reset, reset, stopped and off. All four playing bits are 0, which means working. In this register nothing on the playing side is switched off, but on my board this value added noise.</desc>
+<rect width="900" height="330" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">One number, eight switches</text>
+<text x="24" y="66" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Register 0x02 = 0xAA. A 1 switches a part off.</text>
+<text x="194" y="104" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">logic</text>
+<polyline points="120,114 268,114" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="117" y="123" width="66" height="50" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="150" y="153" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<text x="150" y="196" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">recording</text>
+<text x="150" y="216" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">reset</text>
+<rect x="205" y="123" width="66" height="50" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="238" y="153" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">0</text>
+<text x="238" y="196" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">playing</text>
+<text x="238" y="216" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">works</text>
+<text x="370" y="104" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">state machine</text>
+<polyline points="296,114 444,114" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="293" y="123" width="66" height="50" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="326" y="153" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<text x="326" y="196" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">recording</text>
+<text x="326" y="216" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">reset</text>
+<rect x="381" y="123" width="66" height="50" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="414" y="153" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">0</text>
+<text x="414" y="196" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">playing</text>
+<text x="414" y="216" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">works</text>
+<text x="546" y="104" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">clock</text>
+<polyline points="472,114 620,114" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="469" y="123" width="66" height="50" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="502" y="153" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<text x="502" y="196" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">recording</text>
+<text x="502" y="216" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">stopped</text>
+<rect x="557" y="123" width="66" height="50" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="590" y="153" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">0</text>
+<text x="590" y="196" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">playing</text>
+<text x="590" y="216" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">works</text>
+<text x="722" y="104" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">reference</text>
+<polyline points="648,114 796,114" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="645" y="123" width="66" height="50" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="678" y="153" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<text x="678" y="196" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">recording</text>
+<text x="678" y="216" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">off</text>
+<rect x="733" y="123" width="66" height="50" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="766" y="153" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">0</text>
+<text x="766" y="196" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">playing</text>
+<text x="766" y="216" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">works</text>
+<text x="24" y="264" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">In this register nothing on the playing side is switched off. On my board this value still added noise.</text>
+<text x="24" y="292" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">ES8388, datasheet revision 5.0. In another chip the same number means something else.</text>
+</svg>

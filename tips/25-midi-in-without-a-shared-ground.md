@@ -50,7 +50,7 @@ In my synthesizer the optocoupler is a 6N137, with its output held at 3.3 V by a
 
 **Why 5 V for the chip but 3.3 V at its output?** The 6N137 needs about 5 V to work. Its output is only a switch to ground, so the high level comes from the resistor, and you choose where that resistor goes. **To 3.3 V it is right for the ESP32. To 5 V it can damage the pin.** Check this on a ready-made MIDI module too, because its resistor can go to the same 5 V that feeds it.
 
-The price is a few parts, and that this works in one direction only. A MIDI OUT is a separate circuit.
+The price is a few parts, and that this works in one direction only. A MIDI OUT is a separate circuit, and there is one with three wires and two resistors in [Can a car engine set the tempo of a drum machine?](46-drum-machine-and-car-engine.md#2-play-a-drum-machine-with-a-made-up-engine)
 
 ## Check it on your bench
 

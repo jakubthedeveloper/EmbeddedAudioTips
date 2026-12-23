@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 452" width="900" height="452" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">One setting put back, and the noise was gone</title>
+<desc id="description">The audio chip of my sampler, an ES8388, drawn twice with its recording half and its playing half. First try: in the recording half the inputs and converters are off, register 0x03 = 0xFC, and the clock, logic and reference are off too, register 0x02 = 0xAA. The playing half is on. The result at the output was noise. Now: the inputs and converters are still off, but the clock, logic and reference are on again, register 0x02 = 0x00. The playing half is on, and there is no noise. Nothing is recorded in either case, and everything else in the program was the same. Tested on one board.</desc>
+<rect width="900" height="452" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">One setting put back, and the noise was gone</text>
+<text x="24" y="74" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">First try: everything for recording is off</text>
+<text x="129" y="108" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">recording half</text>
+<text x="129" y="126" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">(nothing is recorded)</text>
+<text x="346" y="108" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">playing half</text>
+<rect x="24" y="143" width="210" height="82" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="129" y="173" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">inputs, converters</text>
+<text x="129" y="191" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0x03 = 0xFC</text>
+<text x="129" y="209.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">off</text>
+<rect x="24" y="249" width="210" height="82" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="129" y="279" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">clock, logic, reference</text>
+<text x="129" y="297" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0x02 = 0xAA</text>
+<text x="129" y="315.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">off</text>
+<rect x="275" y="143" width="142" height="82" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="346" y="181" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">sound out</text>
+<text x="346" y="199" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">on</text>
+<polyline points="346,225 346,262" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(346 262) rotate(90)"/>
+<rect x="275" y="262" width="142" height="56" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="346" y="295" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">noise</text>
+<text x="462" y="74" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Now: only this one setting is back</text>
+<text x="567" y="108" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">recording half</text>
+<text x="567" y="126" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">(nothing is recorded)</text>
+<text x="784" y="108" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">playing half</text>
+<rect x="462" y="143" width="210" height="82" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="567" y="173" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">inputs, converters</text>
+<text x="567" y="191" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0x03 = 0xFC</text>
+<text x="567" y="209.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">off</text>
+<rect x="462" y="249" width="210" height="82" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="567" y="279" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">clock, logic, reference</text>
+<text x="567" y="297" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0x02 = 0x00</text>
+<text x="567" y="315.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">on</text>
+<rect x="713" y="143" width="142" height="82" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="784" y="181" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">sound out</text>
+<text x="784" y="199" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">on</text>
+<polyline points="784,225 784,262" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(784 262) rotate(90)"/>
+<rect x="713" y="262" width="142" height="56" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="784" y="295" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">no noise</text>
+<polyline points="443,60 443,346" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="24" y="386" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Everything else in the program was the same in both. Tested on one board.</text>
+<text x="24" y="410" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The chip is an ES8388. 0x02 and 0x03 are two of its registers, the places where its settings live.</text>
+</svg>
