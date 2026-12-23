@@ -1,0 +1,52 @@
+/* The button for the theme, and the dark colors on top of the Primer theme. */
+
+.theme-toggle {
+  float: right;
+  margin: 0 0 8px 16px;
+  padding: 4px 12px;
+  font: inherit;
+  font-size: 14px;
+  color: inherit;
+  background: transparent;
+  border: 1px solid #cfd8e0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@media print {
+  .theme-toggle { display: none; }
+}
+
+html[data-theme="dark"] { color-scheme: dark; }
+
+[data-theme="dark"] body { background: #0d1117; color: #c9d1d9; }
+[data-theme="dark"] .markdown-body { color: #c9d1d9; }
+[data-theme="dark"] .markdown-body a { color: #79b8ff; }
+[data-theme="dark"] .markdown-body h1,
+[data-theme="dark"] .markdown-body h2 { border-bottom-color: #30363d; }
+[data-theme="dark"] .markdown-body h6 { color: #8b949e; }
+[data-theme="dark"] .markdown-body blockquote { color: #a6b0ba; border-left-color: #3b434d; }
+[data-theme="dark"] .markdown-body hr { background-color: #30363d; }
+[data-theme="dark"] .markdown-body table tr { background-color: #0d1117; border-top-color: #30363d; }
+[data-theme="dark"] .markdown-body table tr:nth-child(2n) { background-color: #161b22; }
+[data-theme="dark"] .markdown-body table th,
+[data-theme="dark"] .markdown-body table td { border-color: #30363d; }
+[data-theme="dark"] .markdown-body code,
+[data-theme="dark"] .markdown-body tt { background-color: #262c36; }
+[data-theme="dark"] .markdown-body pre,
+[data-theme="dark"] .markdown-body .highlight pre { background-color: #161b22; color: #c9d1d9; }
+[data-theme="dark"] .markdown-body pre code { background: transparent; }
+[data-theme="dark"] .theme-toggle { border-color: #3b434d; }
+
+/* The diagrams keep their light paper, a little dimmed. */
+[data-theme="dark"] .markdown-body img { background-color: transparent; filter: brightness(0.9); }
+
+/* Colors inside code blocks. */
+[data-theme="dark"] .highlight { background: #161b22; }
+[data-theme="dark"] .highlight span { color: #c9d1d9; background: transparent; }
+[data-theme="dark"] .highlight :is(.c, .c1, .cm, .cs) { color: #8b949e; }
+[data-theme="dark"] .highlight :is(.k, .kd, .kn, .kp, .kr, .o, .ow, .cp) { color: #ff7b72; }
+[data-theme="dark"] .highlight :is(.kt, .nc, .no, .nb) { color: #ffa657; }
+[data-theme="dark"] .highlight :is(.s, .s1, .s2, .sc, .se, .sr, .cpf) { color: #a5d6ff; }
+[data-theme="dark"] .highlight :is(.m, .mi, .mf, .mh, .mo) { color: #79c0ff; }
+[data-theme="dark"] .highlight :is(.nf, .fm) { color: #d2a8ff; }

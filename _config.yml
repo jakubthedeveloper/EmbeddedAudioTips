@@ -1,5 +1,6 @@
 # The website: https://jakubthedeveloper.github.io/EmbeddedAudioTips/
 # GitHub Pages builds it from README.md, tips/ and images/ on the main branch.
+# _layouts/ and assets/ hold the page template and the dark mode.
 
 title: Embedded Audio Tips
 description: Problems met while building audio devices on the ESP32 and other microcontrollers, and what finally worked.
