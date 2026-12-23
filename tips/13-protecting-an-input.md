@@ -105,7 +105,7 @@ The 1.5 V comes from the [datasheet of the TL074](https://www.ti.com/lit/ds/syml
 
 The datasheet gives the 20 kΩ only as a typical value, so the column without it is the careful one. There only 6.8 kΩ stays under 1.95 V. The price is an echo about 3 dB quieter than with 15 kΩ.
 
-**The clamps.** The type of the diodes in RudeBox isn't written down, so I calculated with a BAT85S, which has at most 0.24 V at 0.1 mA and 0.32 V at 1 mA. In place of my 15 kΩ resistor they would add this much distortion to a pure tone:
+**The clamps.** The type of the diodes in RudeBox isn't written down, so the numbers here are calculated for a BAT85S, which has at most 0.24 V at 0.1 mA and 0.32 V at 1 mA. In place of my 15 kΩ resistor they would add this much distortion to a pure tone:
 
 | Peak before the clamps | Peak at the codec | Distortion (THD) |
 |---|---|---|

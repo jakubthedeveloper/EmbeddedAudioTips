@@ -46,7 +46,7 @@ After that the restart sounded acceptable.
 
 ### The start and the end
 
-I ran the real playback code on a computer, with a test sound that starts and ends far from zero, and the wave jumped by about 12,000 in a single sample.
+In a test, the real playback code ran on a computer with a sound that starts and ends far from zero, and the wave jumped by about 12,000 in a single sample.
 
 Now every sound rises over its first 35 samples and falls over its last 35, about 0.8 ms each. For the same test sound the largest step is about 514 (calculated).
 

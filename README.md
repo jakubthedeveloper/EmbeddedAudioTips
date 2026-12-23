@@ -40,6 +40,14 @@ More pages are planned.
 | [Samplotron](https://github.com/jakubthedeveloper/Samplotron) | Sampler with a keypad, MIDI and an SD card |
 | ESP32 Oscilloscope | Sound on a small color screen |
 
+## What AI did here
+
+AI wrote the code for these devices, and I tested it on the real devices, not only with unit tests. I built the hardware, judged the sound by ear and made the decisions.
+
+AI also ran some of the measurements, through a mixer connected to the device and the computer. It helped me write these pages and the scripts that draw the diagrams.
+
+So when a page says "my code", it means the code in my device, not code that I typed myself.
+
 ## How sure is it?
 
 These are notes from real builds, not laboratory reports. The pages say what was **measured**, **heard** or **calculated**. Your board, power supply and cables may behave differently, so every page also says how to check it on your own bench.

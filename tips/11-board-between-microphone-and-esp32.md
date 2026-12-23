@@ -121,7 +121,7 @@ GAIN: 1 + 10 k / (3.3 k + knob). With the knob at 0 this is 1 + 10 / 3.3 = 4.
 
 SUM: 22 k divided by the resistor at the input. For the echo 22 / 20 = 1.1, which is +0.8 dB.
 
-The way to the codec: the input of the codec is about 20 k (datasheet) and it stands next to the 15 k, so together they are 8.6 k. That gives 8.6 / (12 + 8.6) = 0.42, or −7.6 dB. With SUM it makes about −7 dB for the whole echo path, and I measured −8 dB, even within 0.5 dB from 63 Hz to 16 kHz.
+The way to the codec: the input of the codec is about 20 k (datasheet) and it stands next to the 15 k, so together they are 8.6 k. That gives 8.6 / (12 + 8.6) = 0.42, or −7.6 dB. With SUM it makes about −7 dB for the whole echo path, and a measurement through the whole box gave −8 dB, even within 0.5 dB from 63 Hz to 16 kHz.
 
 The 47 µF capacitor under the GAIN knob is there for the reference too. Without it the op-amp would also amplify the steady 4.9 V, and its output would hit the ceiling at higher gain.
 
