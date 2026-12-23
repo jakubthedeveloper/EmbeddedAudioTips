@@ -2,9 +2,11 @@
 
 Read these pages as a website: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/>
 
-Problems I ran into while building instruments and effects on the ESP32 and other microcontrollers: what I heard, what I tried, what turned out to be wrong, and what finally worked.
+My name is Jakub, and I'm interested in music, programming and electronics. I make music both in my solo project and with bands, and I play concerts, so I test the devices I build in real musical conditions.
 
-It sits where three things meet: **code**, **electronics** and **music**. A hum can come from a `while` loop. A drum hit can be lost in a resistor. A good delay time is chosen by ear.
+This site collects the problems I ran into while working on those devices, instruments and effects on the ESP32 and other microcontrollers, and their solutions: what I heard, what I tried, what turned out to be wrong, and what finally worked.
+
+The project sits where three things meet: **code**, **electronics** and **music**. A hum can come from a `while` loop. A drum hit can be lost in a resistor. A good delay time is chosen by ear.
 
 You don't need to know all three. Every page starts with what you hear or see, explains the idea in plain words, and leaves the details for the end. Words that come back on many pages are in the [glossary](tips/glossary.md).
 
