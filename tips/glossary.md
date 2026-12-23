@@ -170,6 +170,10 @@ How many numbers describe one second of sound. My boxes use 44,100, the same as 
 
 The step from one key of a piano to the next one, black keys included. Twelve of them make an octave, which doubles the frequency. A hundredth of a semitone is called a cent.
 
+### Serial port
+
+The two wires, usually joined to the USB socket, over which the board and a computer send each other text. The *serial monitor* is the window on the computer that shows this text, for example in the Arduino program. Both sides have to use the same speed, often 115200 baud (bits per second). A letter that came in this way once silenced my echo: [One stray letter silenced my echo](39-one-stray-letter.md).
+
 ### Tip and sleeve
 
 The contacts of an audio plug. The tip is its end and carries the sound. The sleeve is the long part next to the cable and carries the ground. A stereo plug has one more contact between them, the ring.

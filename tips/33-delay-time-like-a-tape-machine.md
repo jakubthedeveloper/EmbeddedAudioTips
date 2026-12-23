@@ -81,7 +81,7 @@ If you are choosing a sound for your own echo, save the same recording through e
 
 ## Going deeper
 
-**The program.** It is a short version of the tape in my box, without the waver and the filters. It makes no sound: it sends a steady tone of 440 Hz through the echo, changes TIME between 300 and 150 ms and prints the pitch of the echo every 50 ms. It needs only an ESP32 board and the serial monitor at 115200 baud. Uploading it replaces the program on the board, so unplug headphones and speakers first. It compiles with Arduino-ESP32 3.3.9, but it was not run on a board.
+**The program.** It is a short version of the tape in my box, without the waver and the filters. It makes no sound: it sends a steady tone of 440 Hz through the echo, changes TIME between 300 and 150 ms and prints the pitch of the echo every 50 ms. It needs only an ESP32 board and the [serial monitor](glossary.md#serial-port) at 115200 baud. Uploading it replaces the program on the board, so unplug headphones and speakers first. It compiles with Arduino-ESP32 3.3.9, but it was not run on a board.
 
 ```cpp
 #include <Arduino.h>

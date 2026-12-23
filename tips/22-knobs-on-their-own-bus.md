@@ -77,7 +77,7 @@ A *scan* calls every address and lists the ones that answer. The program for it 
 
 ### Before you solder
 
-1. Leave the panel disconnected. Plug in the USB cable. The board has two USB sockets, and only one of them goes to the serial chip (USB2 on the schematic). The other gives only power, so if the computer finds no serial port, use the other socket. Load the scan and open the serial monitor at 115200.
+1. Leave the panel disconnected. Plug in the USB cable. The board has two USB sockets, and only one of them goes to the serial chip (USB2 on the schematic). The other gives only power, so if the computer finds no [serial port](glossary.md#serial-port), use the other socket. Load the scan and open the serial monitor at 115200.
 2. With my wiring the codec's pair shows `0x10` and the panel's pair shows nothing.
 3. If the codec's pair is empty, change the panel's pins in the scan to 18 for SDA and 23 for SCL. If `0x10` appears there, your board has the codec on these two pins. Then don't use them for the panel, and look for another pair in the drawing of your board.
 4. If a different address appears on the codec's pair, your board has another codec, but the pair is taken all the same. If nothing appears on either, find the codec's pins in the drawing of your board before you connect anything.

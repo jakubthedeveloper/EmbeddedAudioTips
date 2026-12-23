@@ -190,7 +190,7 @@ build_flags = -std=gnu++17
 
 ### The BOOT button
 
-On the Audio Kit the BOOT button pulls GPIO0 and GPIO2 to ground through two transistors. GPIO0 carries the clock of the codec, so by the schematic a press while you play interrupts the clock. The program doesn't restart. That is the job of the other button, RST.
+On the Audio Kit the BOOT button pulls GPIO0 and GPIO2 to ground through two transistors. GPIO0 carries the clock of the codec, so by the schematic a press while you play interrupts the clock. The program doesn't restart. That is the job of the other button, RST. This difference once pointed me at the wrong part: [One stray letter silenced my echo](39-one-stray-letter.md).
 
 ## Where this comes from
 

@@ -80,7 +80,7 @@ Two more wrong readings can come from the box side of the chip. If A shows 0 V i
 
 1. Switch the box off and take the battery away. If the box has its own power supply, unplug it before you connect USB, so that the board never gets power from two places at once. Load [the test program](#going-deeper), which only prints what comes in.
 2. Unplug USB and connect chip pin 6 to [GPIO22](glossary.md#gpio), the RX pin of my sampler. My synthesizer uses GPIO16, but a WROVER module needs that one for its memory. [How to check a pin](26-pin-already-taken.md) has a page of its own.
-3. Plug USB in again and open the serial monitor at 115200. It should say "ready". Connect the keyboard and press a key, then let it go. For middle C you should see something like this:
+3. Plug USB in again and open the [serial monitor](glossary.md#serial-port) at 115200. It should say "ready". Connect the keyboard and press a key, then let it go. For middle C you should see something like this:
 
 ```text
 90 3C 40
@@ -143,7 +143,7 @@ The 6N137 typically needs 2.4 mA, but its datasheet promises only that 5 mA is e
 
 - Samplotron: [`midi.cpp`](https://github.com/jakubthedeveloper/Samplotron/blob/main/src/midi.cpp), the serial setup without inverting, and [`pins.h`](https://github.com/jakubthedeveloper/Samplotron/blob/main/include/pins.h), the RX pin
 - Samplotron: [the MIDI step of the build guide](https://jakubthedeveloper.github.io/Samplotron/?scene=midi-wire), with the isolated input and its 3.3 V output
-- My ESP32 synthesizer, which isn't public: the 6N137, the 3.3 V at its output and the test with a keyboard
+- My ESP32 synthesizer, which isn't public: the 6N137, the 3.3 V at its output and the test with a keyboard. How it makes its notes is in [Can a timer made for LEDs play in tune?](36-oscillator-from-an-led-timer.md)
 - [MIDI 1.0 Electrical Specification Update (CA-033)](https://midi.org/5-pin-din-electrical-specs), the loop, the resistors and pin 2
 - [6N137 datasheet, Vishay](https://www.vishay.com/docs/84732/6n137.pdf)
 - [ESP32 datasheet, Espressif](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf), section 5.3, the highest voltage on a pin

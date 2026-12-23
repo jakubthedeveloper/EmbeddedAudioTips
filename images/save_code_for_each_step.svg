@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Each code belongs to one step of the save</title>
+<desc id="description">A chain of six steps with the codes for each. 1, stop the sound: E03, for example a sound doesn&#x27;t stop. 2, load the samples for the new setup: E04 and E05, for example they could not be prepared. 3, build the text of the preset in memory: E06 and E07, for example not enough free memory. 4, write a new file: E08 to E10, for example E10, the card took only a part. 5, read it back and compare: E11 to E15, for example E15, it differs from what was sent. 6, swap the files: E16 and E17, for example E17, the new file can&#x27;t take the place of the old one. The old preset is not touched before step 6. E00 is an unknown failure. E01 and E02 mean that the save didn&#x27;t start.</desc>
+<rect width="900" height="470" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Each code belongs to one step of the save</text>
+<rect x="24" y="246" width="566" height="160" rx="10" fill="#b5daf0" opacity="0.55"/>
+<rect x="37" y="71" width="226" height="66" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="150" y="101" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">1. Stop the sound</text>
+<text x="150" y="119" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">E03</text>
+<text x="46" y="162" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">E03: a sound</text>
+<text x="46" y="180.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">doesn&#x27;t stop</text>
+<polyline points="265,104 334,104" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(334 104) rotate(0)"/>
+<rect x="337" y="71" width="226" height="66" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="450" y="101" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">2. Load the samples</text>
+<text x="450" y="119" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">E04, E05</text>
+<text x="346" y="162" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">E05: they could</text>
+<text x="346" y="180.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">not be prepared</text>
+<polyline points="565,104 634,104" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(634 104) rotate(0)"/>
+<rect x="637" y="71" width="226" height="66" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="750" y="101" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">3. Build the text</text>
+<text x="750" y="119" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">E06, E07</text>
+<text x="646" y="162" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">E06: not enough</text>
+<text x="646" y="180.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">free memory</text>
+<rect x="37" y="257" width="226" height="66" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="150" y="287" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">4. Write a new file</text>
+<text x="150" y="305" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">E08 to E10</text>
+<text x="46" y="348" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">E10: the card took</text>
+<text x="46" y="366.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">only a part</text>
+<polyline points="265,290 334,290" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(334 290) rotate(0)"/>
+<rect x="337" y="257" width="226" height="66" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="450" y="287" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">5. Read it back</text>
+<text x="450" y="305" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">E11 to E15</text>
+<text x="346" y="348" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">E15: it differs from</text>
+<text x="346" y="366.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">what was sent</text>
+<polyline points="565,290 634,290" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(634 290) rotate(0)"/>
+<rect x="637" y="257" width="226" height="66" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="750" y="287" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">6. Swap the files</text>
+<text x="750" y="305" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">E16, E17</text>
+<text x="646" y="348" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">E17: the new file</text>
+<text x="646" y="366.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">can&#x27;t take its place</text>
+<polyline points="846,139 846,214 150,214 150,255" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(150 255) rotate(90)"/>
+<text x="40" y="394" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">The card is written here, but only to a new file. The old preset is not touched.</text>
+<text x="24" y="434" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">One example for each step. The code tells you where the save stopped, not why.</text>
+<text x="24" y="456" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">E00: unknown failure. E01 and E02: the save didn&#x27;t start.</text>
+</svg>

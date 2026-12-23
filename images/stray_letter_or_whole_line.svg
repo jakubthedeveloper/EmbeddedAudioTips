@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">One letter, or a whole line?</title>
+<desc id="description">What arrives on the serial port and what happens to the echo, with the old program that took single letters and the new one that takes whole lines. The letter x alone: old muted, new plays on. The letter x and Enter: old muted, new plays on. The characters 7, question mark, x and k: old muted, new plays on. 7, then wet off and Enter: both play on, so you have to type the command again. The line wet off and Enter: the old one doesn&#x27;t know it and plays on, the new one is muted, as asked. Both versions were run on a computer.</desc>
+<rect width="900" height="440" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">One letter, or a whole line?</text>
+<text x="24" y="76" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">What arrives</text>
+<text x="600" y="76" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Old: letters</text>
+<text x="786" y="76" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">New: whole lines</text>
+<path d="M24,93H876" stroke="#cfd8e0" stroke-width="1"/>
+<rect x="24" y="106" width="32" height="32" rx="6" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="40" y="127" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">x</text>
+<text x="236" y="127" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">a stray letter</text>
+<rect x="530" y="104" width="140" height="36" rx="18" fill="#8fc7e8" stroke="#26303a" stroke-width="1.5"/>
+<text x="600" y="127" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">echo muted</text>
+<rect x="716" y="104" width="140" height="36" rx="18" fill="#ffffff" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="786" y="127" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">echo plays</text>
+<path d="M24,151H876" stroke="#cfd8e0" stroke-width="1"/>
+<rect x="24" y="164" width="32" height="32" rx="6" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="40" y="185" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">x</text>
+<rect x="62" y="164" width="70" height="32" rx="6" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="97" y="185" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">Enter</text>
+<text x="236" y="185" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">a stray letter and an end of line</text>
+<rect x="530" y="162" width="140" height="36" rx="18" fill="#8fc7e8" stroke="#26303a" stroke-width="1.5"/>
+<text x="600" y="185" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">echo muted</text>
+<rect x="716" y="162" width="140" height="36" rx="18" fill="#ffffff" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="786" y="185" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">echo plays</text>
+<path d="M24,209H876" stroke="#cfd8e0" stroke-width="1"/>
+<rect x="24" y="222" width="32" height="32" rx="6" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="40" y="243" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">7</text>
+<rect x="62" y="222" width="32" height="32" rx="6" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="78" y="243" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">?</text>
+<rect x="100" y="222" width="32" height="32" rx="6" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="116" y="243" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">x</text>
+<rect x="138" y="222" width="32" height="32" rx="6" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="154" y="243" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">k</text>
+<text x="236" y="243" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">a few stray characters</text>
+<rect x="530" y="220" width="140" height="36" rx="18" fill="#8fc7e8" stroke="#26303a" stroke-width="1.5"/>
+<text x="600" y="243" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">echo muted</text>
+<rect x="716" y="220" width="140" height="36" rx="18" fill="#ffffff" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="786" y="243" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">echo plays</text>
+<path d="M24,267H876" stroke="#cfd8e0" stroke-width="1"/>
+<rect x="24" y="280" width="32" height="32" rx="6" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="40" y="301" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">7</text>
+<rect x="62" y="280" width="70" height="32" rx="6" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="97" y="301" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">wet off</text>
+<rect x="138" y="280" width="70" height="32" rx="6" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="173" y="301" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">Enter</text>
+<text x="236" y="301" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">noise just before a command</text>
+<rect x="530" y="278" width="140" height="36" rx="18" fill="#ffffff" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="600" y="301" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">echo plays</text>
+<rect x="716" y="278" width="140" height="36" rx="18" fill="#ffffff" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="786" y="301" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">echo plays</text>
+<path d="M24,325H876" stroke="#cfd8e0" stroke-width="1"/>
+<rect x="24" y="338" width="70" height="32" rx="6" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="59" y="359" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">wet off</text>
+<rect x="100" y="338" width="70" height="32" rx="6" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="135" y="359" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">Enter</text>
+<text x="236" y="359" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">typed by a person</text>
+<rect x="530" y="336" width="140" height="36" rx="18" fill="#ffffff" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="600" y="359" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">echo plays</text>
+<rect x="716" y="336" width="140" height="36" rx="18" fill="#8fc7e8" stroke="#26303a" stroke-width="1.5"/>
+<text x="786" y="359" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">echo muted</text>
+<text x="24" y="412" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Both versions were run on a computer. The echo was on before each row.</text>
+</svg>

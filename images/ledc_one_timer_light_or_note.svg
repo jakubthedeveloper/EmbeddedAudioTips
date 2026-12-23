@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">An LED timer that plays the note E3</title>
+<desc id="description">A clock of 80,000,000 ticks a second goes to a divider, set to 118.504, which lets through one tick in about 118.5. A counter counts those ticks from 0 to 4095 and starts again. The pin is at 3.3 volts during the first half of the count and at 0 volts during the second half. One round takes 6.07 milliseconds, which is 164.81 hertz, the note E3. Below, three rounds: the counter rises like a ramp and falls back to 0, and the pin makes a square wave. The divider sets the pitch. The place where the pin goes down sets the width of the wave, which is the brightness of an LED or the tone color of a note. Calculated.</desc>
+<rect width="900" height="520" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">An LED timer that plays the note E3</text>
+<rect x="27" y="67" width="170" height="66" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="112" y="97" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Clock</text>
+<text x="112" y="115" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">80,000,000 a second</text>
+<rect x="245" y="67" width="170" height="66" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="330" y="97" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Divider</text>
+<text x="330" y="115" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">÷ 118.504</text>
+<rect x="463" y="67" width="170" height="66" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="548" y="97" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Counter</text>
+<text x="548" y="115" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0 to 4095, again</text>
+<rect x="680" y="67" width="196" height="66" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="778" y="97" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Pin</text>
+<text x="778" y="115" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">3.3 V, then 0 V</text>
+<polyline points="197,100 245,100" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(245 100) rotate(0)"/>
+<polyline points="415,100 463,100" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(463 100) rotate(0)"/>
+<polyline points="633,100 680,100" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(680 100) rotate(0)"/>
+<text x="330" y="156" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">sets the pitch</text>
+<rect x="150" y="210" width="116.667" height="226" fill="#b5daf0" opacity="0.45"/>
+<rect x="383.333" y="210" width="116.667" height="226" fill="#b5daf0" opacity="0.45"/>
+<rect x="616.667" y="210" width="116.667" height="226" fill="#b5daf0" opacity="0.45"/>
+<path d="M150,310L850,310" stroke="#cfd8e0" stroke-width="1"/>
+<text x="141" y="314" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<path d="M150,260L850,260" stroke="#cfd8e0" stroke-width="1"/>
+<text x="141" y="264" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">2048</text>
+<path d="M150,210L850,210" stroke="#cfd8e0" stroke-width="1"/>
+<text x="141" y="214" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">4095</text>
+<text x="150" y="196" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The counter</text>
+<path d="M150,436L850,436" stroke="#cfd8e0" stroke-width="1"/>
+<text x="141" y="440" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0 V</text>
+<path d="M150,366L850,366" stroke="#cfd8e0" stroke-width="1"/>
+<text x="141" y="370" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">3.3 V</text>
+<text x="150" y="352" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The pin</text>
+<polyline points="150,310 383.3,210 383.3,310 616.7,210 616.7,310 850,210 850,310" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="150,436 150,366 266.7,366 266.7,436 383.3,436 383.3,436 383.3,366 500,366 500,436 616.7,436 616.7,436 616.7,366 733.3,366 733.3,436 850,436" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="428.333,458 383.333,458" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(383.333 458) rotate(180)"/>
+<polyline points="571.667,458 616.667,458" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(616.667 458) rotate(0)"/>
+<text x="500" y="463" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">6.07 ms = 164.81 Hz</text>
+<text x="24" y="500" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Blue: the pin is on. A narrower blue part makes an LED darker. In a note it changes the tone color, not the pitch. Calculated.</text>
+</svg>

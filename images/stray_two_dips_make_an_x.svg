@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Two dips on the wire make an x</title>
+<desc id="description">The voltage on the serial wire during one character, for three cases. At rest the wire is high, 3.3 volts. For the letter x it dips twice: low for 35 microseconds, high for 35, and low for 9. For the letter w it dips three times, 9 microseconds each, with 26 between them. A single dip on its own, however long, gives no letter. The one drawn is 35 microseconds long. Calculated for 115200 baud. The noise on my box was not recorded.</desc>
+<rect width="900" height="460" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Two dips on the wire make an x</text>
+<text x="530" y="62" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">one character, 87 µs</text>
+<text x="822" y="105" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">3.3 V</text>
+<text x="822" y="146" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">0 V</text>
+<path d="M330,100V146" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M370,100V146" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M410,100V146" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M450,100V146" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M490,100V146" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M530,100V146" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M570,100V146" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M610,100V146" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M650,100V146" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M690,100V146" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M730,100V146" stroke="#cfd8e0" stroke-width="1"/>
+<rect x="330" y="100" width="160" height="46" fill="#b5daf0" opacity="0.6"/>
+<text x="410" y="166" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">35</text>
+<text x="570" y="92" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">35</text>
+<rect x="650" y="100" width="40" height="46" fill="#b5daf0" opacity="0.6"/>
+<text x="670" y="166" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">9</text>
+<polyline points="250,100 290,100 290,100 330,100 330,146 370,146 370,146 410,146 410,146 450,146 450,146 490,146 490,100 530,100 530,100 570,100 570,100 610,100 610,100 650,100 650,146 690,146 690,100 730,100 730,100 770,100 770,100 810,100" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="24" y="120" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">The letter x</text>
+<text x="24" y="142" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">two dips: echo off</text>
+<path d="M330,208V254" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M370,208V254" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M410,208V254" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M450,208V254" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M490,208V254" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M530,208V254" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M570,208V254" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M610,208V254" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M650,208V254" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M690,208V254" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M730,208V254" stroke="#cfd8e0" stroke-width="1"/>
+<rect x="330" y="208" width="40" height="46" fill="#b5daf0" opacity="0.6"/>
+<text x="350" y="274" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">9</text>
+<text x="430" y="200" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">26</text>
+<rect x="490" y="208" width="40" height="46" fill="#b5daf0" opacity="0.6"/>
+<text x="510" y="274" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">9</text>
+<text x="590" y="200" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">26</text>
+<rect x="650" y="208" width="40" height="46" fill="#b5daf0" opacity="0.6"/>
+<text x="670" y="274" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">9</text>
+<polyline points="250,208 290,208 290,208 330,208 330,254 370,254 370,208 410,208 410,208 450,208 450,208 490,208 490,254 530,254 530,208 570,208 570,208 610,208 610,208 650,208 650,254 690,254 690,208 730,208 730,208 770,208 770,208 810,208" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="24" y="228" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">The letter w</text>
+<text x="24" y="250" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">three dips: echo on</text>
+<path d="M330,316V362" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M370,316V362" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M410,316V362" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M450,316V362" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M490,316V362" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M530,316V362" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M570,316V362" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M610,316V362" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M650,316V362" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M690,316V362" stroke="#cfd8e0" stroke-width="1"/>
+<path d="M730,316V362" stroke="#cfd8e0" stroke-width="1"/>
+<rect x="330" y="316" width="160" height="46" fill="#b5daf0" opacity="0.6"/>
+<text x="410" y="382" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">35</text>
+<polyline points="250,316 290,316 290,316 330,316 330,362 370,362 370,362 410,362 410,362 450,362 450,362 490,362 490,316 530,316 530,316 570,316 570,316 610,316 610,316 650,316 650,316 690,316 690,316 730,316 730,316 770,316 770,316 810,316" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="24" y="336" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">One dip</text>
+<text x="24" y="358" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">on its own: no letter</text>
+<text x="24" y="418" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The numbers are microseconds. Calculated for 115200 baud.</text>
+<text x="24" y="436.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The noise on my box was not recorded.</text>
+</svg>

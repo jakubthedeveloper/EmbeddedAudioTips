@@ -34,7 +34,7 @@ The echo takes twice what its sound needs. When I turn TIME, the repeats bend in
 
 The third thing that wants the fast memory is the code itself. A program normally runs from the [flash](glossary.md#flash), another chip outside, and goes through the same cache as the echo. The echo kept pushing it out, so the part that makes the sound is inside too. How much that costs is in [A millisecond and a half to make the next sound](27-audio-deadline.md).
 
-The rule works for a sampler as well. Samplotron, my sampler, keeps as many of its recordings outside as fit, and each one is read in order, like an echo.
+The rule works for a sampler as well. Samplotron, my sampler, keeps as many of its recordings outside as fit, and each one is read in order, like an echo. The ones that don't fit [play from the card](37-long-samples-from-a-slow-card.md).
 
 ## When the echo stops being calm
 
@@ -73,7 +73,7 @@ If your board has no memory outside, store the echo with 2 bytes per sample inst
 You need only the board and a USB cable. The program below makes no sound, but **unplug headphones and speakers first**, because a board can make noise while it is being programmed.
 
 1. **Switch the outside memory on.** In the Arduino IDE choose your board and set Tools > PSRAM to Enabled. In PlatformIO add `-DBOARD_HAS_PSRAM` to `build_flags`. Leave GPIO16 and GPIO17 free, because on a module with PSRAM the memory usually needs them, see [Is this pin of my ESP32 really free?](26-pin-already-taken.md)
-2. **See how much you have.** Upload the program from "Going deeper" (it needs version 3 of Arduino-ESP32 and replaces the program on the board), open the serial monitor at 115200 baud and press the reset button on the board. If "outside" says 0 bytes, the module has no such memory or the setting is missing. A module with 8 MB, like mine, shows 4,194,304.
+2. **See how much you have.** Upload the program from "Going deeper" (it needs version 3 of Arduino-ESP32 and replaces the program on the board), open the [serial monitor](glossary.md#serial-port) at 115200 baud and press the reset button on the board. If "outside" says 0 bytes, the module has no such memory or the setting is missing. A module with 8 MB, like mine, shows 4,194,304.
 3. **Look at the largest piece inside, not at the sum.** It's in the lines under "before", and it is the longest single strip you can have there. Compare it with your own multiplication.
 4. **See where the pieces landed.** The echo should be outside. The first reverb asks for the fast memory and should be inside. The second one uses plain `malloc`, and with the outside memory switched on it should land outside. On a board without that memory the echo gets NOWHERE and both reverbs land inside, if there is room.
 5. **Ask the same about your own program.** Copy `whereIs()` into it and print the answer for every large piece, once, after they are all created. If one says NOWHERE, make it shorter or cut it in two, and don't let the program play without it. Fill every piece with zeros before the first sound, because old values in it can play as a loud noise.

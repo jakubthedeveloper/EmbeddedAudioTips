@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 482" width="900" height="482" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Same letter, same checksum</title>
+<desc id="description">A table with four results of the test. The program reads the files twice at 4, 10 and 20 megahertz, and the last column is the original on the computer. The same letter means the same checksum. 1, all the same: 20 megahertz is fine for these files. 2, only 20 megahertz differs: it is too fast here, use 10. 3, the two rounds differ also at 4 megahertz: slower is not enough, check the wires, the slot and the card. 4, all the same on the card, but different on the computer: the file on the card is different, copy it again. A read error or a missing file counts as a different letter. On the computer, compare file by file with the list from the first round. Follows from how the program works, not measured.</desc>
+<rect width="900" height="482" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Same letter, same checksum</text>
+<text x="90" y="74" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">4 MHz</text>
+<text x="220" y="74" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">10 MHz</text>
+<text x="350" y="74" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">20 MHz</text>
+<text x="480" y="74" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">computer</text>
+<text x="570" y="74" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">What it means</text>
+<rect x="46" y="101" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="67" y="128" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="92" y="101" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="113" y="128" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="176" y="101" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="197" y="128" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="222" y="101" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="243" y="128" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="306" y="101" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="327" y="128" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="352" y="101" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="373" y="128" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="459" y="101" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="480" y="128" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<text x="570" y="127" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">20 MHz is fine for these files.</text>
+<rect x="46" y="173" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="67" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="92" y="173" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="113" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="176" y="173" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="197" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="222" y="173" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="243" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="306" y="173" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="327" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="352" y="173" width="42" height="42" rx="6" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="373" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#f3f6f9">B</text>
+<rect x="459" y="173" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="480" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<text x="570" y="199" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">20 MHz is too fast here. Use 10.</text>
+<rect x="46" y="245" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="67" y="272" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="92" y="245" width="42" height="42" rx="6" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="113" y="272" font-size="17" font-weight="600" text-anchor="middle" fill="#f3f6f9">B</text>
+<rect x="176" y="245" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="197" y="272" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="222" y="245" width="42" height="42" rx="6" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="243" y="272" font-size="17" font-weight="600" text-anchor="middle" fill="#f3f6f9">B</text>
+<rect x="306" y="245" width="42" height="42" rx="6" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="327" y="272" font-size="17" font-weight="600" text-anchor="middle" fill="#f3f6f9">B</text>
+<rect x="352" y="245" width="42" height="42" rx="6" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="373" y="272" font-size="17" font-weight="600" text-anchor="middle" fill="#f3f6f9">C</text>
+<rect x="459" y="245" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="480" y="272" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<text x="570" y="262" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">Slower is not enough. Check the</text>
+<text x="570" y="281.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">wires, the slot and the card.</text>
+<rect x="46" y="317" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="67" y="344" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="92" y="317" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="113" y="344" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="176" y="317" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="197" y="344" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="222" y="317" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="243" y="344" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="306" y="317" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="327" y="344" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="352" y="317" width="42" height="42" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="373" y="344" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">A</text>
+<rect x="459" y="317" width="42" height="42" rx="6" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="480" y="344" font-size="17" font-weight="600" text-anchor="middle" fill="#f3f6f9">B</text>
+<text x="570" y="334" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">The file on the card is different.</text>
+<text x="570" y="353.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">Copy it again.</text>
+<text x="24" y="414" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Two letters are two rounds at one speed. A read error or a missing file counts as a different letter.</text>
+<text x="24" y="436" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Computer: compare file by file with the list from the first round.</text>
+<text x="24" y="460" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Follows from how the program works, not measured.</text>
+</svg>

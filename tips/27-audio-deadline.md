@@ -12,7 +12,7 @@ Can such a small processor keep up? This was one of the main risks in the projec
 
 The program doesn't make the numbers of the sound (samples) one at a time. It makes 64 of them, passes them on and starts the next 64. Such a packet is called a *block*, and mine lasts 1.45 milliseconds. While one block plays, the program has to make the next one. That is the deadline, and it comes 689 times a second.
 
-A block that isn't ready leaves a hole. My box plays silence there. Another program may repeat an old piece of sound, as in [Stuttering when sounds overlap](30-stuttering-when-sounds-overlap.md). One hole is a click, and many in a row make the sound rough and broken.
+A block that isn't ready leaves a hole. My box plays silence there. Another program may repeat an old piece of sound, as in [Stuttering when sounds overlap](30-stuttering-when-sounds-overlap.md). One hole is a click, and many in a row make the sound rough and broken. A simple tone can also come from [a timer inside the ESP32](36-oscillator-from-an-led-timer.md), which needs no blocks and has no deadline.
 
 ![Three time strips, one column is 1.45 milliseconds, the length of one block. When every block takes 65 percent of a column to make, each one is ready in time and there are no gaps. When every block takes 135 percent, there is a column of silence after two or three blocks, and in the long run about a quarter of the sound is missing. The third strip is an example with one spare block that waits: one block takes 129 percent and the others 92, the late block is covered and there are no gaps. Calculated examples, for a program that plays silence when a block is late.](../images/deadline_ready_or_late.svg)
 

@@ -120,7 +120,7 @@ void loop() {
 }
 ```
 
-1. Open the serial monitor at 115200. It prints the number of the way each time it changes, and the time for one picture in microseconds.
+1. Open the [serial monitor](glossary.md#serial-port) at 115200. It prints the number of the way each time it changes, and the time for one picture in microseconds.
 2. Start with `MOVE = false`. The wave stands still, so everything that blinks is flicker and not movement.
 3. Watch the three ways. In the first, column by column, the picture should stand still. In the second only the wave goes dark, so it can look weaker or tremble. In the third the whole picture should blink.
 4. If the picture blinks in the first way too, the drawing is probably not the reason. Check the backlight (the lamp behind the screen) and its supply.

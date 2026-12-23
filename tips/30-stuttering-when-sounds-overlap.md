@@ -66,7 +66,7 @@ That version also had new short fades at both ends of every sound. They can't be
    | grow | below the limit | Something holds the program up between the blocks. Go to step 4. |
 
 4. Take the other suspects away one at a time:
-   - **The SD card.** Play the same sounds from memory instead of from the card. If the stutter stops, the program waits for the card. Blocks don't make that wait shorter. In my sampler the card now has a reader of its own that works ahead.
+   - **The SD card.** Play the same sounds from memory instead of from the card. If the stutter stops, the program waits for the card. Blocks don't make that wait shorter. In my sampler the card now has [a reader of its own that works ahead](37-long-samples-from-a-slow-card.md). If you make the card faster, [test the new speed by reading](38-sd-card-that-lied.md), because a card can start without an error and fail later.
    - **The screen.** Switch the drawing off for a test. If the stutter stops, the screen takes time from the sound. Give the drawing to [the other core](29-two-cores.md) (the ESP32 has two processors in one chip), or [draw less](23-screen-without-flicker.md).
 5. Send blocks instead, then repeat step 1 with the same sounds. If it still stutters, add the timer and go to step 3.
 

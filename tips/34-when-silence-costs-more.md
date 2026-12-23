@@ -155,7 +155,7 @@ int main() {
 
    The difference is bigger here than in my reverb, because this program does almost nothing else.
 
-2. **On the ESP32**, turn down the mixer or the headphones if the board is connected to them, because it may thump. Upload the program (it replaces the one on the board) and open the serial monitor at 115200. Here the times are in clock ticks, so compare them only with each other.
+2. **On the ESP32**, turn down the mixer or the headphones if the board is connected to them, because it may thump. Upload the program (it replaces the one on the board) and open the [serial monitor](glossary.md#serial-port) at 115200. Here the times are in clock ticks, so compare them only with each other.
 
 What the first line, without the rounding, tells you:
 

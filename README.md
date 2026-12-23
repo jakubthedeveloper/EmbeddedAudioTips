@@ -54,6 +54,11 @@ You don't need to know all three. Every page starts with what you hear or see, e
 - 33 [Changing delay time like a tape machine](tips/33-delay-time-like-a-tape-machine.md): how the repeats bend in pitch when you turn TIME, and why the old ones don't come back in tune.
 - 34 [When silence costs more than sound](tips/34-when-silence-costs-more.md): how the end of a reverb slowed the program down on a computer, and why my echo rounds tiny numbers to zero.
 - 35 [How late is my echo?](tips/35-how-late-is-my-echo.md): measuring the delay through the whole box, making it the same every time, and why I don't subtract it.
+- 36 [Can a timer made for LEDs play in tune?](tips/36-oscillator-from-an-led-timer.md): why whole hertz put the low notes out of tune, and how the same timer gets within a cent.
+- 37 [Long samples from a slow card](tips/37-long-samples-from-a-slow-card.md): why my sampler keeps the start of every long sound in memory and fetches the rest while it plays.
+- 38 [The SD card that worked, but lied](tips/38-sd-card-that-lied.md): why a good start of the card proves little, and how to test a speed before you trust it.
+- 39 [One stray letter silenced my echo](tips/39-one-stray-letter.md): how a single character on the serial port could mute the box, and why commands are now whole lines.
+- 40 [The bug that hides when you plug in USB](tips/40-bug-that-hides-on-usb.md): showing the failed step on the box's own screen, and saving a preset so that a failure doesn't destroy the old one.
 
 More pages are planned.
 

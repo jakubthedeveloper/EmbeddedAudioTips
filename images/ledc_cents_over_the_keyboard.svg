@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">How far each key of a piano would be out of tune</title>
+<desc id="description">Bars for the 88 keys of a piano, in cents, hundredths of a semitone. Gray: the pitch is rounded to the nearest whole hertz. The lowest key, A0, is 31 cents off, C1 16 and E2 9, and above C sharp 3 no key is more than 5 cents off. Keys such as A1 with exactly 55 hertz are right. Blue: the divider is set directly. No key is more than 0.7 cents off, so the blue line stays at the bottom. A dotted line marks 7 cents, the distance I put between my two oscillators on purpose. Sharp or flat is not shown. Calculated.</desc>
+<rect width="900" height="470" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">How far each key of a piano would be out of tune</text>
+<path d="M70,370L870,370" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="374" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<path d="M70,292.286L870,292.286" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="296.286" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">10</text>
+<path d="M70,214.571L870,214.571" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="218.571" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">20</text>
+<path d="M70,136.857L870,136.857" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="140.857" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">30</text>
+<text x="70" y="84" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">cents off, a hundredth of a semitone each</text>
+<rect x="75.8" y="127.5" width="6.4" height="242.5" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="84.8" y="307.4" width="6.4" height="62.6" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="93.8" y="312.4" width="6.4" height="57.6" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="102.8" y="248.4" width="6.4" height="121.6" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="111.7" y="233.9" width="6.4" height="136.1" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="120.7" y="263.4" width="6.4" height="106.6" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="129.7" y="332.3" width="6.4" height="37.7" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="138.7" y="303.4" width="6.4" height="66.6" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="147.7" y="263.6" width="6.4" height="106.4" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="156.7" y="297.2" width="6.4" height="72.8" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="165.7" y="369.9" width="6.4" height="0.1" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="174.7" y="347.5" width="6.4" height="22.5" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="183.7" y="370.0" width="6.4" height="0.0" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="192.6" y="307.4" width="6.4" height="62.6" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="201.6" y="312.4" width="6.4" height="57.6" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="210.6" y="286.2" width="6.4" height="83.8" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="219.6" y="312.4" width="6.4" height="57.6" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="228.6" y="293.5" width="6.4" height="76.5" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="237.6" y="332.4" width="6.4" height="37.6" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="246.6" y="303.3" width="6.4" height="66.7" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="255.6" y="322.7" width="6.4" height="47.3" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="264.6" y="297.2" width="6.4" height="72.8" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="273.5" y="369.7" width="6.4" height="0.3" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="282.5" y="347.5" width="6.4" height="22.5" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="291.5" y="369.9" width="6.4" height="0.1" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="300.5" y="317.1" width="6.4" height="52.9" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="309.5" y="318.7" width="6.4" height="51.3" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="318.5" y="350.8" width="6.4" height="19.2" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="327.5" y="330.3" width="6.4" height="39.7" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="336.5" y="354.8" width="6.4" height="15.2" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="345.5" y="332.2" width="6.4" height="37.8" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="354.4" y="354.8" width="6.4" height="15.2" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="363.4" y="340.1" width="6.4" height="29.9" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="372.4" y="369.8" width="6.4" height="0.2" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="381.4" y="369.7" width="6.4" height="0.3" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="390.4" y="347.2" width="6.4" height="22.8" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="399.4" y="369.8" width="6.4" height="0.2" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="408.4" y="365.4" width="6.4" height="4.6" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="417.4" y="366.9" width="6.4" height="3.1" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="426.4" y="350.8" width="6.4" height="19.2" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="435.3" y="360.8" width="6.4" height="9.2" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="444.3" y="354.8" width="6.4" height="15.2" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="453.3" y="364.7" width="6.4" height="5.3" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="462.3" y="355.2" width="6.4" height="14.8" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="471.3" y="360.9" width="6.4" height="9.1" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="480.3" y="369.7" width="6.4" height="0.3" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="489.3" y="369.7" width="6.4" height="0.3" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="498.3" y="360.3" width="6.4" height="9.7" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="507.2" y="369.6" width="6.4" height="0.4" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="516.2" y="364.8" width="6.4" height="5.2" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="525.2" y="366.2" width="6.4" height="3.8" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="534.2" y="363.9" width="6.4" height="6.1" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="543.2" y="361.5" width="6.4" height="8.5" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="552.2" y="362.3" width="6.4" height="7.7" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="561.2" y="363.8" width="6.4" height="6.2" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="570.2" y="365.2" width="6.4" height="4.8" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="579.2" y="361.8" width="6.4" height="8.2" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="588.1" y="369.7" width="6.4" height="0.3" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="597.1" y="369.2" width="6.4" height="0.8" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="606.1" y="364.0" width="6.4" height="6.0" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="615.1" y="369.6" width="6.4" height="0.4" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="624.1" y="364.8" width="6.4" height="5.2" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="633.1" y="367.5" width="6.4" height="2.5" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="642.1" y="364.9" width="6.4" height="5.1" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="651.1" y="368.0" width="6.4" height="2.0" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="660.1" y="365.1" width="6.4" height="4.9" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="669.0" y="364.5" width="6.4" height="5.5" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="678.0" y="365.9" width="6.4" height="4.1" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="687.0" y="368.8" width="6.4" height="1.2" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="696.0" y="368.3" width="6.4" height="1.7" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="705.0" y="369.2" width="6.4" height="0.8" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="714.0" y="369.3" width="6.4" height="0.7" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="723.0" y="369.6" width="6.4" height="0.4" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="732.0" y="367.7" width="6.4" height="2.3" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="741.0" y="364.9" width="6.4" height="5.1" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="749.9" y="369.5" width="6.4" height="0.5" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="758.9" y="369.0" width="6.4" height="1.0" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="767.9" y="365.4" width="6.4" height="4.6" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="776.9" y="368.8" width="6.4" height="1.2" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="785.9" y="369.4" width="6.4" height="0.6" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="794.9" y="367.4" width="6.4" height="2.6" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="803.9" y="368.3" width="6.4" height="1.7" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="812.9" y="366.6" width="6.4" height="3.4" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="821.9" y="369.3" width="6.4" height="0.7" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="830.8" y="365.7" width="6.4" height="4.3" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="839.8" y="367.3" width="6.4" height="2.7" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="848.8" y="364.5" width="6.4" height="5.5" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<rect x="857.8" y="364.9" width="6.4" height="5.1" fill="#bac6d0" stroke="#738292" stroke-width="1"/>
+<polyline points="70,315.6 870,315.6" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="870" y="306.6" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">7 cents: how far apart I set my two oscillators on purpose</text>
+<polyline points="79.0,370.0 88.0,370.0 97.0,370.0 106.0,370.0 114.9,370.0 123.9,370.0 132.9,370.0 141.9,370.0 150.9,370.0 159.9,370.0 168.9,370.0 177.9,370.0 186.9,370.0 195.8,370.0 204.8,370.0 213.8,370.0 222.8,369.9 231.8,370.0 240.8,369.9 249.8,369.9 258.8,370.0 267.8,370.0 276.7,370.0 285.7,369.9 294.7,369.9 303.7,369.9 312.7,369.9 321.7,369.8 330.7,369.9 339.7,369.8 348.7,369.9 357.6,369.9 366.6,369.8 375.6,369.8 384.6,369.7 393.6,369.8 402.6,369.8 411.6,369.8 420.6,369.8 429.6,369.8 438.5,369.7 447.5,369.8 456.5,369.7 465.5,369.7 474.5,369.7 483.5,369.7 492.5,369.7 501.5,369.6 510.4,369.6 519.4,369.8 528.4,369.8 537.4,369.5 546.4,369.5 555.4,369.8 564.4,369.5 573.4,369.4 582.4,369.3 591.3,369.7 600.3,369.2 609.3,369.3 618.3,369.6 627.3,369.8 636.3,369.8 645.3,369.5 654.3,369.0 663.3,368.6 672.2,368.8 681.2,369.4 690.2,368.8 699.2,368.3 708.2,369.2 717.2,369.3 726.2,369.6 735.2,367.7 744.2,369.8 753.1,369.5 762.1,369.0 771.1,368.2 780.1,368.8 789.1,369.4 798.1,367.4 807.1,368.3 816.1,366.6 825.1,369.3 834.0,365.7 843.0,367.3 852.0,364.9 861.0,364.9" fill="none" stroke="#3b8fc6" stroke-width="3.5"/>
+<path d="M70,370L870,370" stroke="#5b6874" stroke-width="1"/>
+<text x="78.9888" y="389" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">A0</text>
+<text x="141.91" y="389" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">E1</text>
+<text x="249.775" y="389" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">E2</text>
+<text x="357.64" y="389" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">E3</text>
+<text x="465.506" y="389" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">E4</text>
+<text x="573.371" y="389" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">E5</text>
+<text x="681.236" y="389" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">E6</text>
+<text x="789.101" y="389" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">E7</text>
+<text x="861.011" y="389" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">C8</text>
+<text x="88.9888" y="130.544" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">A0: 31</text>
+<text x="249.775" y="269.319" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">E2, the low string of a guitar: 8.6</text>
+<polyline points="249.775,275.319 249.775,300.319" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(249.775 300.319) rotate(90)"/>
+<rect x="70" y="416" width="16" height="16" fill="#bac6d0" stroke="#738292"/>
+<text x="96" y="429" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">rounded to the nearest whole hertz</text>
+<polyline points="400,424 434,424" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="444" y="429" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">divider set directly: never more than 0.7</text>
+<text x="70" y="455" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Calculated for the classic ESP32, 80 MHz and a counter of 4096. Sharp or flat is not shown.</text>
+</svg>

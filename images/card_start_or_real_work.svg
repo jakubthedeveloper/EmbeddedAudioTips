@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The start reads too little to notice a rare fault</title>
+<desc id="description">Bars that show how often no bad block turns up, in two groups. When 1 block in 1,000 is bad: 99.7 percent for the start of the card, which reads 3 blocks, 77 percent for my check with 256 blocks, and below 1 percent for 30 seconds of mono sound with 5,168 blocks. When 1 block in 100 is bad: 97 percent for the start, 8 percent for my check and 0 percent for the sound. The more blocks you read, the sooner you meet a bad one. Calculated, as if every block failed by chance on its own. Real faults often come in groups. A block is 512 bytes, and a bad one still can&#x27;t be read after the library has tried again.</desc>
+<rect width="900" height="490" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The start reads too little to notice a rare fault</text>
+<text x="24" y="58" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The more blocks you read, the sooner you meet a bad one</text>
+<path d="M80,340L870,340" stroke="#cfd8e0" stroke-width="1"/>
+<text x="71" y="344" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0 %</text>
+<path d="M80,289.13L870,289.13" stroke="#cfd8e0" stroke-width="1"/>
+<text x="71" y="293.13" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">25 %</text>
+<path d="M80,238.261L870,238.261" stroke="#cfd8e0" stroke-width="1"/>
+<text x="71" y="242.261" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">50 %</text>
+<path d="M80,187.391L870,187.391" stroke="#cfd8e0" stroke-width="1"/>
+<text x="71" y="191.391" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">75 %</text>
+<path d="M80,136.522L870,136.522" stroke="#cfd8e0" stroke-width="1"/>
+<text x="71" y="140.522" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">100 %</text>
+<text x="80" y="92" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">How often no bad block turns up</text>
+<path d="M80,340L870,340" stroke="#5b6874" stroke-width="1"/>
+<path d="M114.1,340V141.132q0,-4 4,-4H184.1q4,0 4,4V340Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="151.1" y="129.132" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">99.7 %</text>
+<text x="151.1" y="360" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">the start</text>
+<text x="151.1" y="379" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">3 blocks</text>
+<path d="M240.5,340V186.499q0,-4 4,-4H310.5q4,0 4,4V340Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="277.5" y="174.499" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">77 %</text>
+<text x="277.5" y="360" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">my check</text>
+<text x="277.5" y="379" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">256 blocks</text>
+<path d="M366.9,340V340q0,-1.15601 4,-1.15601H436.9q4,0 4,1.15601V340Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="403.9" y="330.844" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">below 1 %</text>
+<text x="403.9" y="360" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">30 s of mono sound</text>
+<text x="403.9" y="379" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">5,168 blocks</text>
+<text x="277.5" y="412" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">1 block in 1,000 is bad</text>
+<path d="M509.1,340V146.565q0,-4 4,-4H579.1q4,0 4,4V340Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="546.1" y="134.565" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">97 %</text>
+<text x="546.1" y="360" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">the start</text>
+<text x="546.1" y="379" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">3 blocks</text>
+<path d="M635.5,340V328.472q0,-4 4,-4H705.5q4,0 4,4V340Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="672.5" y="316.472" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">8 %</text>
+<text x="672.5" y="360" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">my check</text>
+<text x="672.5" y="379" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">256 blocks</text>
+<path d="M761.9,340V340q0,-0 4,-0H831.9q4,0 4,0V340Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="798.9" y="332" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">0 %</text>
+<text x="798.9" y="360" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">30 s of mono sound</text>
+<text x="798.9" y="379" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">5,168 blocks</text>
+<text x="672.5" y="412" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">1 block in 100 is bad</text>
+<text x="24" y="450" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Calculated, as if every block failed by chance on its own. Real faults often come in groups.</text>
+<text x="24" y="472" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">A block is 512 bytes. A bad block is one that still can&#x27;t be read after the library has tried again.</text>
+</svg>
