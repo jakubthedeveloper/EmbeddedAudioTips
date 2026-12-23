@@ -44,7 +44,7 @@ This is what the clock makes of my recording:
 
 The engine also starts and stops the drums. Above 500 turns a minute the program sends MIDI Start, and below 200 it sends Stop. The space between the two numbers keeps the drums from switching on and off when the engine is just at the limit. If no answer comes for two seconds, the program treats the engine as switched off.
 
-Then I took the whole thing to the car. With every push on the gas the beat sped up, it calmed down together with the engine, and when I switched the engine off, the drums stopped too.
+Then I took the whole thing to the car. With every push on the gas the beat sped up, it calmed down together with the engine, and when I switched the engine off, the drums stopped too. You can see and hear it in [a film from the parked car](https://www.youtube.com/watch?v=1Vask22Z1ow), a bit over a minute long.
 
 ## Why this way
 
@@ -338,6 +338,7 @@ MIDI needs about 5 mA. I took 47 Ω because I had it. The MIDI specification giv
 
 ## Where this comes from
 
+- [I Turned My Car Into a Drum Machine Tempo Controller](https://www.youtube.com/watch?v=1Vask22Z1ow), my film of the complete program at work
 - My car tempo project, which isn't public: the two test programs, the complete one, the notes and the recording from the car
 - [ELM327 datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/8/3/ELM327DS.pdf), the questions, the extra `1` and the warning about older cars
 - [OBD-II PIDs](https://en.wikipedia.org/wiki/OBD-II_PIDs) on Wikipedia, the list of questions and how to read the answers
