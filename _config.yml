@@ -12,6 +12,17 @@ repository: jakubthedeveloper/EmbeddedAudioTips
 
 theme: jekyll-theme-primer
 
+# The picture shown when somebody shares a link to any page.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/social-card.png
+        width: 1200
+        height: 630
+        alt: Embedded Audio Tips
+
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
