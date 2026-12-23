@@ -198,6 +198,10 @@ Two resistors in a row that pass on a fixed part of a voltage. A potentiometer d
 
 A sound file without compression: a short description at the start, then the samples one after another. It is large, but a program can read it and write it with little work. That's why samplers and test programs use it. You can make one yourself in [Listen before you flash](43-listen-before-you-flash.md).
 
+## Questions or ideas?
+
+If you have a question about a word on this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Sharing this page
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.

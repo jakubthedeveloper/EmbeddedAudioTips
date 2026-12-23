@@ -150,6 +150,10 @@ void loop() {
 - DubVoxBox: [platform facts](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/platform/FACTS.md) with the pages of the data sheets, and [the commit that switched the outside memory on](https://github.com/jakubthedeveloper/DubVoxBox/commit/d35db2a)
 - Samplotron: [`sample_ram_manager.cpp`](https://github.com/jakubthedeveloper/Samplotron/blob/main/src/sample_ram_manager.cpp), the recordings outside
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If you now know where your echo and your reverb should live, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

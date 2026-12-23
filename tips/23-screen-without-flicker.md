@@ -162,6 +162,10 @@ for (int16_t x = 0; x < width_; ++x) {
 - Samplotron: [`display_ssd1309.cpp`](https://github.com/jakubthedeveloper/Samplotron/blob/main/src/display_ssd1309.cpp), the picture built in memory. `clearBuffer()` clears the memory and not the screen, and `sendBuffer()` sends the finished picture.
 - [TFT_eSPI](https://github.com/Bodmer/TFT_eSPI), the library that sends the dots. The calculations count what version 2.5.43 sends.
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If the picture on your screen stands still now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

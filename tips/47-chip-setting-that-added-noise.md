@@ -153,6 +153,10 @@ Look for `RMS level dB` in the result. For the other parts write `12:17`, `22:27
 - DubVoxBox: [FACTS.md](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/platform/FACTS.md), what the reset button does on this board
 - Everest Semiconductor: [ES8388 datasheet](https://www.armdesigner.com/download/ES8388_datasheet.pdf) (revision 5.0, sections 6.1.1, 6.1.3, 6.1.4 and 8.5) and [ES8388 user guide](https://dl.radxa.com/rock2/docs/hw/ds/ES8388%20user%20Guide.pdf) (2011, sections 6 and 10)
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If you found the setting that made your box noisy, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

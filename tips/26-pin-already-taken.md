@@ -202,6 +202,10 @@ On the Audio Kit the BOOT button pulls GPIO0 and GPIO2 to ground through two tra
 - [ESP32 datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf), the pins read at start, the extra memory and the resistors inside
 - Espressif: [notes on every pin](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/gpio.html) and [the manual of the DevKitC](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html), with GPIO16 and 17 on a WROVER
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If this page helped you find a free pin before you soldered, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

@@ -166,6 +166,10 @@ One stage already does most of the work. If your sound never starts from silence
 - DubVoxBox: [`tone_filter.cpp`](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/lib/fx_core/src/effects/tone_filter.cpp), the glide every 16 samples, and [`click_detector.h`](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/lib/fx_test_support/src/click_detector.h), the test for clicks
 - DubVoxBox: [the analog board](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/analog/README.md), the pedal by ear
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your knobs turn without a rasp now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

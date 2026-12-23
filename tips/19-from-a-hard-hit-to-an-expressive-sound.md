@@ -155,6 +155,10 @@ PITCH DROP goes up to 4.5 octaves and PITCH VEL up to 36 semitones, which is thr
 - The changes: [the first drum](https://github.com/jakubthedeveloper/RudeBox/commit/245713c), [8 samples](https://github.com/jakubthedeveloper/RudeBox/commit/a67f102), [the first AMP VEL](https://github.com/jakubthedeveloper/RudeBox/commit/ae921da), [the rest of the block, the higher scale, the 55% and PITCH VEL](https://github.com/jakubthedeveloper/RudeBox/commit/1aadb03), [128 samples](https://github.com/jakubthedeveloper/RudeBox/commit/1cadf1e), [printing the whole wave](https://github.com/jakubthedeveloper/RudeBox/commit/c9265a7), on the branch `button-trigger-polarity`
 - [RudeBox README](https://github.com/jakubthedeveloper/RudeBox/blob/main/README.md#controls), what each knob does
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your pad feels like an instrument now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

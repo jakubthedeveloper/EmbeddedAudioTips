@@ -344,6 +344,10 @@ MIDI needs about 5 mA. I took 47 Ω because I had it. The MIDI specification giv
 - [OBD-II PIDs](https://en.wikipedia.org/wiki/OBD-II_PIDs) on Wikipedia, the list of questions and how to read the answers
 - [MIDI 1.0 Electrical Specification Update (CA-033)](https://midi.org/5-pin-din-electrical-specs), the output circuit for 3.3 V
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If something stranger than a metronome sets your tempo now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

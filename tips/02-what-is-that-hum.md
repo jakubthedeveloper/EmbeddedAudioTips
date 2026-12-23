@@ -98,6 +98,10 @@ Check the DMA buffer size too (DMA moves sound to the codec, the chip that turns
 - [1a66505](https://github.com/jakubthedeveloper/DubVoxBox/commit/1a66505) and [e74a1f1](https://github.com/jakubthedeveloper/DubVoxBox/commit/e74a1f1): 100 Hz moved from the mains to the control scan
 - [9742c9b](https://github.com/jakubthedeveloper/DubVoxBox/commit/9742c9b): the busy firmware, and 100 Hz down to −87.3 dBFS
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If you know what hums in your box now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

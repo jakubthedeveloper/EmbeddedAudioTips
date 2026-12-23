@@ -104,6 +104,10 @@ All in the public [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) re
 - [Analog notes](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/analog/README.md), for the 8 dB, the 46.9 ms and the analog board
 - [`codec_settings.cpp`](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/lib/fx_device/src/device/codec_settings.cpp), the codec registers
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If this page helped you decide what to keep analog, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

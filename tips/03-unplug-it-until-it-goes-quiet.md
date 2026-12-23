@@ -125,6 +125,10 @@ Don't copy the two ground cuts, for the reason in the safety list above.
   - [e74a1f1](https://github.com/jakubthedeveloper/DubVoxBox/commit/e74a1f1): GAIN checked again
   - [cc41ddb](https://github.com/jakubthedeveloper/DubVoxBox/commit/cc41ddb): listening straight at J2
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If you found the part that hums, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

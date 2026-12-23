@@ -129,6 +129,10 @@ All in the public [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) re
 - [`steady_load.cpp`](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/lib/fx_device_drivers/src/steady_load.cpp), the fix
 - Commits: [the first callback](https://github.com/jakubthedeveloper/DubVoxBox/commit/1fbc405), [the version in flash](https://github.com/jakubthedeveloper/DubVoxBox/commit/06e75da), [back in IRAM](https://github.com/jakubthedeveloper/DubVoxBox/commit/bf79b34)
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your box is quieter now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

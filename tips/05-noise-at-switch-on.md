@@ -121,6 +121,10 @@ One test shows that the box that ran the check is not silent at first. Another s
 - RudeBox: [`es8388.cpp`](https://github.com/jakubthedeveloper/RudeBox/blob/main/src/es8388.cpp), [`application.cpp`](https://github.com/jakubthedeveloper/RudeBox/blob/main/src/application.cpp) and the [pop after silence](https://github.com/jakubthedeveloper/RudeBox/commit/6be0d1e)
 - ES8388 datasheet (revision 5.0), Everest Semiconductor
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your box switches on quietly now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

@@ -136,6 +136,10 @@ All in the public [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) re
 
 The limits of the op-amp come from the [TL074 datasheet](https://www.ti.com/lit/ds/symlink/tl074.pdf) (Texas Instruments).
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your microphone and your ESP32 work together now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

@@ -215,6 +215,10 @@ And from Espressif:
 
 - [ESP32 Technical Reference Manual](https://documentation.espressif.com/esp32_technical_reference_manual_en.pdf), table 6.10-1, the state of every pin after a reset
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If you found the mute before you repaired a healthy codec, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

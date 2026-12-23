@@ -116,6 +116,10 @@ The first is a volume in the code by another name. The second works at the analo
 - Samplotron: [audio output](https://github.com/jakubthedeveloper/Samplotron/blob/main/docs/documentation.md#audio-output-grounding-and-power)
 - The [ES8388 data sheet](https://www.armdesigner.com/download/ES8388_datasheet.pdf), for its noise and its volume registers
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If this page helped you choose your volume knob, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

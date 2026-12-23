@@ -125,6 +125,10 @@ I wanted it below one step, and 160 ms was the fastest of these that gives it.
 - DubVoxBox: [the task: control conditioning](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/tasks/T11a-control-conditioning.md), with the reasons and the calculation behind 160 ms
 - DubVoxBox: [measurements on the device](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/device/stage-2.md), "Knobs at rest"
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your knobs stand still now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

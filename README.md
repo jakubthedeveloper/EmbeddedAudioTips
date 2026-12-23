@@ -99,6 +99,10 @@ All diagrams are drawn by the Python scripts in [diagrams/](https://github.com/j
 python3 diagrams/build.py
 ```
 
+## Questions or ideas?
+
+If you have a question about one of these pages, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## License
 
 The texts and diagrams are under [CC BY 4.0](https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/LICENSE): you can share and change them if you credit me and link to the original. The code shown on the pages and the Python scripts in `diagrams/` are under the [MIT license](https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/diagrams/LICENSE).

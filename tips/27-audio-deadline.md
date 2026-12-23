@@ -202,6 +202,10 @@ All in the public [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) re
 - [`esp32_fast_build.py`](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/lib/fx_core/esp32_fast_build.py), the settings of the sound code, and [`hot_code_check.sh`](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/tools/hot_code_check.sh), the check for IRAM
 - [The device plan](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/DEVICE_PLAN.md), task D3, with the options I rejected and the share of the reverb
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your sound is ready in time now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

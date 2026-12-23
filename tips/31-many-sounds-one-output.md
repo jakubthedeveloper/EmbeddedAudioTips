@@ -193,6 +193,10 @@ All in the public [Samplotron](https://github.com/jakubthedeveloper/Samplotron) 
 - [documentation.md, "Mixing level policy"](https://github.com/jakubthedeveloper/Samplotron/blob/main/docs/documentation.md#mixing-level-policy), the options and why they were rejected
 - Commits: [dividing by the number of sounds](https://github.com/jakubthedeveloper/Samplotron/commit/7534f78), [the new mixer](https://github.com/jakubthedeveloper/Samplotron/commit/0ee2330), [the slower way back up](https://github.com/jakubthedeveloper/Samplotron/commit/953aa90)
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your drum loop now stays as loud as it was when other sounds join in, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

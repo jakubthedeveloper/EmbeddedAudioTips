@@ -152,6 +152,10 @@ All in the public [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) re
 - [Testing on the hardware](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/hardware-testing.md), the setup, and [`codec_check.py`](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/tools/codec_check.py), the measurement
 - [DEVICE_PLAN.md](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/DEVICE_PLAN.md), D5, the decision not to subtract it
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If you know now how late your box is, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

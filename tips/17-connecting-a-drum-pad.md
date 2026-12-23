@@ -128,6 +128,10 @@ The codec takes a sample every 23 µs, so a spike that this filter clearly weake
 - ES8388 datasheet, revision 5.0, pages 30 and 31: the limits and the input resistance
 - [BAT85S datasheet](https://www.vishay.com/docs/85513/bat85s.pdf), the voltage of the example diode
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your drum pad plays now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

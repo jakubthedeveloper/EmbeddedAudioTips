@@ -183,6 +183,10 @@ Read it once at the start of the block. A plain `float` may seem to work too, bu
 - Samplotron: [`trigger_engine.cpp`](https://github.com/jakubthedeveloper/Samplotron/blob/main/src/trigger_engine.cpp), the queue for the notes
 - Arduino core for ESP32: [`Wire.cpp`](https://github.com/espressif/arduino-esp32/blob/master/libraries/Wire/src/Wire.cpp), the limit of 50 ms
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your knobs no longer get in the way of your sound, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

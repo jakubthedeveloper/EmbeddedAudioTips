@@ -273,6 +273,10 @@ It compiles with Arduino-ESP32 3.3.9, but it was not run on a board. Reading fro
 - RudeBox: [the replaced input and output](https://github.com/jakubthedeveloper/RudeBox/blob/main/test/test_audio_signal_path/audio_io_fake.cpp) and [the tests that use them](https://github.com/jakubthedeveloper/RudeBox/blob/main/test/test_audio_signal_path/test_audio_signal_path.cpp)
 - The voice in the diagram is [a recording by MrSeriousss](https://freesound.org/s/587506/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), here with the reverb of my box
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If you heard your program before the board did, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

@@ -232,6 +232,10 @@ If you keep many files open at once, `SD.begin()` needs to know. Its default is 
 - Espressif: [the SD card example](https://github.com/espressif/esp-idf/blob/v5.5/examples/storage/sd_card/sdspi/README.md), about adapters and speed, and [pull-ups for SD cards](https://docs.espressif.com/projects/esp-idf/en/v5.5/esp32/api-reference/peripherals/sd_pullup_requirements.html)
 - SdFat: [`SdFatConfig.h`](https://github.com/greiman/SdFat/blob/master/src/SdFatConfig.h), with the checksum off by default
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If all your sounds are back in the list and stay there, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

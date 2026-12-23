@@ -186,6 +186,10 @@ A real card gives less. With 4 KB in 11 ms, 4 MHz is enough for four (calculated
 - Samplotron: [`sample_classifier.cpp`](https://github.com/jakubthedeveloper/Samplotron/blob/main/src/sample_classifier.cpp), which decides what goes to memory
 - Samplotron: [the documentation](https://github.com/jakubthedeveloper/Samplotron/blob/main/docs/documentation.md), sections 4 and 6
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your long sounds now start together with the drums, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

@@ -228,6 +228,10 @@ All in the public [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) re
 
 The waves, the numbers in the table and the echo that the script missed are from saved recordings and reports that are not in the repository.
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your AI can measure your box now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

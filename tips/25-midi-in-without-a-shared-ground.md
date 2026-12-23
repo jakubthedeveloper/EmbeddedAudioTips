@@ -150,6 +150,10 @@ The 6N137 typically needs 2.4 mA, but its datasheet promises only that 5 mA is e
 - [SDS-J datasheet, Same Sky](https://www.sameskydevices.com/product/resource/sds-j.pdf), page 3, the pins of the socket
 - Arduino core for ESP32: [`HardwareSerial.h`](https://github.com/espressif/arduino-esp32/blob/master/cores/esp32/HardwareSerial.h), the `invert` value
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If the notes from your keyboard reach your box now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

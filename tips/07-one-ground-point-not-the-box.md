@@ -84,6 +84,10 @@ If both recordings sound the same, the connection to the box is not your problem
 - [a724d06](https://github.com/jakubthedeveloper/Samplotron/commit/a724d06): the box separated from ground because of the screen's noise
 - DubVoxBox: [analog notes, section "Hum"](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/analog/README.md#hum-2026-12-20), the ground wire that changed nothing
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If this page helped you sort out your ground wires, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

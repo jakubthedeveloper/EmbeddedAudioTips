@@ -142,6 +142,10 @@ All in the public [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) re
 - [Analog notes](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/analog/README.md), the capacitors and the hum
 - Commits: [the wrong shorting test](https://github.com/jakubthedeveloper/DubVoxBox/commit/3ecb345) and [its correction](https://github.com/jakubthedeveloper/DubVoxBox/commit/37b5e76)
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If you and your AI now know who turns the knob, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

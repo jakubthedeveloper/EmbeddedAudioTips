@@ -127,6 +127,10 @@ All in the public [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) re
 - The line about the swap: [how it was added](https://github.com/jakubthedeveloper/DubVoxBox/commit/0287a79) and [how it was corrected](https://github.com/jakubthedeveloper/DubVoxBox/commit/55aaffa)
 - [The estimate of the load](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/FX_CORE_PLAN.md) and [the measurement, section D2](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/device/stage-2.md)
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If you now know which of your numbers to trust, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

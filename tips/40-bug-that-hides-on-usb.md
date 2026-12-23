@@ -224,6 +224,10 @@ All in the public [Samplotron](https://github.com/jakubthedeveloper/Samplotron) 
 - [`settings_store.cpp`](https://github.com/jakubthedeveloper/Samplotron/blob/main/src/settings_store.cpp), which writes, checks and swaps the files, and [`sampler_save_service.cpp`](https://github.com/jakubthedeveloper/Samplotron/blob/main/src/sampler_save_service.cpp), the steps before it
 - Commits: [the new file and the backup](https://github.com/jakubthedeveloper/Samplotron/commit/0f88fc7), [the messages and the full comparison](https://github.com/jakubthedeveloper/Samplotron/commit/10b55ac), [the codes on the screen](https://github.com/jakubthedeveloper/Samplotron/commit/78188de)
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your box can now tell you itself where a save stopped, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

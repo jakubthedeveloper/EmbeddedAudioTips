@@ -142,6 +142,10 @@ The project's tests feed the measured readings, one step up and down for the hee
 - DubVoxBox: [`test_panel_reader.cpp`](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/test/test_controls/test_panel_reader.cpp), the tests
 - DubVoxBox: commits [4a0b7cd](https://github.com/jakubthedeveloper/DubVoxBox/commit/4a0b7cd), the circuit, [931d66f](https://github.com/jakubthedeveloper/DubVoxBox/commit/931d66f) and [18acd02](https://github.com/jakubthedeveloper/DubVoxBox/commit/18acd02), the readings, and [38749f3](https://github.com/jakubthedeveloper/DubVoxBox/commit/38749f3), the pedal in the program
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your box works with the pedal and without it now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

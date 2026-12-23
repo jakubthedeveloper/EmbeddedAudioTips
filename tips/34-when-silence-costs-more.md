@@ -194,6 +194,10 @@ All in the public [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) re
 - [The test of all 256 combinations](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/test/test_panel/test_every_setting.cpp)
 - [The times measured on the ESP32](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/device/stage-2.md)
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your echoes now fade to a real zero, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

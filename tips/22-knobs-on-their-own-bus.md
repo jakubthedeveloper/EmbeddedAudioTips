@@ -172,6 +172,10 @@ The Arduino library turns on the pull-ups inside the ESP32, but as you can see, 
 - [Schematic of the Audio Kit V2.2](https://github.com/johnradford49/ESP32-Audio-Kit/blob/main/esp32-audio-kit_v2.2_sch.pdf), the pins, headers, USB sockets, buttons and LEDs
 - [ESP32 datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf), the two controllers, the pins read at start and the highest voltage, and [ADS7830 datasheet](https://www.ti.com/lit/ds/symlink/ads7830.pdf), the rise times
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If this page helped you decide where to connect your knobs, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

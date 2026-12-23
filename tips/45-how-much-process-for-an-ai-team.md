@@ -129,6 +129,10 @@ All in the public [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) re
 - The logs with the mistakes: [the wrong version](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/tasks/T00-project-skeleton.md#log), [the blind test](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/tasks/T03-silent-box.md#log), [the memory for the reverb](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/tasks/T15a-plate-algorithm.md#log), [the memory that was not switched on](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/tasks/D01-core-memory.md#log) and [the finer echo](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/tasks/T10-delay-building-blocks.md#log)
 - [The missing echo, found on the box](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/device/stage-2.md#the-silent-wet-path-after-a-power-on)
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If this page helped you decide how many reviewers you need, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

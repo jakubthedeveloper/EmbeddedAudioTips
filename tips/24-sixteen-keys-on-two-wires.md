@@ -179,6 +179,10 @@ This is the time on the wires. The ESP32 adds a little of its own. At 100 kHz th
 - [MCP23017 data sheet](https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP23017-Data-Sheet-DS20001952.pdf), revision D, Microchip
 - The 10 ms: [Problems and Prospects for Intimate Musical Control of Computers](https://nime.org/proceedings/2001/nime2001_011.pdf), David Wessel and Matthew Wright
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your keypad plays the right notes now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

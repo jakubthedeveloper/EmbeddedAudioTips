@@ -132,6 +132,10 @@ The counter works with a program that writes one sample at a time too, so you ca
 - Samplotron: [audio regression tests](https://github.com/jakubthedeveloper/Samplotron/blob/main/docs/audio-regression.md), what the tests check and what they can't
 - Samplotron: [bc5bf11](https://github.com/jakubthedeveloper/Samplotron/commit/bc5bf11), the counter and the shorter work in the mixer, and [71ef4d1](https://github.com/jakubthedeveloper/Samplotron/commit/71ef4d1), a reader of its own for the card
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your sounds can play over each other now without breaking up, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

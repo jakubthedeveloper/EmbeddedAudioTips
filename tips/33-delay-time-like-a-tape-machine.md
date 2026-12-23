@@ -216,6 +216,10 @@ For another limit `c` write `1.5 * c` in place of 1.35 and `4 / (27 * c * c)` in
 - DubVoxBox: [the task: the tape character](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/tasks/T09c-tape-character.md), with all versions and the choice, and [the comparison of the line and the curve](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/tasks/T10-delay-building-blocks.md)
 - DubVoxBox: [`fx_config.h`](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/lib/fx_core/src/fx_config.h), all the numbers, and [the specification](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/SPEC.md), "Delay"
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your echo now bends instead of clicking, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

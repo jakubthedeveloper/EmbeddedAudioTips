@@ -106,6 +106,10 @@ All in the public [Samplotron](https://github.com/jakubthedeveloper/Samplotron) 
 - [documentation.md](https://github.com/jakubthedeveloper/Samplotron/blob/main/docs/documentation.md#audio-output-grounding-and-power), with the output wiring as it is now and the mixing levels
 - Commits: [the new mixing code](https://github.com/jakubthedeveloper/Samplotron/commit/0ee2330), [the repaired output](https://github.com/jakubthedeveloper/Samplotron/commit/7abccdf) (it and the measurement notes still tell you to join the ground to the metal box, which I later [undid](07-one-ground-point-not-the-box.md))
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If you found where your volume went, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

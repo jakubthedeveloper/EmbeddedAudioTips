@@ -110,6 +110,10 @@ To mute or unmute, change only bit 2.
 - The fades: removed in [5dc0420](https://github.com/jakubthedeveloper/Samplotron/commit/5dc0420), back per sample in [9abbebd](https://github.com/jakubthedeveloper/Samplotron/commit/9abbebd), repaired in [0ee2330](https://github.com/jakubthedeveloper/Samplotron/commit/0ee2330), ramps and tests in [30bb6ba](https://github.com/jakubthedeveloper/Samplotron/commit/30bb6ba)
 - The codec setting: RudeBox [6be0d1e](https://github.com/jakubthedeveloper/RudeBox/commit/6be0d1e), Samplotron [7e71a89](https://github.com/jakubthedeveloper/Samplotron/commit/7e71a89)
 
+## Questions or ideas?
+
+If you have a question about this page, or you did it another way, write in the [discussions on GitHub](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions).
+
 ## Did it help?
 
 If your samples play without clicks now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕
