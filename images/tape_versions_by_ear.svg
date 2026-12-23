@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">What I listened to, and what stayed</title>
+<desc id="description">Five rows of versions, the one that stayed in blue with a solid frame. How much the tape wavers: not at all, a little (0.35 percent at most, stayed), a lot (1 percent at most, too obvious). Tape hiss: none (stayed), added on the way out, added inside the loop, where it builds up. Peaks rounded off: only the loud ones, each one a little with a cubic curve (stayed), another round curve called tanh. Where the high tones are cut inside the loop: above 6 kHz, above 4.5 kHz (stayed), above 3.5 kHz (too dark). How the gap between two samples is filled: a straight line (stayed), a smooth curve, where I heard no difference and the line takes less work.</desc>
+<rect width="900" height="520" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">What I listened to, and what stayed</text>
+<text x="24" y="105" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">The tape wavers</text>
+<rect x="224" y="71" width="204" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="326" y="105" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">not at all</text>
+<rect x="442" y="71" width="204" height="58" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="544" y="97" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">a little</text>
+<text x="544" y="115" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0.35 % at most: stayed</text>
+<rect x="660" y="71" width="204" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="762" y="97" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">a lot</text>
+<text x="762" y="115" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">1 % at most: too obvious</text>
+<text x="24" y="183" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Tape hiss</text>
+<rect x="224" y="149" width="204" height="58" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="326" y="175" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">none</text>
+<text x="326" y="193" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">stayed</text>
+<rect x="442" y="149" width="204" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="544" y="183" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">on the way out</text>
+<rect x="660" y="149" width="204" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="762" y="175" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">inside the loop</text>
+<text x="762" y="193" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">it builds up</text>
+<text x="24" y="261" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Peaks rounded off</text>
+<rect x="224" y="227" width="204" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="326" y="261" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">only the loud ones</text>
+<rect x="442" y="227" width="204" height="58" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="544" y="253" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">each one a little</text>
+<text x="544" y="271" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a cubic curve: stayed</text>
+<rect x="660" y="227" width="204" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="762" y="253" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">another round curve</text>
+<text x="762" y="271" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">tanh</text>
+<text x="24" y="339" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">High tones cut above</text>
+<rect x="224" y="305" width="204" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="326" y="339" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">6 kHz</text>
+<rect x="442" y="305" width="204" height="58" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="544" y="331" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">4.5 kHz</text>
+<text x="544" y="349" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">stayed</text>
+<rect x="660" y="305" width="204" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="762" y="331" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">3.5 kHz</text>
+<text x="762" y="349" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">too dark</text>
+<text x="24" y="407" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Between two samples</text>
+<text x="24" y="427" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">how the gap is filled</text>
+<rect x="224" y="383" width="204" height="58" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="326" y="409" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">a straight line</text>
+<text x="326" y="427" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">stayed</text>
+<rect x="442" y="383" width="204" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="544" y="409" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">a smooth curve</text>
+<text x="544" y="427" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">I heard no difference</text>
+<text x="24" y="476" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Blue: the version in my box. Gray: the ones I didn&#x27;t keep.</text>
+<text x="24" y="501" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Sound files made on a computer with the echo program of the box, compared by ear.</text>
+</svg>

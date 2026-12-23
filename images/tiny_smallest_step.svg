@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The last step before zero is never taken</title>
+<desc id="description">An echo at the very end of its life. Each repeat should be 0.7 of the one before, but down here a number can only be a whole number of the smallest steps, about 1.4e-45 each. Nine steps become 6, 4, 3, 2 and 1. Then 0.7 of one step is rounded back to one step, and the echo repeats it forever. Calculated.</desc>
+<rect width="900" height="460" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The last step before zero is never taken</text>
+<text x="24" y="60" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The end of an echo. Each repeat should be 0.7 of the one before. Calculated.</text>
+<path d="M76,360L870,360" stroke="#cfd8e0" stroke-width="1"/>
+<text x="67" y="364" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<path d="M76,311.2L870,311.2" stroke="#cfd8e0" stroke-width="1"/>
+<text x="67" y="315.2" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">2</text>
+<path d="M76,262.4L870,262.4" stroke="#cfd8e0" stroke-width="1"/>
+<text x="67" y="266.4" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">4</text>
+<path d="M76,213.6L870,213.6" stroke="#cfd8e0" stroke-width="1"/>
+<text x="67" y="217.6" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">6</text>
+<path d="M76,164.8L870,164.8" stroke="#cfd8e0" stroke-width="1"/>
+<text x="67" y="168.8" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">8</text>
+<text x="76" y="102" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Size, in the smallest steps that a float has</text>
+<path d="M76,360L870,360" stroke="#5b6874" stroke-width="1"/>
+<path d="M100.706,360V144.4q0,-4 4,-4H140.706q4,0 4,4V360Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="122.706" y="131.4" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">9</text>
+<path d="M178.549,360V217.6q0,-4 4,-4H218.549q4,0 4,4V360Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="200.549" y="204.6" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">6</text>
+<text x="200.549" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">6.3</text>
+<path d="M256.392,360V266.4q0,-4 4,-4H296.392q4,0 4,4V360Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="278.392" y="253.4" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">4</text>
+<text x="278.392" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">4.2</text>
+<path d="M334.235,360V290.8q0,-4 4,-4H374.235q4,0 4,4V360Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="356.235" y="277.8" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">3</text>
+<text x="356.235" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">2.8</text>
+<path d="M412.078,360V315.2q0,-4 4,-4H452.078q4,0 4,4V360Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="434.078" y="302.2" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">2</text>
+<text x="434.078" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">2.1</text>
+<path d="M489.922,360V339.6q0,-4 4,-4H529.922q4,0 4,4V360Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="511.922" y="326.6" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<text x="511.922" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">1.4</text>
+<path d="M567.765,360V339.6q0,-4 4,-4H607.765q4,0 4,4V360Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="589.765" y="326.6" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<text x="589.765" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0.7</text>
+<path d="M645.608,360V339.6q0,-4 4,-4H685.608q4,0 4,4V360Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="667.608" y="326.6" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<text x="667.608" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0.7</text>
+<path d="M723.451,360V339.6q0,-4 4,-4H763.451q4,0 4,4V360Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="745.451" y="326.6" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<text x="745.451" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0.7</text>
+<path d="M801.294,360V339.6q0,-4 4,-4H841.294q4,0 4,4V360Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="823.294" y="326.6" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<text x="823.294" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0.7</text>
+<text x="122.706" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0.7 of the last:</text>
+<text x="667.608" y="228.24" font-size="14" font-weight="600" text-anchor="middle" fill="#246f9f">stuck: 0.7 of one step</text>
+<text x="667.608" y="246.44" font-size="14" font-weight="600" text-anchor="middle" fill="#246f9f">is rounded back to one step</text>
+<text x="24" y="418" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Under each bar stands 0.7 of the bar before it. The bar is the nearest whole step, and that is what gets stored.</text>
+<text x="24" y="440" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">One step is about 1.4e-45: a decimal point, 44 zeros and then 14.</text>
+</svg>

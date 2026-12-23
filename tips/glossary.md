@@ -8,7 +8,7 @@ A small packet of sound. The program doesn't handle samples one at a time, it co
 
 ### Buffer
 
-A piece of memory where sound waits for its turn. A bigger buffer makes gaps less likely, but the sound comes out later. What a late sound does to a voice is in [Keep the voice analog, make only the echo digital](10-keep-the-voice-analog.md).
+A piece of memory where sound waits for its turn. A bigger buffer makes gaps less likely, but the sound comes out later: [How late is my echo?](35-how-late-is-my-echo.md) What a late sound does to a voice is in [Keep the voice analog, make only the echo digital](10-keep-the-voice-analog.md).
 
 ### Cache
 
@@ -58,6 +58,10 @@ Dry is the sound as it is. Wet is only the effect, such as the echo or the rever
 
 A small, cheap processor with Wi-Fi and Bluetooth, used in many homemade devices. On an audio board it sits next to a codec and a headphone socket.
 
+### Feedback
+
+Sending a part of the output back to the input. In an echo it makes the repeats: the more goes back, the longer they last, and when nothing is lost on the way, they never end. Between a microphone and a speaker it's the howl you know from the stage.
+
 ### Firmware
 
 The program that lives inside a device and starts when you switch it on.
@@ -65,6 +69,10 @@ The program that lives inside a device and starts when you switch it on.
 ### Flash
 
 The memory where the program is stored, also when the power is off. The ESP32 reads it through a cache, so code that isn't in the cache has to be fetched first, and that takes time.
+
+### Float
+
+A way to store numbers with a decimal point, usually in 32 bits. It holds very large and very small numbers, so a sound that is too loud for a moment isn't cut off yet. It still has to fit when it goes to the codec: [Many sounds, one output](31-many-sounds-one-output.md). What happens at the smallest numbers is in [When silence costs more than sound](34-when-silence-costs-more.md).
 
 ### Gain
 
@@ -97,6 +105,10 @@ How much a device holds back the current of a changing signal, such as sound. It
 ### IRAM
 
 A small, fast memory inside the ESP32 for pieces of the program that must not wait for flash. See [A millisecond and a half to make the next sound](27-audio-deadline.md).
+
+### Limiter
+
+A part of the program, or a circuit, that turns the sound down for a moment when it would go over the ceiling. Clipping cuts the tops of the wave off, and a limiter makes the whole wave smaller, so it keeps its shape. See [Many sounds, one output](31-many-sounds-one-output.md).
 
 ### Line level
 

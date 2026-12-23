@@ -16,13 +16,13 @@ A block that isn't ready leaves a hole. My box plays silence there. Another prog
 
 ![Three time strips, one column is 1.45 milliseconds, the length of one block. When every block takes 65 percent of a column to make, each one is ready in time and there are no gaps. When every block takes 135 percent, there is a column of silence after two or three blocks, and in the long run about a quarter of the sound is missing. The third strip is an example with one spare block that waits: one block takes 129 percent and the others 92, the late block is covered and there are no gaps. Calculated examples, for a program that plays silence when a block is late.](../images/deadline_ready_or_late.svg)
 
-The third strip shows why one late block is not always heard. Finished blocks can wait in line in a [buffer](glossary.md#buffer) and cover for a late one, as a few of them do in my box. But the sound then comes out later, and if every block is late, the line is soon empty.
+The third strip shows why one late block is not always heard. Finished blocks can wait in line in a [buffer](glossary.md#buffer) and cover for a late one, as a few of them do in my box. But the sound then [comes out later](35-how-late-is-my-echo.md), and if every block is late, the line is soon empty.
 
 ## What I tried
 
 A test program ran the whole effect without any sound hardware and timed every block. It played silence, a steady tone, loud noise with the feedback all the way up, and a long reverb tail. The hardest test was a tone while the TIME knob, which sets the distance between the repeats, jumped from one end to the other. The goal was 70 % for the slowest block, because the finished box has more to do than this test.
 
-Silence was no rest for the processor. It took almost as long as the loud noise, because the program does nearly the same work for every sample, whatever it holds.
+Silence was no rest for the processor. It took almost as long as the loud noise, because the program does nearly the same work for every sample, whatever it holds. On a computer the very end of a fading reverb took much longer than the sound itself, and [rounding tiny numbers to zero](34-when-silence-costs-more.md) stopped that.
 
 ![Bars of the time a block takes, as a percentage of the 1.45 milliseconds it has, for four builds. In each: the average and the slowest block with silence going in, and the slowest block with a steady tone while TIME jumps from end to end. 1, as it comes, -Os: 131, 133, 174. 2, for speed, -O2: 89, 91, 120. 3, files joined, -O2 and LTO, a trial: 68, 121, 149. 4, and in fast memory, -O2, LTO and IRAM: 62, 63, 93. Above 100 the block is late. Builds 2 and 3 use the new settings for the whole program, build 4 only for the sound code. Measured on the ESP32 with nothing else running.](../images/deadline_four_builds.svg)
 

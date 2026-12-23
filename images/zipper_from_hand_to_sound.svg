@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Only the glide in the sound takes the stairs away</title>
+<desc id="description">From left to right. The knob is read 100 times a second, and at a sudden turn the reading jumps from 0 to 1 at once. Then the knob filter, also 100 times a second: the value goes up in stairs, the first one a quarter of the way. Both of these are the work of the processor that reads the knobs. Then the glide in the sound, 44,100 times a second: the value goes up in a smooth line without stairs. This is the work of the processor that makes the sound. Each picture shows 120 ms around a sudden turn, calculated with the times of DubVoxBox, 160 ms for the knob filter and 50 ms for the glide.</desc>
+<rect width="900" height="400" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Only the glide in the sound takes the stairs away</text>
+<text x="300" y="76" font-size="15" font-weight="400" text-anchor="middle" fill="#5b6874">the processor that reads the knobs</text>
+<text x="750" y="76" font-size="15" font-weight="400" text-anchor="middle" fill="#5b6874">the processor that makes the sound</text>
+<path d="M600,60V330" stroke="#5b6874" stroke-width="1" stroke-dasharray="4 5"/>
+<rect x="45" y="93" width="210" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="150" y="119" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">the reading</text>
+<text x="150" y="137" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">100 times a second</text>
+<path d="M55,310L245,310" stroke="#cfd8e0" stroke-width="1"/>
+<text x="46" y="314" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<path d="M55,195.714L245,195.714" stroke="#cfd8e0" stroke-width="1"/>
+<text x="46" y="199.714" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">1</text>
+<text x="55" y="176" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874"></text>
+<polyline points="55,310 70.8,310 70.8,310 86.7,310 86.7,195.7 102.5,195.7 102.5,195.7 118.3,195.7 118.3,195.7 134.2,195.7 134.2,195.7 150,195.7 150,195.7 165.8,195.7 165.8,195.7 181.7,195.7 181.7,195.7 197.5,195.7 197.5,195.7 213.3,195.7 213.3,195.7 229.2,195.7 229.2,195.7 245,195.7" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<rect x="345" y="93" width="210" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="450" y="119" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">the knob filter</text>
+<text x="450" y="137" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">100 times a second</text>
+<path d="M355,310L545,310" stroke="#cfd8e0" stroke-width="1"/>
+<text x="346" y="314" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<path d="M355,195.714L545,195.714" stroke="#cfd8e0" stroke-width="1"/>
+<text x="346" y="199.714" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">1</text>
+<text x="355" y="176" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874"></text>
+<polyline points="355,310 370.8,310 370.8,310 386.7,310 386.7,281.4 402.5,281.4 402.5,260 418.3,260 418.3,243.9 434.2,243.9 434.2,231.9 450,231.9 450,222.8 465.8,222.8 465.8,216 481.7,216 481.7,211 497.5,211 497.5,207.1 513.3,207.1 513.3,204.3 529.2,204.3 529.2,202.1 545,202.1" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<rect x="645" y="93" width="210" height="58" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="750" y="119" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">the glide</text>
+<text x="750" y="137" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">44,100 times a second</text>
+<path d="M655,310L845,310" stroke="#cfd8e0" stroke-width="1"/>
+<text x="646" y="314" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<path d="M655,195.714L845,195.714" stroke="#cfd8e0" stroke-width="1"/>
+<text x="646" y="199.714" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">1</text>
+<text x="655" y="176" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874"></text>
+<polyline points="655,310 655.7,310 656.4,310 657.2,310 657.9,310 658.6,310 659.3,310 660,310 660.7,310 661.5,310 662.2,310 662.9,310 663.6,310 664.3,310 665.1,310 665.8,310 666.5,310 667.2,310 667.9,310 668.6,310 669.4,310 670.1,310 670.8,310 671.5,310 672.2,310 673,310 673.7,310 674.4,310 675.1,310 675.8,310 676.5,310 677.3,310 678,310 678.7,310 679.4,310 680.1,310 680.9,310 681.6,310 682.3,310 683,310 683.7,310 684.4,310 685.2,310 685.9,310 686.6,310 687.3,310 688,309.8 688.7,309.6 689.5,309.3 690.2,308.9 690.9,308.5 691.6,308.1 692.3,307.6 693.1,307.1 693.8,306.5 694.5,305.9 695.2,305.3 695.9,304.7 696.6,304.1 697.4,303.5 698.1,302.8 698.8,302.2 699.5,301.6 700.2,301 701,300.3 701.7,299.7 702.4,299.1 703.1,298.5 703.8,297.8 704.5,297 705.3,296.2 706,295.4 706.7,294.6 707.4,293.7 708.1,292.8 708.9,291.9 709.6,291 710.3,290.1 711,289.2 711.7,288.3 712.4,287.4 713.2,286.5 713.9,285.6 714.6,284.8 715.3,283.9 716,283.1 716.8,282.2 717.5,281.4 718.2,280.6 718.9,279.9 719.6,279 720.3,278.2 721.1,277.3 721.8,276.4 722.5,275.5 723.2,274.6 723.9,273.7 724.7,272.8 725.4,271.9 726.1,271 726.8,270.1 727.5,269.3 728.2,268.4 729,267.6 729.7,266.7 730.4,265.9 731.1,265.1 731.8,264.3 732.6,263.6 733.3,262.8 734,262.1 734.7,261.4 735.4,260.7 736.1,259.9 736.9,259.1 737.6,258.4 738.3,257.6 739,256.8 739.7,256.1 740.4,255.3 741.2,254.5 741.9,253.8 742.6,253.1 743.3,252.3 744,251.6 744.8,250.9 745.5,250.2 746.2,249.5 746.9,248.9 747.6,248.3 748.3,247.6 749.1,247 749.8,246.4 750.5,245.9 751.2,245.3 751.9,244.7 752.7,244 753.4,243.4 754.1,242.8 754.8,242.2 755.5,241.6 756.2,241 757,240.4 757.7,239.8 758.4,239.2 759.1,238.7 759.8,238.1 760.6,237.5 761.3,237 762,236.5 762.7,236 763.4,235.5 764.1,235 764.9,234.5 765.6,234.1 766.3,233.6 767,233.1 767.7,232.7 768.5,232.2 769.2,231.7 769.9,231.3 770.6,230.8 771.3,230.3 772,229.9 772.8,229.4 773.5,229 774.2,228.5 774.9,228.1 775.6,227.7 776.4,227.2 777.1,226.8 777.8,226.4 778.5,226 779.2,225.7 779.9,225.3 780.7,224.9 781.4,224.6 782.1,224.2 782.8,223.9 783.5,223.5 784.3,223.2 785,222.8 785.7,222.5 786.4,222.1 787.1,221.8 787.8,221.4 788.6,221.1 789.3,220.7 790,220.4 790.7,220 791.4,219.7 792.2,219.4 792.9,219.1 793.6,218.8 794.3,218.5 795,218.2 795.7,217.9 796.5,217.7 797.2,217.4 797.9,217.1 798.6,216.9 799.3,216.6 800,216.3 800.8,216.1 801.5,215.8 802.2,215.5 802.9,215.3 803.6,215 804.4,214.7 805.1,214.5 805.8,214.2 806.5,214 807.2,213.7 807.9,213.5 808.7,213.3 809.4,213 810.1,212.8 810.8,212.6 811.5,212.4 812.3,212.2 813,212 813.7,211.8 814.4,211.6 815.1,211.4 815.8,211.2 816.6,211 817.3,210.8 818,210.6 818.7,210.4 819.4,210.2 820.2,210 820.9,209.8 821.6,209.6 822.3,209.4 823,209.2 823.7,209.1 824.5,208.9 825.2,208.7 825.9,208.6 826.6,208.4 827.3,208.2 828.1,208.1 828.8,207.9 829.5,207.8 830.2,207.6 830.9,207.5 831.6,207.3 832.4,207.2 833.1,207 833.8,206.9 834.5,206.7 835.2,206.6 836,206.4 836.7,206.3 837.4,206.1 838.1,206 838.8,205.9 839.5,205.7 840.3,205.6 841,205.5 841.7,205.4 842.4,205.2 843.1,205.1 843.9,205 844.6,204.9" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="255,122 345,122" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(345 122) rotate(0)"/>
+<polyline points="555,122 645,122" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(645 122) rotate(0)"/>
+<polyline points="855,122 890,122" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(890 122) rotate(0)"/>
+<text x="150" y="338" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">the knob jumps</text>
+<text x="450" y="338" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">slower, but still stairs</text>
+<text x="750" y="338" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">no stairs left</text>
+<text x="24" y="380" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Calculated for DubVoxBox: 120 ms around a sudden turn. The knob filter takes 160 ms, the glide 50 ms.</text>
+</svg>

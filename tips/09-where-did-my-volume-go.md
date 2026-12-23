@@ -42,7 +42,7 @@ The level was fine after that, with no extra gain in the code. How the grounds a
 
 ## Why this way
 
-Adding 23 dB in the code looks easier than opening the box, but digital sound has a ceiling. The loudest hit of my drum loop is already close to it, so there is almost nothing to add. My mixing code has a *limiter*, which turns the sound down when it would go over the ceiling, and it would then work on every loud hit.
+Adding 23 dB in the code looks easier than opening the box, but digital sound has a ceiling. The loudest hit of my drum loop is already close to it, so there is almost nothing to add. My mixing code has a [*limiter*](31-many-sounds-one-output.md), which turns the sound down when it would go over the ceiling, and it would then work on every loud hit.
 
 ![Bars of three example drum hits. In the file the hard hit is at -1 dBFS, the softer hit at -12 and the ghost note at -24. With 23 dB added in the code they are at 0, 0 and -1, because nothing can go above 0 dBFS. Calculated.](../images/gain_meets_the_ceiling.svg)
 

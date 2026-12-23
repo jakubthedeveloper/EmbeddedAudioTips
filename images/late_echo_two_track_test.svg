@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 518" width="900" height="518" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Two tracks, one click</title>
+<desc id="description">Two tests side by side. First without the box: the headphone socket of a player sends the same click left and right, over a cable with one stereo plug and two mono plugs, straight to inputs 1 and 2 of a recorder. In the recording both clicks start at the same moment, so the difference is 0. Then with the box: left still goes straight to input 1, right goes through the box, from its line output, to input 2. The click on track 2 starts later, and the distance from start to start is the delay of the box. The delay of the player and of the recorder is the same on both tracks and drops out. Turn everything down before you connect or change a cable, then bring it up slowly. An illustration, not a real recording.</desc>
+<rect width="900" height="518" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Two tracks, one click</text>
+<text x="24" y="72" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">1. Without the box</text>
+<rect x="24" y="101" width="100" height="118" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="74" y="141" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">player</text>
+<text x="74" y="159" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">headphone</text>
+<text x="74" y="177.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">socket, same</text>
+<text x="74" y="195.4" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">click on both</text>
+<rect x="312" y="101" width="104" height="118" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="364" y="149" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">recorder</text>
+<text x="364" y="167" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">two inputs,</text>
+<text x="364" y="185.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">two tracks</text>
+<polyline points="124,122 312,122" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(312 122) rotate(0)"/>
+<text x="130" y="114" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">left</text>
+<text x="306" y="114" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">input 1</text>
+<polyline points="124,196 312,196" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(312 196) rotate(0)"/>
+<text x="130" y="188" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">right</text>
+<text x="306" y="188" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">input 2</text>
+<rect x="24" y="244" width="392" height="68" rx="4" fill="#ffffff" stroke="#cfd8e0"/>
+<polyline points="30,278 140,278" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="140,278 174,278 174.8,265.347 175.6,257.913 176.4,257.081 177.2,262.203 178,271.057 178.8,280.672 179.6,288.26 180.4,291.972 181.2,291.286 182,286.98 182.8,280.738 183.6,274.563 184.4,270.169 185.2,268.548 186,269.784 186.8,273.15 187.6,277.423 188.4,281.289 189.2,283.721 190,284.231 190.8,282.932 191.6,280.429 192.4,277.58 193.2,275.228 194,273.963 194.8,273.995 195.6,275.141 196.4,276.933 197.2,278.785 198,280.171 198.8,280.766 199.6,280.509 200.4,279.585 201.2,278.342 202,277.168 202.8,276.383 203.6,276.154 204.4,276.472 205.2,277.174 206,278.013 206.8,278.737 207.6,279.159 208.4,279.201 209.2,278.901 210,278.39 210.8,277.838 211.6,277.405 212.4,277.195 213.2,277.239 214,277.489 214.8,277.849 215.6,278.203 216.4,278.453 217.2,278.544 218,278.47 218.8,278.275 219.6,278.029 220.4,277.808 221.2,277.67 222,277.642 228,278" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="228,278 410,278" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="32" y="262" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">track 1</text>
+<rect x="24" y="320" width="392" height="68" rx="4" fill="#ffffff" stroke="#cfd8e0"/>
+<polyline points="30,354 140,354" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="140,354 174,354 174.8,341.347 175.6,333.913 176.4,333.081 177.2,338.203 178,347.057 178.8,356.672 179.6,364.26 180.4,367.972 181.2,367.286 182,362.98 182.8,356.738 183.6,350.563 184.4,346.169 185.2,344.548 186,345.784 186.8,349.15 187.6,353.423 188.4,357.289 189.2,359.721 190,360.231 190.8,358.932 191.6,356.429 192.4,353.58 193.2,351.228 194,349.963 194.8,349.995 195.6,351.141 196.4,352.933 197.2,354.785 198,356.171 198.8,356.766 199.6,356.509 200.4,355.585 201.2,354.342 202,353.168 202.8,352.383 203.6,352.154 204.4,352.472 205.2,353.174 206,354.013 206.8,354.737 207.6,355.159 208.4,355.201 209.2,354.901 210,354.39 210.8,353.838 211.6,353.405 212.4,353.195 213.2,353.239 214,353.489 214.8,353.849 215.6,354.203 216.4,354.453 217.2,354.544 218,354.47 218.8,354.275 219.6,354.029 220.4,353.808 221.2,353.67 222,353.642 228,354" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="228,354 410,354" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="32" y="338" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">track 2</text>
+<polyline points="174,240 174,404" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="174" y="426" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">0: the test works</text>
+<text x="484" y="72" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">2. With the box</text>
+<rect x="484" y="101" width="100" height="118" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="534" y="141" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">player</text>
+<text x="534" y="159" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">headphone</text>
+<text x="534" y="177.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">socket, same</text>
+<text x="534" y="195.4" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">click on both</text>
+<rect x="772" y="101" width="104" height="118" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="824" y="149" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">recorder</text>
+<text x="824" y="167" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">two inputs,</text>
+<text x="824" y="185.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">two tracks</text>
+<polyline points="584,122 772,122" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(772 122) rotate(0)"/>
+<text x="590" y="114" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">left</text>
+<text x="766" y="114" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">input 1</text>
+<polyline points="584,196 630,196" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(630 196) rotate(0)"/>
+<rect x="631" y="173" width="86" height="46" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="674" y="201" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">your box</text>
+<text x="721" y="186" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">line out</text>
+<polyline points="717,196 772,196" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(772 196) rotate(0)"/>
+<text x="590" y="188" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">right</text>
+<text x="766" y="216" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">input 2</text>
+<rect x="484" y="244" width="392" height="68" rx="4" fill="#ffffff" stroke="#cfd8e0"/>
+<polyline points="490,278 600,278" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="600,278 634,278 634.8,265.347 635.6,257.913 636.4,257.081 637.2,262.203 638,271.057 638.8,280.672 639.6,288.26 640.4,291.972 641.2,291.286 642,286.98 642.8,280.738 643.6,274.563 644.4,270.169 645.2,268.548 646,269.784 646.8,273.15 647.6,277.423 648.4,281.289 649.2,283.721 650,284.231 650.8,282.932 651.6,280.429 652.4,277.58 653.2,275.228 654,273.963 654.8,273.995 655.6,275.141 656.4,276.933 657.2,278.785 658,280.171 658.8,280.766 659.6,280.509 660.4,279.585 661.2,278.342 662,277.168 662.8,276.383 663.6,276.154 664.4,276.472 665.2,277.174 666,278.013 666.8,278.737 667.6,279.159 668.4,279.201 669.2,278.901 670,278.39 670.8,277.838 671.6,277.405 672.4,277.195 673.2,277.239 674,277.489 674.8,277.849 675.6,278.203 676.4,278.453 677.2,278.544 678,278.47 678.8,278.275 679.6,278.029 680.4,277.808 681.2,277.67 682,277.642 688,278" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="688,278 870,278" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="492" y="262" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">track 1</text>
+<rect x="484" y="320" width="392" height="68" rx="4" fill="#ffffff" stroke="#cfd8e0"/>
+<polyline points="490,354 710,354" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="710,354 744,354 744.8,341.347 745.6,333.913 746.4,333.081 747.2,338.203 748,347.057 748.8,356.672 749.6,364.26 750.4,367.972 751.2,367.286 752,362.98 752.8,356.738 753.6,350.563 754.4,346.169 755.2,344.548 756,345.784 756.8,349.15 757.6,353.423 758.4,357.289 759.2,359.721 760,360.231 760.8,358.932 761.6,356.429 762.4,353.58 763.2,351.228 764,349.963 764.8,349.995 765.6,351.141 766.4,352.933 767.2,354.785 768,356.171 768.8,356.766 769.6,356.509 770.4,355.585 771.2,354.342 772,353.168 772.8,352.383 773.6,352.154 774.4,352.472 775.2,353.174 776,354.013 776.8,354.737 777.6,355.159 778.4,355.201 779.2,354.901 780,354.39 780.8,353.838 781.6,353.405 782.4,353.195 783.2,353.239 784,353.489 784.8,353.849 785.6,354.203 786.4,354.453 787.2,354.544 788,354.47 788.8,354.275 789.6,354.029 790.4,353.808 791.2,353.67 792,353.642 798,354" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="798,354 870,354" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="492" y="338" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">track 2</text>
+<polyline points="744,240 744,404" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<polyline points="634,240 634,404" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<polyline points="689,400 636,400" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(636 400) rotate(180)"/>
+<polyline points="689,400 742,400" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(742 400) rotate(0)"/>
+<text x="689" y="426" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">the delay of your box</text>
+<polyline points="450,58 450,436" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="24" y="462" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Measure from the start of one click to the start of the other, not from peak to peak.</text>
+<text x="24" y="482" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The cable has one stereo plug for the player and two mono plugs. An illustration, not a real recording.</text>
+<text x="24" y="502" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">Turn everything down before you connect or change a cable, then bring it up slowly.</text>
+</svg>

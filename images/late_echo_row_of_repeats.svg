@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The whole row of echoes moves, but its rhythm stays</title>
+<desc id="description">Calculated for an echo set to 300 milliseconds, drawn to scale. The voice comes at 0. The repeats are expected at 300, 600 and 900 and come at 307.74, 607.74 and 907.74, a hair to the right of the dashed lines. From one repeat to the next it is still 300. Below: in 7.74 milliseconds sound travels 2.7 meters in air, so the echo is as late as if its loudspeaker stood 2.7 meters further away from your ears.</desc>
+<rect width="900" height="470" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The whole row of echoes moves, but its rhythm stays</text>
+<polyline points="40,232 872,232" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M60.0,232V102" stroke="#26303a" stroke-width="5"/>
+<text x="70" y="112" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">the voice,</text>
+<text x="70" y="130" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">analog, on time</text>
+<polyline points="285,240 285,92" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M290.8,232V132" stroke="#3b8fc6" stroke-width="5"/>
+<text x="285" y="258" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">300 ms</text>
+<text x="302.805" y="146" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">comes at 307.74</text>
+<polyline points="510,240 510,92" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M515.8,232V160" stroke="#3b8fc6" stroke-width="5"/>
+<text x="510" y="258" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">600 ms</text>
+<text x="527.805" y="174" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">comes at 607.74</text>
+<polyline points="735,240 735,92" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M740.8,232V182" stroke="#3b8fc6" stroke-width="5"/>
+<text x="735" y="258" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">900 ms</text>
+<text x="752.805" y="196" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">comes at 907.74</text>
+<polyline points="403.305,276 292.805,276" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(292.805 276) rotate(180)"/>
+<polyline points="403.305,276 513.805,276" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(513.805 276) rotate(0)"/>
+<text x="403.305" y="296" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">300 ms, as set</text>
+<polyline points="628.305,276 517.805,276" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(517.805 276) rotate(180)"/>
+<polyline points="628.305,276 738.805,276" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(738.805 276) rotate(0)"/>
+<text x="628.305" y="296" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">300 ms, as set</text>
+<text x="24" y="66" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">An echo set to 300 ms, to scale. Dashed: where the repeats should be. Blue: where they come.</text>
+<text x="24" y="338" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">The same 7.74 ms in the air</text>
+<rect x="30" y="367" width="110" height="46" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="85" y="395" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">your ears</text>
+<rect x="215" y="367" width="130" height="46" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="280" y="395" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">loudspeaker</text>
+<polyline points="215,390 140,390" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(140 390) rotate(180)"/>
+<rect x="655" y="367" width="210" height="46" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="760" y="387" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">the same one</text>
+<text x="760" y="405" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">2.7 m further away</text>
+<polyline points="655,390 345,390" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(345 390) rotate(180)"/>
+<text x="500" y="378" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">2.7 m more take 7.74 ms more</text>
+<text x="24" y="452" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Calculated from the measured 7.74 ms, without the slight tape wobble of my echo. Sound: 343 m a second.</text>
+</svg>

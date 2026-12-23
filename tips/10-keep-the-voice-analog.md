@@ -90,7 +90,7 @@ The project's tests run this code on a computer, feed it loud noise with SEND an
 
 The delays come from measurements and the dips are calculated. The last row shows why a faster program would not cure it: the codec alone is late enough to put dips in the voice. All the numbers and pictures here assume that the copy is not inverted. If it is, the dips and the peaks change places.
 
-**Where 7.74 ms comes from.** 320 [samples](glossary.md#sample) wait in the audio buffers, which is 7.26 ms at 44,100 samples a second, and the rest is the codec. I don't subtract it from the delay time, because it doesn't matter for an echo or a reverb.
+**Where 7.74 ms comes from.** 320 [samples](glossary.md#sample) wait in the audio buffers, which is 7.26 ms at 44,100 samples a second, and the rest is the codec. How it was measured, and why I don't subtract it from the echo time, is in [How late is my echo?](35-how-late-is-my-echo.md)
 
 **The codec's own shortcut.** The ES8388 can pass its input straight to its output without the processor. Bit 6 of [register](glossary.md#register) 39 (`0x27`) does this for the left channel, and bit 6 of register 42 (`0x2A`) for the right one. In my box both are 0.
 

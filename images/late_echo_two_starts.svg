@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The program joins a line that is already moving</title>
+<desc id="description">Two time drawings, not to scale. Before: the sound starts as soon as the preparations at power-on are done, and that can be at any moment of a block. With the same start code the delay was 6.29 milliseconds in one build and 7.74 in the next. After: when the preparations are done, at any moment, the program waits for a new block, then half a block more, fills the line with silence and starts there. Measured delay on three starts 7.75, 7.73 and 7.73 milliseconds, and with preparations half a block longer 7.73 and 7.73.</desc>
+<rect width="900" height="520" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The program joins a line that is already moving</text>
+<rect x="24" y="54" width="852" height="184" rx="8" fill="#ffffff" stroke="#cfd8e0"/>
+<text x="44" y="82" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Before: the sound starts when the preparations are done</text>
+<rect x="260" y="114" width="160" height="56" fill="#b5daf0"/>
+<polyline points="60,114 60,170" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="220,114 220,170" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="380,114 380,170" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="540,114 540,170" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="700,114 700,170" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="44" y="132" width="216" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="152" y="152" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">preparations at power-on</text>
+<polyline points="44,170 856,170" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(856 170) rotate(0)"/>
+<polyline points="340,198 340,173" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(340 173) rotate(-90)"/>
+<text x="340" y="216" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">start, at any moment</text>
+<text x="560" y="198" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">One build: 6.29 ms</text>
+<text x="560" y="220" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">The next, same start code: 7.74 ms</text>
+<rect x="24" y="254" width="852" height="212" rx="8" fill="#ffffff" stroke="#cfd8e0"/>
+<text x="44" y="282" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">After: it waits for a new block, then half a block more</text>
+<polyline points="60,314 60,370" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="220,314 220,370" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="380,314 380,370" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="540,314 540,370" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="700,314 700,370" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="44" y="332" width="196" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="142" y="352" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">preparations at power-on</text>
+<polyline points="44,370 856,370" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(856 370) rotate(0)"/>
+<circle cx="240" cy="347" r="4" fill="#26303a"/>
+<polyline points="240,347 377,347" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(377 347) rotate(0)"/>
+<text x="370" y="308" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">wait for a new block</text>
+<polyline points="383,347 460,347" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(460 347) rotate(0)"/>
+<text x="388" y="308" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">half a block</text>
+<polyline points="240,398 240,373" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(240 373) rotate(-90)"/>
+<text x="240" y="416" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">preparations done,</text>
+<text x="240" y="434" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">at any moment</text>
+<polyline points="460,398 460,373" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(460 373) rotate(-90)"/>
+<text x="460" y="416" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">fill the line with silence and start</text>
+<text x="460" y="436" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">7.75, 7.73, 7.73 ms</text>
+<text x="460" y="455" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">with longer preparations: 7.73, 7.73 ms</text>
+<text x="24" y="490" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Dashed lines: a new block is ready, every 1.45 ms. An illustration, not to scale.</text>
+<text x="24" y="509" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The delays were measured on the box, without the echo time itself.</text>
+</svg>

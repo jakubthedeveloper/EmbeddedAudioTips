@@ -49,6 +49,11 @@ You don't need to know all three. Every page starts with what you hear or see, e
 - 28 [Which memory for the echo, which for the reverb?](tips/28-memory-for-echo-and-reverb.md): why the echo can live in slow memory outside the ESP32 and the reverb stays inside.
 - 29 [Can reading the knobs make gaps in the sound?](tips/29-two-cores.md): when to give the sound a processor core of its own, and how the knobs reach it without waiting.
 - 30 [Stuttering when sounds overlap](tips/30-stuttering-when-sounds-overlap.md): why my sampler broke up with several sounds at once, and why it now hands over 128 samples in one call.
+- 31 [Many sounds, one output](tips/31-many-sounds-one-output.md): why dividing by the number of sounds makes a drum loop quieter, and how a limiter that looks ahead keeps it steady.
+- 32 [Turning a knob without a zipper noise](tips/32-knob-without-zipper-noise.md): why a turn can rasp, and how to make the value glide inside the sound.
+- 33 [Changing delay time like a tape machine](tips/33-delay-time-like-a-tape-machine.md): how the repeats bend in pitch when you turn TIME, and why the old ones don't come back in tune.
+- 34 [When silence costs more than sound](tips/34-when-silence-costs-more.md): how the end of a reverb slowed the program down on a computer, and why my echo rounds tiny numbers to zero.
+- 35 [How late is my echo?](tips/35-how-late-is-my-echo.md): measuring the delay through the whole box, making it the same every time, and why I don't subtract it.
 
 More pages are planned.
 

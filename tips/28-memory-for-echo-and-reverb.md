@@ -12,7 +12,7 @@ So which effect goes where?
 
 ## What each effect asks for
 
-**An echo** works like a loop of tape. One head records the voice, another one plays it a moment later, and the TIME knob sets the distance between them. The tape is long, but there are only two places on it where something happens.
+**An echo** works like a loop of tape. One head records the voice, another one plays it a moment later, and the TIME knob sets how much later. The tape is long, but there are only two places on it where something happens.
 
 **A reverb** has to sound like a great many reflections. Mine makes them from twelve short echoes of different lengths that feed each other, and it listens to them in many places at once. Its tape is shorter, but it's covered with heads.
 
@@ -30,7 +30,7 @@ The size decides too. My echo is too big to fit inside, and the reverb is not. T
 
 ![Two memories, in bytes, measured when my program starts. Outside, in the PSRAM chip, the program can use 4,194,304 bytes. The echo takes 267,284 for its sound and the same again for its tape positions, and the rest is free. Inside the ESP32 267,608 bytes are free, about sixteen times less. The reverb takes 68,584 and 64,980 bytes in two pieces, and 132,432 stay free for everything else. The busy part of the sound code has a room of its own inside, which is not in the picture. The chip outside has 8 MB, and the ESP32 sees 4 MB of it at a time, from the data sheets.](../images/memory_who_lives_where.svg)
 
-The echo takes twice what its sound needs. When I turn TIME, the repeats bend in pitch like on a tape machine, and for that the program also remembers where on the tape each sample was recorded.
+The echo takes twice what its sound needs. When I turn TIME, the repeats bend in pitch [like on a tape machine](33-delay-time-like-a-tape-machine.md), and for that the program also remembers where on the tape each sample was recorded.
 
 The third thing that wants the fast memory is the code itself. A program normally runs from the [flash](glossary.md#flash), another chip outside, and goes through the same cache as the echo. The echo kept pushing it out, so the part that makes the sound is inside too. How much that costs is in [A millisecond and a half to make the next sound](27-audio-deadline.md).
 

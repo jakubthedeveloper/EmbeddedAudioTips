@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">A reverb too quiet to hear takes the most work</title>
+<desc id="description">Time that a computer needs for each second of a fading reverb, compared with a steady voice, over 30 seconds after the voice stops. Without rounding it takes about 2.6 times as long from the second second on, because the filters are stuck at tiny numbers, and about 17 times as long from second 24 on, when the reverb is stuck too. With tiny numbers rounded to zero it stays at about 1.2 times all the way, like a voice with the rounding. From about second 4 the sound is too quiet for a 16-bit output, so none of this can be heard. Measured on a computer with an early version of the effect, not on the ESP32.</desc>
+<rect width="900" height="500" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">A reverb too quiet to hear takes the most work</text>
+<text x="24" y="60" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Measured on a computer, not on the ESP32. An early version of my echo and reverb.</text>
+<path d="M76,420L870,420" stroke="#cfd8e0" stroke-width="1"/>
+<text x="67" y="424" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<path d="M76,403.444L870,403.444" stroke="#cfd8e0" stroke-width="1"/>
+<text x="67" y="407.444" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">1</text>
+<path d="M76,337.222L870,337.222" stroke="#cfd8e0" stroke-width="1"/>
+<text x="67" y="341.222" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">5</text>
+<path d="M76,254.444L870,254.444" stroke="#cfd8e0" stroke-width="1"/>
+<text x="67" y="258.444" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">10</text>
+<path d="M76,171.667L870,171.667" stroke="#cfd8e0" stroke-width="1"/>
+<text x="67" y="175.667" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">15</text>
+<text x="76" y="108" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Time needed (1 = a steady voice, without rounding)</text>
+<path d="M76,420L870,420" stroke="#5b6874" stroke-width="1"/>
+<text x="76" y="439" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<text x="208.333" y="439" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">5</text>
+<text x="340.667" y="439" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">10</text>
+<text x="473" y="439" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">15</text>
+<text x="605.333" y="439" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">20</text>
+<text x="737.667" y="439" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">25</text>
+<text x="870" y="439" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">30</text>
+<text x="870" y="460" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">seconds after the voice stops</text>
+<polyline points="76,388.2 102.5,388.2 102.5,377.3 128.9,377.3 128.9,376.4 155.4,376.4 155.4,377.3 181.9,377.3 181.9,377.1 208.3,377.1 208.3,376.6 234.8,376.6 234.8,377.1 261.3,377.1 261.3,377.2 287.7,377.2 287.7,377.6 314.2,377.6 314.2,377.1 340.7,377.1 340.7,377 367.1,377 367.1,376.3 393.6,376.3 393.6,376.7 420.1,376.7 420.1,377.1 446.5,377.1 446.5,377.1 473,377.1 473,377.4 499.5,377.4 499.5,376.9 525.9,376.9 525.9,376.9 552.4,376.9 552.4,377.2 578.9,377.2 578.9,377.4 605.3,377.4 605.3,376.7 631.8,376.7 631.8,376.8 658.3,376.8 658.3,374 684.7,374 684.7,290.2 711.2,290.2 711.2,143.7 737.7,143.7 737.7,138.9 764.1,138.9 764.1,145 790.6,145 790.6,149.5 817.1,149.5 817.1,160.6 843.5,160.6 843.5,167.5 870,167.5" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="76,399.8 102.5,399.8 102.5,400.8 128.9,400.8 128.9,400.8 155.4,400.8 155.4,400.8 181.9,400.8 181.9,400.5 208.3,400.5 208.3,400.6 234.8,400.6 234.8,400.7 261.3,400.7 261.3,400.4 287.7,400.4 287.7,400.9 314.2,400.9 314.2,400.9 340.7,400.9 340.7,400.7 367.1,400.7 367.1,400.9 393.6,400.9 393.6,400.5 420.1,400.5 420.1,401 446.5,401 446.5,400.8 473,400.8 473,400.9 499.5,400.9 499.5,400.9 525.9,400.9 525.9,400.9 552.4,400.9 552.4,401.1 578.9,401.1 578.9,400.6 605.3,400.6 605.3,400.8 631.8,400.8 631.8,400.7 658.3,400.7 658.3,401.1 684.7,401.1 684.7,401 711.2,401 711.2,400.7 737.7,400.7 737.7,400.9 764.1,400.9 764.1,400.8 790.6,400.8 790.6,401.1 817.1,401.1 817.1,400.9 843.5,400.9 843.5,400.7 870,400.7" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="695.32" y="143.522" font-size="14" font-weight="600" text-anchor="end" fill="#246f9f">the reverb is stuck too:</text>
+<text x="695.32" y="161.722" font-size="14" font-weight="600" text-anchor="end" fill="#246f9f">17 times</text>
+<text x="367.133" y="363.711" font-size="14" font-weight="600" text-anchor="start" fill="#246f9f">the filters are stuck: 2.6 times</text>
+<polyline points="181.867,214.711 181.867,368.678" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(181.867 368.678) rotate(90)"/>
+<text x="173.867" y="189.878" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">from here on too quiet</text>
+<text x="173.867" y="208.078" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">for a 16-bit output (calculated)</text>
+<polyline points="24,474 64,474" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="74" y="479" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">without rounding</text>
+<polyline points="250,474 290,474" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="300" y="479" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">with tiny numbers rounded to zero: 1.2 times, like a voice with rounding</text>
+</svg>

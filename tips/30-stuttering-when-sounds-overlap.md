@@ -10,7 +10,7 @@ I recorded it through a mixer, first the drum loop alone and then with the other
 
 ![Chart of how far the drum loop in the recording is behind its file, at four places. At the first measured place, 0.9 s into the loop, counted as 0. After 1 second 0, after 3.5 seconds about 70 ms, after 4 seconds about 100 ms. For comparison, a sixteenth note at 120 beats a minute is 125 ms. Measured with several sounds at once, before the fix.](../images/overlap_drums_fall_behind.svg)
 
-This told me where to look. [Clicks at the edges of a sound](04-clicks-at-the-edges.md) come when it starts or stops, but these jumps were in the middle of sounds that simply played on. And if the mix were only too loud, it would distort but not slow down. So the audio output was probably running out of sound.
+This told me where to look. [Clicks at the edges of a sound](04-clicks-at-the-edges.md) come when it starts or stops, but these jumps were in the middle of sounds that simply played on. And if [the mix were only too loud](31-many-sounds-one-output.md), it would distort but not slow down. So the audio output was probably running out of sound.
 
 ## What was going on
 

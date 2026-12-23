@@ -93,7 +93,7 @@ If the test is fine but the sound is still not clean, listen to when it happens:
 | What you hear | What it probably is |
 |---|---|
 | Gaps, also when the program doesn't read the knobs at all | The sound itself takes too long, or something else holds it up, such as printing or a memory card. |
-| A crackle only while you turn a knob | The value jumps in steps, see [Knobs that stand still](20-knobs-that-stand-still.md). Or the turning gives the sound more work. Measure the block again while you turn. |
+| A crackle only while you turn a knob | The value jumps in steps, see [Turning a knob without a zipper noise](32-knob-without-zipper-noise.md). Or the turning gives the sound more work. Measure the block again while you turn. |
 | A steady tone with nobody touching anything | First check that it isn't [hum from the mains](02-what-is-that-hum.md). If it isn't, a job that repeats may get into the sound through the supply. The second core doesn't help with that, see [The hum that was my own code](01-hum-from-my-own-code.md). |
 
 ## Going deeper
