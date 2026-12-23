@@ -117,6 +117,10 @@ How the strength of an accepted hit becomes loudness and pitch is in [From a har
   - [1cadf1e](https://github.com/jakubthedeveloper/RudeBox/commit/1cadf1e): 128 numbers and the second half
   - [c9265a7](https://github.com/jakubthedeveloper/RudeBox/commit/c9265a7): the 60 ms lock and the direction of the wave, on that branch
 
+## Did it help?
+
+If your pad no longer plays drums that nobody hit, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕
+
 ## Sharing this page
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.

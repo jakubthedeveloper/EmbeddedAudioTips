@@ -119,6 +119,10 @@ All in the public [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) re
 - [`clip_meter.cpp`](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/lib/fx_core/src/effects/clip_meter.cpp) with the tests [of the meter](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/test/test_effects/test_clip_meter.cpp) and [of the whole box](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/test/test_panel/test_clip_indicator.cpp)
 - [The task: the clip indicator](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/tasks/T17-clip-indicator.md) and [the task: the CLIP LED](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/tasks/D10-clip-led.md), with the check on the box
 
+## Did it help?
+
+If your box has a clip light now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕
+
 ## Sharing this page
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.

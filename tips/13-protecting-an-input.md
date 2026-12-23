@@ -127,6 +127,10 @@ Clamps always need a resistor in front of them, because it limits the current wh
 - [TL074 datasheet](https://www.ti.com/lit/ds/symlink/tl074.pdf), SLOS080W, sections 5.7, 5.8 and 9.1.1: how close the output gets to the supply
 - [BAT85S datasheet](https://www.vishay.com/docs/85513/bat85s.pdf), the voltage of the example diode
 
+## Did it help?
+
+If your input is safe now and still sounds good, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕
+
 ## Sharing this page
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.

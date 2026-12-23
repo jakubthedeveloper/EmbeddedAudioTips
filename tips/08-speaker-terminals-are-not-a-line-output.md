@@ -90,6 +90,10 @@ If you start from somebody else's code for this board, check what it does with t
 - [Specification of the ESP32-A1S module](https://github.com/johnradford49/ESP32-Audio-Kit/blob/main/Specifications/esp32-a1s_v2.3_specification.pdf) (also a copy), for the capacitors, and the [ES8388 data sheet](https://www.armdesigner.com/download/ES8388_datasheet.pdf) for the level and its [user guide](https://dl.radxa.com/rock2/docs/hw/ds/ES8388%20user%20Guide.pdf) for the load
 - DubVoxBox: [parts list](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/building.md), for the potentiometer value
 
+## Did it help?
+
+If this page kept your speaker terminals away from a mixer, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕
+
 ## Sharing this page
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.

@@ -128,6 +128,10 @@ MIC2N is on RIN2 too, so it comes along.
 - RudeBox: [README.md, section ESP32-A1S input limitation](https://github.com/jakubthedeveloper/RudeBox/blob/main/README.md#esp32-a1s-input-limitation) and [src/es8388.cpp](https://github.com/jakubthedeveloper/RudeBox/blob/main/src/es8388.cpp)
 - Others with the same board: [Phil Schatzmann's search for the input bug](https://www.pschatzmann.ch/home/2021/12/15/the-ai-thinker-audiokit-audio-input-bug/), where a comment names the capacitors C19 and C20
 
+## Did it help?
+
+If your line input got its high tones back, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕
+
 ## Sharing this page
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.

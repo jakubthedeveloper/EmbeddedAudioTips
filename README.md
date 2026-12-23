@@ -70,4 +70,4 @@ python3 diagrams/build.py
 
 ## Did it help?
 
-If one of these pages made your box quieter, you can [☕ buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper).
+If one of these pages helped you, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕

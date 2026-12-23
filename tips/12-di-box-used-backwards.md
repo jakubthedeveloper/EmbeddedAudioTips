@@ -113,6 +113,10 @@ All in the public [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) re
 - [Testing on the hardware](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/hardware-testing.md), for the test signal from the mixer
 - Commit [3c59621](https://github.com/jakubthedeveloper/DubVoxBox/commit/3c59621), which connected the test signal from the mixer through the reversed DI box straight into LINE IN
 
+## Did it help?
+
+If your DI box works backwards now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕
+
 ## Sharing this page
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.

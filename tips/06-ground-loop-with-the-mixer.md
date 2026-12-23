@@ -77,6 +77,10 @@ The isolator in my sampler is a Hi-Link B0505S-3WR3 DC/DC isolator.
 - Commits: [f50d2d3](https://github.com/jakubthedeveloper/Samplotron/commit/f50d2d3), the noise and the isolator, and [7abccdf](https://github.com/jakubthedeveloper/Samplotron/commit/7abccdf), the full power path
 - DubVoxBox: [analog notes, section "Hum"](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/docs/analog/README.md#hum-2026-12-20), with the power bank test and the ground that goes straight through a converter
 
+## Did it help?
+
+If your device is quiet with the mixer now, you can [buy me a coffee](https://www.buymeacoffee.com/JakubDeveloper). ☕
+
 ## Sharing this page
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
