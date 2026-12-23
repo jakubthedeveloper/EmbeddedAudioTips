@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Equally high, but only one of them lasts</title>
+<desc id="description">Three example waves with the same highest number, 1000. The spike is one number high and then zero. The jump falls at once to 150 and stays there. The hit trembles and fades slowly. Below, what three rules decide. Rule 1, is the highest number 120 or more: the spike, the jump and the hit all play a drum. Rule 2, do 8 numbers in a row, 0.18 milliseconds, stay at 100 or more: the spike is silent, the jump and the hit play. Rule 3, the one in use, watches 128 numbers, 2.9 milliseconds, and wants a strong second half: only the hit plays. The waves are examples, not recordings. The decisions are calculated with the rules of the RudeBox program.</desc>
+<rect width="900" height="560" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Equally high, but only one of them lasts</text>
+<rect x="228.025" y="82" width="164.8" height="188" rx="0" fill="#dde4eb" stroke="none" stroke-width="2"/>
+<rect x="228.025" y="82" width="10.3" height="188" rx="0" fill="#b5daf0" stroke="none" stroke-width="2"/>
+<text x="210" y="72" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">A spike</text>
+<path d="M210,176H416" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="201" y="95.5455" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">1000</text>
+<text x="201" y="181" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<polyline points="210,176 211.3,176 212.6,176 213.9,176 215.2,176 216.4,176 217.7,176 219,176 220.3,176 221.6,176 222.9,176 224.2,176 225.4,176 226.7,176 228,90.5 229.3,176 230.6,176 231.9,176 233.2,176 234.5,176 235.8,176 237,176 238.3,176 239.6,176 240.9,176 242.2,176 243.5,176 244.8,176 246.1,176 247.3,176 248.6,176 249.9,176 251.2,176 252.5,176 253.8,176 255.1,176 256.4,176 257.6,176 258.9,176 260.2,176 261.5,176 262.8,176 264.1,176 265.4,176 266.6,176 267.9,176 269.2,176 270.5,176 271.8,176 273.1,176 274.4,176 275.7,176 276.9,176 278.2,176 279.5,176 280.8,176 282.1,176 283.4,176 284.7,176 286,176 287.2,176 288.5,176 289.8,176 291.1,176 292.4,176 293.7,176 295,176 296.3,176 297.6,176 298.8,176 300.1,176 301.4,176 302.7,176 304,176 305.3,176 306.6,176 307.9,176 309.1,176 310.4,176 311.7,176 313,176 314.3,176 315.6,176 316.9,176 318.1,176 319.4,176 320.7,176 322,176 323.3,176 324.6,176 325.9,176 327.2,176 328.4,176 329.7,176 331,176 332.3,176 333.6,176 334.9,176 336.2,176 337.5,176 338.8,176 340,176 341.3,176 342.6,176 343.9,176 345.2,176 346.5,176 347.8,176 349,176 350.3,176 351.6,176 352.9,176 354.2,176 355.5,176 356.8,176 358.1,176 359.3,176 360.6,176 361.9,176 363.2,176 364.5,176 365.8,176 367.1,176 368.4,176 369.6,176 370.9,176 372.2,176 373.5,176 374.8,176 376.1,176 377.4,176 378.7,176 379.9,176 381.2,176 382.5,176 383.8,176 385.1,176 386.4,176 387.7,176 389,176 390.2,176 391.5,176 392.8,176 394.1,176 395.4,176 396.7,176 398,176 399.3,176 400.5,176 401.8,176 403.1,176 404.4,176 405.7,176 407,176 408.3,176 409.6,176 410.9,176 412.1,176 413.4,176 414.7,176" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<rect x="460.025" y="82" width="164.8" height="188" rx="0" fill="#dde4eb" stroke="none" stroke-width="2"/>
+<rect x="460.025" y="82" width="10.3" height="188" rx="0" fill="#b5daf0" stroke="none" stroke-width="2"/>
+<text x="442" y="72" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">A jump</text>
+<path d="M442,176H648" stroke="#cfd8e0" stroke-width="1.5"/>
+<polyline points="442,176 443.3,176 444.6,176 445.9,176 447.1,176 448.4,176 449.7,176 451,176 452.3,176 453.6,176 454.9,176 456.2,176 457.4,176 458.7,176 460,90.5 461.3,163.2 462.6,163.2 463.9,163.2 465.2,163.2 466.5,163.2 467.8,163.2 469,163.2 470.3,163.2 471.6,163.2 472.9,163.2 474.2,163.2 475.5,163.2 476.8,163.2 478.1,163.2 479.3,163.2 480.6,163.2 481.9,163.2 483.2,163.2 484.5,163.2 485.8,163.2 487.1,163.2 488.4,163.2 489.6,163.2 490.9,163.2 492.2,163.2 493.5,163.2 494.8,163.2 496.1,163.2 497.4,163.2 498.6,163.2 499.9,163.2 501.2,163.2 502.5,163.2 503.8,163.2 505.1,163.2 506.4,163.2 507.7,163.2 508.9,163.2 510.2,163.2 511.5,163.2 512.8,163.2 514.1,163.2 515.4,163.2 516.7,163.2 518,163.2 519.2,163.2 520.5,163.2 521.8,163.2 523.1,163.2 524.4,163.2 525.7,163.2 527,163.2 528.3,163.2 529.5,163.2 530.8,163.2 532.1,163.2 533.4,163.2 534.7,163.2 536,163.2 537.3,163.2 538.6,163.2 539.9,163.2 541.1,163.2 542.4,163.2 543.7,163.2 545,163.2 546.3,163.2 547.6,163.2 548.9,163.2 550.1,163.2 551.4,163.2 552.7,163.2 554,163.2 555.3,163.2 556.6,163.2 557.9,163.2 559.2,163.2 560.5,163.2 561.7,163.2 563,163.2 564.3,163.2 565.6,163.2 566.9,163.2 568.2,163.2 569.5,163.2 570.8,163.2 572,163.2 573.3,163.2 574.6,163.2 575.9,163.2 577.2,163.2 578.5,163.2 579.8,163.2 581,163.2 582.3,163.2 583.6,163.2 584.9,163.2 586.2,163.2 587.5,163.2 588.8,163.2 590.1,163.2 591.3,163.2 592.6,163.2 593.9,163.2 595.2,163.2 596.5,163.2 597.8,163.2 599.1,163.2 600.4,163.2 601.6,163.2 602.9,163.2 604.2,163.2 605.5,163.2 606.8,163.2 608.1,163.2 609.4,163.2 610.7,163.2 611.9,163.2 613.2,163.2 614.5,163.2 615.8,163.2 617.1,163.2 618.4,163.2 619.7,163.2 621,163.2 622.2,163.2 623.5,163.2 624.8,163.2 626.1,163.2 627.4,163.2 628.7,163.2 630,163.2 631.3,163.2 632.5,163.2 633.8,163.2 635.1,163.2 636.4,163.2 637.7,163.2 639,163.2 640.3,163.2 641.6,163.2 642.9,163.2 644.1,163.2 645.4,163.2 646.7,163.2" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<rect x="695.888" y="82" width="164.8" height="188" rx="0" fill="#dde4eb" stroke="none" stroke-width="2"/>
+<rect x="695.888" y="82" width="10.3" height="188" rx="0" fill="#b5daf0" stroke="none" stroke-width="2"/>
+<text x="674" y="72" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">A hit</text>
+<path d="M674,176H880" stroke="#cfd8e0" stroke-width="1.5"/>
+<polyline points="674,176 675.3,176 676.6,176 677.9,176 679.1,176 680.4,176 681.7,176 683,176 684.3,176 685.6,176 686.9,176 688.2,176 689.5,176 690.7,176 692,176 693.3,169.7 694.6,163.4 695.9,157.3 697.2,151.2 698.5,145.2 699.8,139.5 701,134 702.3,128.7 703.6,123.7 704.9,118.9 706.2,114.5 707.5,110.4 708.8,106.6 710,103.2 711.3,100.1 712.6,97.6 713.9,95.3 715.2,93.5 716.5,92.1 717.8,91.1 719.1,90.6 720.4,90.5 721.6,91 722.9,91.7 724.2,92.9 725.5,94.6 726.8,96.6 728.1,99 729.4,101.8 730.6,105 731.9,108.6 733.2,112.4 734.5,116.5 735.8,121 737.1,125.7 738.4,130.6 739.7,135.8 741,141.1 742.2,146.6 743.5,152.2 744.8,158 746.1,163.8 747.4,169.6 748.7,175.5 750,181.2 751.2,186.9 752.5,192.7 753.8,198.3 755.1,203.8 756.4,209.1 757.7,214.1 759,219.1 760.3,223.7 761.5,228.1 762.8,232.2 764.1,236.1 765.4,239.6 766.7,242.7 768,245.6 769.3,248 770.6,250.1 771.9,251.7 773.1,253.1 774.4,253.9 775.7,254.4 777,254.6 778.3,254.3 779.6,253.6 780.9,252.6 782.1,251.1 783.4,249.2 784.7,247 786,244.5 787.3,241.6 788.6,238.4 789.9,234.9 791.2,231.1 792.5,227 793.7,222.7 795,218.2 796.3,213.4 797.6,208.6 798.9,203.5 800.2,198.4 801.5,193.1 802.8,187.8 804,182.4 805.3,177 806.6,171.7 807.9,166.4 809.2,161.2 810.5,156 811.8,151 813,146.1 814.3,141.4 815.6,136.9 816.9,132.5 818.2,128.5 819.5,124.6 820.8,121.1 822.1,117.9 823.3,114.9 824.6,112.3 825.9,110 827.2,108.1 828.5,106.4 829.8,105.2 831.1,104.3 832.4,103.8 833.6,103.7 834.9,103.9 836.2,104.5 837.5,105.5 838.8,106.8 840.1,108.4 841.4,110.5 842.7,112.8 843.9,115.3 845.2,118.3 846.5,121.5 847.8,125 849.1,128.7 850.4,132.6 851.7,136.8 853,141 854.2,145.6 855.5,150.2 856.8,155 858.1,159.8 859.4,164.6 860.7,169.6 862,174.5 863.3,179.4 864.5,184.3 865.8,189.2 867.1,193.9 868.4,198.6 869.7,203.1 871,207.4 872.3,211.6 873.6,215.6 874.9,219.4 876.1,222.9 877.4,226.2 878.7,229.2" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="24" y="220" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Blue: the first 8</text>
+<text x="24" y="238.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">numbers, 0.18 ms.</text>
+<text x="24" y="256.4" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Blue and gray: 128</text>
+<text x="24" y="274.6" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">numbers, 2.9 ms.</text>
+<path d="M24,292H880" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="24" y="316" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">1. How loud?</text>
+<text x="24" y="335" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">the highest number</text>
+<text x="24" y="353.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">is 120 or more</text>
+<rect x="224" y="310" width="178" height="42" rx="7" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="2"/>
+<text x="313" y="336" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">a drum, wrong</text>
+<rect x="456" y="310" width="178" height="42" rx="7" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="2"/>
+<text x="545" y="336" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">a drum, wrong</text>
+<rect x="688" y="310" width="178" height="42" rx="7" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="2"/>
+<text x="777" y="336" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">a drum</text>
+<path d="M24,370H880" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="24" y="394" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">2. Longer than a spike?</text>
+<text x="24" y="413" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">8 numbers in a row</text>
+<text x="24" y="431.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">stay at 100 or more</text>
+<rect x="224" y="388" width="178" height="42" rx="7" fill="#ffffff" stroke="#738292" stroke-width="2"/>
+<text x="313" y="414" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">silence</text>
+<rect x="456" y="388" width="178" height="42" rx="7" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="2"/>
+<text x="545" y="414" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">a drum, wrong</text>
+<rect x="688" y="388" width="178" height="42" rx="7" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="2"/>
+<text x="777" y="414" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">a drum</text>
+<path d="M24,448H880" stroke="#cfd8e0" stroke-width="1.5"/>
+<text x="24" y="472" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">3. Does it last?</text>
+<text x="24" y="491" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">128 numbers, with a</text>
+<text x="24" y="509.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">strong second half</text>
+<rect x="224" y="466" width="178" height="42" rx="7" fill="#ffffff" stroke="#738292" stroke-width="2"/>
+<text x="313" y="492" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">silence</text>
+<rect x="456" y="466" width="178" height="42" rx="7" fill="#ffffff" stroke="#738292" stroke-width="2"/>
+<text x="545" y="492" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">silence</text>
+<rect x="688" y="466" width="178" height="42" rx="7" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="2"/>
+<text x="777" y="492" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">a drum</text>
+<text x="24" y="544" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Example waves, not recordings. The decisions are calculated with the rules of my program. Rule 3 is in use.</text>
+</svg>

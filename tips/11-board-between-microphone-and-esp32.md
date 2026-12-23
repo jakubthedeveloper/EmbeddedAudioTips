@@ -69,7 +69,7 @@ The echo was once much too quiet. A smaller resistor, 3.6 k, made it loud enough
 
 ## 4. OUTPUT: volume and the cable
 
-The VOLUME knob comes after SUM, so it turns the voice and the effects together. The last op-amp stands behind it, so that the DI box and the cable don't load the knob.
+The VOLUME knob comes after SUM, so it turns the voice and the effects together. The last op-amp stands behind it, so that the DI box and the cable don't load the knob. What such a knob can turn down and what it can't is in [Should the volume knob be analog?](16-analog-volume-knob.md)
 
 ![The output of SUM, pin 7, goes through 10 microfarads, plus to pin 7, to the top of the VOLUME knob, 10 to 50 k, whose other end is on ground. The wiper goes through 1 microfarad and 100 k, plus of the capacitor to the 100 k, to pin 9, and 100 k leads from the output, pin 8, back to pin 9. Pin 10 is at 4.9 V. Pin 8 goes through 10 microfarads, plus to pin 8, and 100 ohms to the output jack, with 100 k to ground. The wave leaves SUM upside down and the output stage turns it the right way up. Small parts are left out and the waves are an illustration.](../images/volume_then_output.svg)
 

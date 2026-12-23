@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 512" width="940" height="512" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Turn down before the noise, or after it</title>
+<desc id="description">Three rows, each with a chain from the program to the codec, which adds its noise, and to the knob. The levels are an example, calculated in dB. At full volume the music is at 0 and the noise at -60, 60 dB apart. That is a lot of noise: a codec alone can be much quieter, the ES8388 is typically at -96 dB. Turned down by 20 dB in the code, the music is at -20 and the noise still at -60, so they are only 40 dB apart. Turned down by 20 dB with the knob, the music is at -20 and the noise at -80, still 60 dB apart. Noise added after the knob is left out.</desc>
+<rect width="940" height="512" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Turn down before the noise, or after it</text>
+<text x="24" y="76" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Full volume</text>
+<rect x="24" y="93" width="140" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="94" y="119" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Program</text>
+<text x="94" y="137" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">volume 0 dB</text>
+<rect x="224" y="93" width="140" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="294" y="119" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Codec</text>
+<text x="294" y="137" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">adds its noise</text>
+<rect x="424" y="93" width="120" height="58" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="484" y="119" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Knob</text>
+<text x="484" y="137" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0 dB</text>
+<polyline points="164,122 224,122" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(224 122) rotate(0)"/>
+<polyline points="364,122 424,122" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(424 122) rotate(0)"/>
+<polyline points="544,122 606,122" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(606 122) rotate(0)"/>
+<rect x="620" y="96" width="288" height="22" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="629" y="112" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">music 0</text>
+<rect x="620" y="126" width="144" height="22" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="629" y="142" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">noise −60</text>
+<text x="776" y="142" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">60 dB apart</text>
+<text x="24" y="210" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Turned down in the code</text>
+<rect x="24" y="227" width="140" height="58" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="94" y="253" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Program</text>
+<text x="94" y="271" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">volume −20 dB</text>
+<rect x="224" y="227" width="140" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="294" y="253" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Codec</text>
+<text x="294" y="271" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">adds its noise</text>
+<rect x="424" y="227" width="120" height="58" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="484" y="253" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Knob</text>
+<text x="484" y="271" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0 dB</text>
+<polyline points="164,256 224,256" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(224 256) rotate(0)"/>
+<polyline points="364,256 424,256" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(424 256) rotate(0)"/>
+<polyline points="544,256 606,256" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(606 256) rotate(0)"/>
+<rect x="620" y="230" width="240" height="22" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="629" y="246" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">music −20</text>
+<rect x="620" y="260" width="144" height="22" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="629" y="276" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">noise −60</text>
+<text x="776" y="276" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">40 dB apart</text>
+<text x="24" y="344" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Turned down with the knob</text>
+<rect x="24" y="361" width="140" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="94" y="387" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Program</text>
+<text x="94" y="405" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">volume 0 dB</text>
+<rect x="224" y="361" width="140" height="58" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="294" y="387" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Codec</text>
+<text x="294" y="405" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">adds its noise</text>
+<rect x="424" y="361" width="120" height="58" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="484" y="387" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Knob</text>
+<text x="484" y="405" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">−20 dB</text>
+<polyline points="164,390 224,390" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(224 390) rotate(0)"/>
+<polyline points="364,390 424,390" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(424 390) rotate(0)"/>
+<polyline points="544,390 606,390" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(606 390) rotate(0)"/>
+<rect x="620" y="364" width="240" height="22" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="629" y="380" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">music −20</text>
+<rect x="620" y="394" width="96" height="22" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="629" y="410" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">noise −80</text>
+<text x="728" y="410" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">60 dB apart</text>
+<text x="24" y="474" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">An example, calculated, with a lot of noise. A codec alone can be much quieter: the ES8388 is typically at −96 dB.</text>
+<text x="24" y="492.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Levels in dB. Noise that is added after the knob is left out.</text>
+</svg>

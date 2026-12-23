@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Would an analog knob make your box quieter?</title>
+<desc id="description">A test in two steps for a box with its volume in the code, always with the mixer at the same setting and turned down before you switch the box on or off. Step 1: box on, volume in the code at zero, mixer as loud as you need. If it is quiet, the volume in the code is good enough. If there is noise, go to step 2: box off, cable still in. If the noise is gone, it needs the box to be on, and a knob can help if it isn&#x27;t a ground loop. If the noise stays, it comes from after the box, and a knob in the box can&#x27;t help. Turn the mixer down first, then the box up. Some codecs mute on pure silence: noise that returns with every quiet note counts as noise.</desc>
+<rect width="940" height="440" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Would an analog knob make your box quieter?</text>
+<rect x="25" y="67" width="250" height="76" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="150" y="94" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">1. Box on</text>
+<text x="150" y="112" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">code volume at zero,</text>
+<text x="150" y="130.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">mixer as loud as you need</text>
+<rect x="25" y="234" width="250" height="62" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="150" y="262" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">2. Box off</text>
+<text x="150" y="280" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">cable in, same mixer setting</text>
+<polyline points="275,105 490,105" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(490 105) rotate(0)"/>
+<text x="382" y="94" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">quiet</text>
+<rect x="495" y="74" width="420" height="62" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="705" y="102" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">No noise to turn down</text>
+<text x="705" y="120" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the volume in the code is good enough</text>
+<polyline points="150,143 150,234" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(150 234) rotate(90)"/>
+<text x="166" y="190" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">noise</text>
+<polyline points="275,250 380,250 380,215 490,215" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(490 215) rotate(0)"/>
+<text x="435" y="204" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">gone</text>
+<rect x="495" y="184" width="420" height="62" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="705" y="212" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">It needs the box to be on</text>
+<text x="705" y="230" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a knob can help, if it isn&#x27;t a ground loop</text>
+<polyline points="275,280 380,280 380,325 490,325" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(490 325) rotate(0)"/>
+<text x="435" y="314" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">stays</text>
+<rect x="495" y="294" width="420" height="62" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="705" y="322" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">It comes from after the box</text>
+<text x="705" y="340" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a knob in the box can&#x27;t help: mixer down first, then box up</text>
+<text x="24" y="392" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Mixer down before you switch the box on or off, then back to the same setting.</text>
+<text x="24" y="420" font-size="15" font-weight="400" text-anchor="start" fill="#5b6874">Some codecs mute on pure silence: noise that returns with every quiet note counts as noise.</text>
+</svg>

@@ -34,7 +34,7 @@ A mixer input would get the music together with what is left of this switching, 
 
 ## What worked
 
-The headphone socket has what a mixer needs: the sound on one contact and a real ground on another. I use one channel and send it through the VOLUME *potentiometer* (a knob with three lugs) to the output jack. In DubVoxBox, my echo box, the VOLUME potentiometer is between 10 and 50 kΩ.
+The headphone socket has what a mixer needs: the sound on one contact and a real ground on another. I use one channel and send it through the VOLUME *potentiometer* (a knob with three lugs) to the output jack. In DubVoxBox, my echo box, the VOLUME potentiometer is between 10 and 50 kΩ. If you wonder why it isn't a line of code, see [Should the volume knob be analog?](16-analog-volume-knob.md)
 
 ![Wiring. The tip of a stereo plug in the headphone socket goes to one outer lug of the volume potentiometer, the loud end. The middle lug, the wiper, goes to the tip of the output jack. The other outer lug, the quiet end, goes to the star point. The headphone sleeve, the ESP32 GND pin, the sleeve of the output jack and the minus of the isolator's 5 V output each have their own wire to the same point. The minus of the 9 V adapter does not go there. The star point is not connected to the metal box. The ring of the headphone plug is not connected.](../images/headphone_to_line_out.svg)
 

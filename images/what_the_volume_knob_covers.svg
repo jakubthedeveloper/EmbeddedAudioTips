@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">What the volume knob can turn down, and what it can&#x27;t</title>
+<desc id="description">The end of the chain in DubVoxBox. The voice comes from GAIN, the echo and reverb from the codec, SUM adds them, then come the VOLUME knob, the output op-amp, a cable with a DI box, and the mixer with the speakers. Everything before the knob gets quieter together with the music: the noise of the codec, GAIN and SUM, and hum that comes in with the echo and reverb. Tops that were cut off before the knob stay flat. The knob does not touch what is added after it: the noise of the output op-amp, a thump at switch-on if there is one, hum picked up by the cable, and the noise of the mixer and the speaker amplifier. Turn the mixer down before you switch the box on.</desc>
+<rect width="940" height="440" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">What the volume knob can turn down, and what it can&#x27;t</text>
+<rect x="352" y="60" width="116" height="150" rx="10" fill="#b5daf0"/>
+<rect x="25" y="68" width="130" height="54" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="90" y="92" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Voice</text>
+<text x="90" y="110" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">after GAIN</text>
+<rect x="25" y="148" width="130" height="54" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="90" y="172" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Echo, reverb</text>
+<text x="90" y="190" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">from the codec</text>
+<rect x="225" y="108" width="100" height="54" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="275" y="132" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">SUM</text>
+<text x="275" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">op-amp</text>
+<rect x="362" y="108" width="96" height="54" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="410" y="132" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">VOLUME</text>
+<text x="410" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">knob</text>
+<rect x="498" y="108" width="100" height="54" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="548" y="132" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">OUTPUT</text>
+<text x="548" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">op-amp</text>
+<rect x="638" y="108" width="94" height="54" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="685" y="132" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Cable</text>
+<text x="685" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">and DI box</text>
+<rect x="772" y="108" width="140" height="54" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="842" y="132" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Mixer</text>
+<text x="842" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">and speakers</text>
+<polyline points="155,95 195,95 195,125 225,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(225 125) rotate(0)"/>
+<polyline points="155,175 195,175 195,145 225,145" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(225 145) rotate(0)"/>
+<polyline points="325,135 362,135" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(362 135) rotate(0)"/>
+<polyline points="458,135 498,135" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(498 135) rotate(0)"/>
+<polyline points="598,135 638,135" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(638 135) rotate(0)"/>
+<polyline points="732,135 772,135" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(772 135) rotate(0)"/>
+<polyline points="25,226 25,238 340,238 340,226" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="25" y="264" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Goes down with the music</text>
+<text x="25" y="288" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">noise of the codec, GAIN and SUM</text>
+<text x="25" y="306.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">hum that comes in with the echo and reverb</text>
+<text x="25" y="340" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Gets quieter, but stays distorted</text>
+<text x="25" y="364" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">tops that were cut off here</text>
+<polyline points="480,226 480,238 912,238 912,226" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="480" y="264" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">The knob doesn&#x27;t touch it</text>
+<text x="480" y="288" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">noise of the output op-amp</text>
+<text x="480" y="306.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">a thump at switch-on, if there is one</text>
+<text x="480" y="324.4" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">hum picked up by the cable</text>
+<text x="480" y="342.6" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">noise of the mixer and the speaker amplifier</text>
+<text x="25" y="416" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Mixer down before you switch the box on.</text>
+<text x="480" y="416" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The chain of my echo box. Not a schematic.</text>
+</svg>

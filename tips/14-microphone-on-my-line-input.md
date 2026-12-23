@@ -68,6 +68,8 @@ I switched off the microphone supply in the codec and the unused left input, and
 
 Removing only the microphone cures the touch. It doesn't bring back lost high tones, because for that the capacitor has to go.
 
+Drums that nobody played can have other causes too, and [A hit or just a spike?](18-hit-or-spike.md) shows how the program refuses most of them.
+
 ## Check it on your bench
 
 Do these checks before you think about soldering. Take your headphones off and turn the mixer down first.

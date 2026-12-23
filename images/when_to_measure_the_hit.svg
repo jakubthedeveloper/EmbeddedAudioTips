@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 668" width="900" height="668" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Look too early and a strong hit reads as a softer one</title>
+<desc id="description">On top, a chart of an example hit from a drum pad, 0.16 volts high at the codec input. It needs about 2.8 milliseconds to reach its top. Below, four bars on the same time axis show which part of the hit each version of the program looked at. In this example a block of sound ends 0.3 milliseconds after the hit begins. The first version looked until the end of the block and reads 0.04 volts. The second version looked at 8 samples, 0.18 milliseconds, and reads 0.03 volts. The third version looked at 8 samples and the rest of the block, and reads 0.04 volts. The current version looks at 128 samples, 2.9 milliseconds, and reads the full 0.16 volts. The hit is an example and the readings are calculated for the RudeBox pad input, with BAT85S diodes as the example.</desc>
+<rect width="900" height="668" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Look too early and a strong hit reads as a softer one</text>
+<path d="M210,320L860,320" stroke="#cfd8e0" stroke-width="1"/>
+<text x="201" y="324" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<path d="M210,257.778L860,257.778" stroke="#cfd8e0" stroke-width="1"/>
+<text x="201" y="261.778" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0.05 V</text>
+<path d="M210,195.556L860,195.556" stroke="#cfd8e0" stroke-width="1"/>
+<text x="201" y="199.556" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0.1 V</text>
+<path d="M210,133.333L860,133.333" stroke="#cfd8e0" stroke-width="1"/>
+<text x="201" y="137.333" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0.15 V</text>
+<text x="210" y="82" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">one hit at the codec input (example)</text>
+<polyline points="210,320 213,320 216,320 219.1,320 222.1,320 225.1,320 228.1,320 231.2,320 234.2,320 237.2,320 240.2,320 243.3,320 246.3,320 249.3,320 252.3,320 255.3,320 258.4,317.4 261.4,314.1 264.4,310.7 267.4,307.4 270.5,304.1 273.5,300.8 276.5,297.6 279.5,294.3 282.6,291.1 285.6,287.9 288.6,284.7 291.6,281.5 294.7,278.3 297.7,275.2 300.7,272.1 303.7,269 306.7,265.9 309.8,262.9 312.8,259.9 315.8,256.9 318.8,254 321.9,251 324.9,248.1 327.9,245.3 330.9,242.4 334,239.6 337,236.9 340,234.1 343,231.4 346,228.8 349.1,226.2 352.1,223.6 355.1,221 358.1,218.5 361.2,216 364.2,213.6 367.2,211.2 370.2,208.8 373.3,206.5 376.3,204.2 379.3,202 382.3,199.8 385.3,197.6 388.4,195.5 391.4,193.5 394.4,191.4 397.4,189.4 400.5,187.5 403.5,185.6 406.5,183.7 409.5,181.9 412.6,180.1 415.6,178.3 418.6,176.6 421.6,174.9 424.7,173.3 427.7,171.7 430.7,170.1 433.7,168.6 436.7,167.1 439.8,165.6 442.8,164.2 445.8,162.8 448.8,161.5 451.9,160.1 454.9,158.8 457.9,157.6 460.9,156.3 464,155.1 467,154 470,152.8 473,151.7 476,150.6 479.1,149.6 482.1,148.5 485.1,147.5 488.1,146.5 491.2,145.6 494.2,144.6 497.2,143.7 500.2,142.9 503.3,142 506.3,141.2 509.3,140.3 512.3,139.5 515.3,138.8 518.4,138 521.4,137.3 524.4,136.6 527.4,135.9 530.5,135.2 533.5,134.5 536.5,133.9 539.5,133.3 542.6,132.7 545.6,132.1 548.6,131.5 551.6,131 554.7,130.5 557.7,129.9 560.7,129.4 563.7,129 566.7,128.5 569.8,128 572.8,127.6 575.8,127.2 578.8,126.8 581.9,126.4 584.9,126 587.9,125.6 590.9,125.3 594,124.9 597,124.6 600,124.3 603,124 606,123.7 609.1,123.4 612.1,123.2 615.1,122.9 618.1,122.7 621.2,122.5 624.2,122.3 627.2,122.1 630.2,121.9 633.3,121.7 636.3,121.5 639.3,121.4 642.3,121.3 645.3,121.1 648.4,121 651.4,120.9 654.4,120.8 657.4,120.7 660.5,120.7 663.5,120.6 666.5,120.6 669.5,120.5 672.6,120.5 675.6,120.5 678.6,120.5 681.6,120.5 684.7,120.5 687.7,120.5 690.7,120.6 693.7,120.6 696.7,120.7 699.8,120.7 702.8,120.8 705.8,120.9 708.8,121 711.9,121.1 714.9,121.3 717.9,121.4 720.9,121.5 724,121.7 727,121.9 730,122.1 733,122.3 736,122.5 739.1,122.7 742.1,122.9 745.1,123.1 748.1,123.4 751.2,123.6 754.2,123.9 757.2,124.2 760.2,124.5 763.3,124.8 766.3,125.1 769.3,125.5 772.3,125.8 775.3,126.2 778.4,126.5 781.4,126.9 784.4,127.3 787.4,127.7 790.5,128.1 793.5,128.5 796.5,129 799.5,129.4 802.6,129.9 805.6,130.4 808.6,130.9 811.6,131.4 814.7,131.9 817.7,132.5 820.7,133 823.7,133.6 826.7,134.2 829.8,134.8 832.8,135.4 835.8,136 838.8,136.7 841.9,137.3 844.9,138 847.9,138.7 850.9,139.4 854,140.1 857,140.9 860,141.6" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M210,320L860,320" stroke="#5b6874" stroke-width="1"/>
+<text x="255.349" y="339" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<text x="406.512" y="339" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">1 ms</text>
+<text x="557.674" y="339" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">2 ms</text>
+<text x="860" y="339" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">4 ms</text>
+<circle cx="300.698" cy="272.098" r="4" fill="#738292"/>
+<polyline points="286.198,431 286.198,287.213" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<circle cx="286.198" cy="287.213" r="4" fill="#738292"/>
+<polyline points="300.698,489 300.698,272.098" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<circle cx="300.698" cy="272.098" r="4" fill="#738292"/>
+<polyline points="697.526,559 697.526,120.687" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<circle cx="697.526" cy="120.687" r="4" fill="#3b8fc6"/>
+<rect x="255.349" y="373" width="45.3488" height="30" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="24" y="385" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">First version</text>
+<text x="24" y="403" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">until the block ends</text>
+<text x="312.698" y="393" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">reads 0.04 V of 0.16 V</text>
+<rect x="262.204" y="431" width="23.9941" height="30" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="24" y="443" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Second version</text>
+<text x="24" y="461" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">8 samples</text>
+<text x="312.698" y="451" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">reads 0.03 V of 0.16 V</text>
+<rect x="262.204" y="489" width="38.4934" height="30" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="24" y="501" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Third version</text>
+<text x="24" y="519" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">8 samples and the</text>
+<text x="24" y="537.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">rest of the block</text>
+<text x="312.698" y="509" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">reads 0.04 V of 0.16 V</text>
+<rect x="262.204" y="559" width="435.321" height="30" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="24" y="571" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Now</text>
+<text x="24" y="589" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">128 samples</text>
+<text x="709.526" y="579" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">reads 0.16 V of 0.16 V</text>
+<text x="24" y="626" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The hit is an example. Here a block ends after 0.3 ms, but it can end at any moment. The readings are</text>
+<text x="24" y="644.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">calculated for the RudeBox pad input, with BAT85S diodes as the example.</text>
+</svg>

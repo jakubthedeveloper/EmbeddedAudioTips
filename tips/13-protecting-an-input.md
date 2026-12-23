@@ -26,7 +26,7 @@ Both protect the codec. But a wave with a flat top is a distorted wave, the same
 
 ### Why the drum doesn't mind
 
-Nobody listens to the signal from the pad. The program looks for a hit, takes its highest point as the strength and then makes its own drum sound.
+Nobody listens to the signal from the pad. The program [looks for a hit](18-hit-or-spike.md), takes its highest point as [the strength](19-from-a-hard-hit-to-an-expressive-sound.md) and then makes its own drum sound.
 
 ![Calculated chart of two example hits. The hard one would reach about 0.5 volts at the codec without clamps. With clamps its top is flat at about 0.21 volts, which is also what the program takes as the hardest hit, so it counts as almost the hardest. The soft hit, 0.08 volts high, is almost the same with and without clamps. Calculated for RudeBox: 100 kilohms in series, 10 kilohms to ground, the codec's 20 kilohms and 6 dB of gain, BAT85S diodes as the example, SENSITIVITY in the middle.](../images/hit_with_a_flat_top.svg)
 
@@ -40,7 +40,7 @@ The analog voice that goes straight to the output doesn't pass through the divid
 
 ## Why this way
 
-The divider can be enough here because an op-amp can't give more voltage than its own supply, so there is a highest voltage to calculate with. Nobody can promise that for a drum pad, and there the clamps are the better choice, because they hold almost the same low voltage even after a very hard hit.
+The divider can be enough here because an op-amp can't give more voltage than its own supply, so there is a highest voltage to calculate with. Nobody can promise that for a drum pad, and there the clamps are the better choice, because they hold almost the same low voltage even after a very hard hit. The whole pad input, part by part, is in [How do I connect a drum pad to an audio board?](17-connecting-a-drum-pad.md)
 
 My 12 kΩ and 15 kΩ also count on the op-amp stopping about 1.5 V before each end of its supply. If it can go all the way, they let through about 2.0 V, slightly over the limit of 1.95 V, and you need a smaller resistor to ground.
 

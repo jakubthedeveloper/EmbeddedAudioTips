@@ -1,39 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
-<title id="title">From a drum pad to a line input</title>
-<desc id="description">The pad tip goes through 100k to the signal node. From that node 10k, 1 nF and two opposite Schottky diodes go to ground, and 100 nF leads to the codec line input.</desc>
-<rect width="860" height="330" rx="12" fill="#f3f6f9"/>
-<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">From a drum pad to a line input</text>
-<circle cx="110" cy="110" r="5" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
-<text x="97" y="115" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">Pad tip</text>
-<g transform="translate(185 110) rotate(0)"><path d="M-70,0H-22M22,0H70" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
-<text x="185" y="88" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">100k</text>
-<polyline points="255,110 640,110" fill="none" stroke="#26303a" stroke-width="2"/>
-<g transform="translate(685 110) rotate(0)"><path d="M-45,0H-5M5,0H45" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
-<text x="685" y="88" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">100 nF</text>
-<circle cx="735" cy="110" r="5" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
-<text x="748" y="115" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">LINE IN</text>
-<g transform="translate(255 175) rotate(90)"><path d="M-65,0H-22M22,0H65" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
-<text x="275" y="180" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">10k</text>
-<g transform="translate(365 175) rotate(90)"><path d="M-65,0H-5M5,0H65" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
-<text x="385" y="180" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">1 nF</text>
-<g transform="translate(475 175) rotate(90)"><path d="M-65,0H-10M10,0H65" stroke="#26303a" stroke-width="2"/><path d="M-10,-10V10L10,0ZM4,-7V-11H10V11H16V7" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
-<text x="495" y="180" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
-<g transform="translate(585 175) rotate(-90)"><path d="M-65,0H-10M10,0H65" stroke="#26303a" stroke-width="2"/><path d="M-10,-10V10L10,0ZM4,-7V-11H10V11H16V7" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
-<text x="605" y="180" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
-<circle cx="255" cy="110" r="4" fill="#26303a"/>
-<circle cx="365" cy="110" r="4" fill="#26303a"/>
-<circle cx="475" cy="110" r="4" fill="#26303a"/>
-<circle cx="585" cy="110" r="4" fill="#26303a"/>
-<circle cx="110" cy="240" r="5" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
-<text x="97" y="245" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">Pad sleeve</text>
-<polyline points="115,240 585,240" fill="none" stroke="#26303a" stroke-width="2"/>
-<circle cx="255" cy="240" r="4" fill="#26303a"/>
-<circle cx="365" cy="240" r="4" fill="#26303a"/>
-<circle cx="475" cy="240" r="4" fill="#26303a"/>
-<path d="M365,240v10M351,250h28M356,255h18M361,260h8" fill="none" stroke="#26303a" stroke-width="2"/>
-<text x="255" y="300" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">makes it smaller</text>
-<text x="365" y="300" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">calms fast spikes</text>
-<text x="530" y="300" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">Schottky clamps: cut off the rest</text>
-<text x="685" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">lets the hit through,</text>
-<text x="685" y="168.2" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">blocks steady voltage</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Five jobs between a drum pad and a line input</title>
+<desc id="description">The pad tip goes through 1, 100 kilohms, to the signal wire. From the signal wire three branches go to ground: 2, 10 kilohms; 3, 1 nanofarad; 4, two Schottky diodes in opposite directions. The signal then goes through 5, 100 nanofarads, to LINE IN of the audio board, right channel. The pad sleeve goes to ground, which is also the ground of the board. 1 lets only a little current through, 2 makes the hit smaller together with 1, 3 takes the shortest spikes, 4 cuts off what is still too much, 5 lets the hit through and blocks a steady voltage. Never connect a pad straight to LINE IN.</desc>
+<rect width="900" height="500" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Five jobs between a drum pad and a line input</text>
+<g transform="translate(185 125) rotate(0)"><path d="M-60,0H-22M22,0H60" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="185" y="103" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a"></text>
+<g transform="translate(720 125) rotate(0)"><path d="M-50,0H-5M5,0H50" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="720" y="103" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a"></text>
+<polyline points="125,125 163,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="207,125 715,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="725,125 770,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="120" cy="125" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="107" y="130" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">Pad tip</text>
+<circle cx="775" cy="125" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="788" y="130" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">LINE IN, right</text>
+<text x="210" y="101" font-size="16" font-weight="400" text-anchor="middle" fill="#26303a">100 kΩ</text>
+<circle cx="162" cy="95" r="13" fill="#b5daf0" stroke="#26303a" stroke-width="1.5"/>
+<text x="162" y="100.5" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<text x="742" y="101" font-size="16" font-weight="400" text-anchor="middle" fill="#26303a">100 nF</text>
+<circle cx="694" cy="95" r="13" fill="#b5daf0" stroke="#26303a" stroke-width="1.5"/>
+<text x="694" y="100.5" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">5</text>
+<g transform="translate(285 185) rotate(90)"><path d="M-60,0H-22M22,0H60" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="305" y="190" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<g transform="translate(405 185) rotate(90)"><path d="M-60,0H-5M5,0H60" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="425" y="190" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<g transform="translate(525 185) rotate(90)"><path d="M-60,0H-10M10,0H60" stroke="#26303a" stroke-width="2"/><path d="M-10,-10V10L10,0ZM4,-7V-11H10V11H16V7" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="545" y="190" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<g transform="translate(595 185) rotate(-90)"><path d="M-60,0H-10M10,0H60" stroke="#26303a" stroke-width="2"/><path d="M-10,-10V10L10,0ZM4,-7V-11H10V11H16V7" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="615" y="190" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<text x="305" y="209" font-size="16" font-weight="400" text-anchor="start" fill="#26303a">10 kΩ</text>
+<circle cx="319" cy="173" r="13" fill="#b5daf0" stroke="#26303a" stroke-width="1.5"/>
+<text x="319" y="178.5" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">2</text>
+<text x="429" y="209" font-size="16" font-weight="400" text-anchor="start" fill="#26303a">1 nF</text>
+<circle cx="443" cy="173" r="13" fill="#b5daf0" stroke="#26303a" stroke-width="1.5"/>
+<text x="443" y="178.5" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">3</text>
+<circle cx="560" cy="185" r="13" fill="#b5daf0" stroke="#26303a" stroke-width="1.5"/>
+<text x="560" y="190.5" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">4</text>
+<circle cx="285" cy="125" r="4" fill="#3b8fc6"/>
+<circle cx="405" cy="125" r="4" fill="#3b8fc6"/>
+<circle cx="525" cy="125" r="4" fill="#3b8fc6"/>
+<circle cx="595" cy="125" r="4" fill="#3b8fc6"/>
+<circle cx="120" cy="245" r="5" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
+<text x="107" y="250" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">Pad sleeve</text>
+<polyline points="125,245 595,245" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="285" cy="245" r="4" fill="#26303a"/>
+<circle cx="405" cy="245" r="4" fill="#26303a"/>
+<circle cx="525" cy="245" r="4" fill="#26303a"/>
+<path d="M405,245v10M391,255h28M396,260h18M401,265h8" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="430" y="269" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">ground, also of the board</text>
+<circle cx="40" cy="307" r="13" fill="#b5daf0" stroke="#26303a" stroke-width="1.5"/>
+<text x="40" y="312.5" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<text x="66" y="312" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">100 kΩ</text>
+<text x="250" y="312" font-size="16" font-weight="400" text-anchor="start" fill="#26303a">lets only a little current through</text>
+<circle cx="40" cy="339" r="13" fill="#b5daf0" stroke="#26303a" stroke-width="1.5"/>
+<text x="40" y="344.5" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">2</text>
+<text x="66" y="344" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">10 kΩ</text>
+<text x="250" y="344" font-size="16" font-weight="400" text-anchor="start" fill="#26303a">makes the hit smaller, together with 1</text>
+<circle cx="40" cy="371" r="13" fill="#b5daf0" stroke="#26303a" stroke-width="1.5"/>
+<text x="40" y="376.5" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">3</text>
+<text x="66" y="376" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">1 nF</text>
+<text x="250" y="376" font-size="16" font-weight="400" text-anchor="start" fill="#26303a">takes the shortest spikes</text>
+<circle cx="40" cy="403" r="13" fill="#b5daf0" stroke="#26303a" stroke-width="1.5"/>
+<text x="40" y="408.5" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">4</text>
+<text x="66" y="408" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Two Schottky diodes</text>
+<text x="250" y="408" font-size="16" font-weight="400" text-anchor="start" fill="#26303a">cut off what is still too much, up and down</text>
+<circle cx="40" cy="435" r="13" fill="#b5daf0" stroke="#26303a" stroke-width="1.5"/>
+<text x="40" y="440.5" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">5</text>
+<text x="66" y="440" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">100 nF</text>
+<text x="250" y="440" font-size="16" font-weight="400" text-anchor="start" fill="#26303a">lets the hit through and blocks a steady voltage</text>
+<text x="24" y="480" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Never connect a pad straight to LINE IN. A hard hit can give more than the input can take.</text>
 </svg>

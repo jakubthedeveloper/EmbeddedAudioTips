@@ -28,6 +28,14 @@ You don't need to know all three. Every page starts with what you hear or see, e
 - 13 [How do I protect an input without spoiling the sound?](tips/13-protecting-an-input.md): two diodes are fine for a drum pad, but a voice needs two resistors.
 - 14 [The microphone hiding on my line input](tips/14-microphone-on-my-line-input.md): how the leftover parts of a removed microphone took the high tones out of my echo.
 - 15 [A clip light: comparator or code?](tips/15-clip-light-comparator-or-code.md): why the program drives the overload light, and what that light can't see.
+- 16 [Should the volume knob be analog?](tips/16-analog-volume-knob.md): which noise a plain potentiometer turns down together with the music, and what it can't help with.
+
+### Pads, knobs, pedals and screens
+
+- 17 [How do I connect a drum pad to an audio board?](tips/17-connecting-a-drum-pad.md): what each part between a pad and a line input does, and how to test it with a battery first.
+- 18 [A hit or just a spike?](tips/18-hit-or-spike.md): how the program refuses drums that nobody played, by asking if the signal lasts.
+- 19 [From a hard hit to an expressive sound](tips/19-from-a-hard-hit-to-an-expressive-sound.md): how the strength of a hit becomes loudness and pitch, and why it's easy to measure it too early.
+- 20 [Knobs that stand still](tips/20-knobs-that-stand-still.md): why a value trembles when nobody touches the knob, and how a filter and a dead zone hold it.
 
 More pages are planned.
 

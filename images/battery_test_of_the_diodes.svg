@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 596" width="900" height="596" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Test the pad input before you connect it</title>
+<desc id="description">Above, a circuit: a 9 volt battery between the pad tip and the pad sleeve, 100 kilohms from the tip to the measuring point, and 10 kilohms, 1 nanofarad and two diodes from there to ground: A with its bar to ground, B with its bar to the signal. A meter set to DC volts sits between that point and ground, with the black probe always on ground. The wire to LINE IN is disconnected and the box is unplugged. Below, three readings. 1, without the diodes, plus to the tip: about 0.8 volts, the resistors are fine. If it is not, stop and do not put the diodes in. 2, with the diodes: about 0.2 volts, diode A works. 3, with the battery turned round: about minus 0.2 volts, diode B works too. Still 0.8 volts in 2: diode A does not conduct or sits the wrong way round. Still minus 0.8 volts in 3: the same for diode B. 0.00 volts: a short, or no contact. Calculated for a 9 volt battery, 100 kilohms in series, 10 kilohms to ground and BAT85S diodes; a large Schottky diode can read well under 0.2 volts.</desc>
+<rect width="900" height="596" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Test the pad input before you connect it</text>
+<text x="24" y="62" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">The box is unplugged, USB too, and the wire to LINE IN is disconnected.</text>
+<rect x="25" y="150" width="100" height="50" rx="7" fill="#e3e9ef" stroke="#2f4a63" stroke-width="2"/>
+<text x="75" y="172" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">9 V</text>
+<text x="75" y="190" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">battery</text>
+<polyline points="75,150 75,125 155,125" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="75,200 75,225 155,225" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="160" cy="125" r="5" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
+<text x="147" y="130" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<circle cx="160" cy="225" r="5" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
+<text x="147" y="230" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<text x="160" y="109" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">pad tip</text>
+<text x="160" y="251" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">pad sleeve</text>
+<g transform="translate(232.5 125) rotate(0)"><path d="M-67.5,0H-22M22,0H67.5" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="232.5" y="103" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">100 kΩ</text>
+<polyline points="300,125 655,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="165,225 610,225" fill="none" stroke="#26303a" stroke-width="2"/>
+<g transform="translate(300 175) rotate(90)"><path d="M-50,0H-22M22,0H50" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="320" y="180" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">10 kΩ</text>
+<g transform="translate(400 175) rotate(90)"><path d="M-50,0H-5M5,0H50" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="420" y="180" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">1 nF</text>
+<g transform="translate(480 175) rotate(90)"><path d="M-50,0H-10M10,0H50" stroke="#26303a" stroke-width="2"/><path d="M-10,-10V10L10,0ZM4,-7V-11H10V11H16V7" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="500" y="180" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<g transform="translate(530 175) rotate(-90)"><path d="M-50,0H-10M10,0H50" stroke="#26303a" stroke-width="2"/><path d="M-10,-10V10L10,0ZM4,-7V-11H10V11H16V7" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="550" y="180" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<text x="462" y="162" font-size="16" font-weight="600" text-anchor="end" fill="#26303a">A</text>
+<text x="548" y="192" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">B</text>
+<polyline points="610,125 610,150" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="610,200 610,225" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="567" y="150" width="86" height="50" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="610" y="172" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">meter</text>
+<text x="610" y="190" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">DC volts</text>
+<circle cx="300" cy="125" r="4" fill="#3b8fc6"/>
+<circle cx="400" cy="125" r="4" fill="#3b8fc6"/>
+<circle cx="480" cy="125" r="4" fill="#3b8fc6"/>
+<circle cx="530" cy="125" r="4" fill="#3b8fc6"/>
+<circle cx="610" cy="125" r="4" fill="#3b8fc6"/>
+<circle cx="300" cy="225" r="4" fill="#26303a"/>
+<circle cx="400" cy="225" r="4" fill="#26303a"/>
+<circle cx="480" cy="225" r="4" fill="#26303a"/>
+<circle cx="530" cy="225" r="4" fill="#26303a"/>
+<path d="M400,225v10M386,235h28M391,240h18M396,245h8" fill="none" stroke="#26303a" stroke-width="2"/>
+<g transform="translate(690 125) rotate(0)"><path d="M-35,0H-5M5,0H35" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="690" y="103" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">100 nF</text>
+<polyline points="655,125 685,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="695,125 725,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="730" cy="125" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="717" y="130" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<circle cx="790" cy="125" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="803" y="130" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">LINE IN</text>
+<text x="760" y="157" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">disconnected</text>
+<text x="160" y="300" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">1. No diodes yet</text>
+<text x="160" y="323" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">+ to the tip</text>
+<rect x="85" y="336" width="150" height="44" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="160" y="363" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">about 0.8 V</text>
+<text x="160" y="403" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">the resistors are fine</text>
+<text x="450" y="300" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">2. Diodes in</text>
+<text x="450" y="323" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">+ to the tip</text>
+<rect x="375" y="336" width="150" height="44" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="450" y="363" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">about 0.2 V</text>
+<text x="450" y="403" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">diode A works</text>
+<text x="740" y="300" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">3. Battery turned round</text>
+<text x="740" y="323" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">+ to the sleeve</text>
+<rect x="665" y="336" width="150" height="44" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="740" y="363" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">about −0.2 V</text>
+<text x="740" y="403" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">diode B works too</text>
+<text x="24" y="446" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Reading 1 isn&#x27;t about 0.8 V: stop, and don&#x27;t put the diodes in.</text>
+<text x="24" y="470" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Still 0.8 V in 2: diode A doesn&#x27;t conduct, or it sits the wrong way round.</text>
+<text x="24" y="494" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Still −0.8 V in 3: the same for diode B.</text>
+<text x="24" y="518" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">0.00 V: a short, or no contact.</text>
+<text x="24" y="554" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Calculated: 9 V battery, 100 kΩ in series, 10 kΩ to ground, BAT85S. A large Schottky can read well under 0.2 V.</text>
+<text x="24" y="572.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The black probe of the meter stays on ground in all three.</text>
+</svg>
