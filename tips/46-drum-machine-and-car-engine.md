@@ -1,6 +1,6 @@
 # Can a car engine set the tempo of a drum machine?
 
-> **In short:** An [ESP32](glossary.md#esp32) asks a parked car for its engine speed over Bluetooth, turns it into a tempo and sends [MIDI](glossary.md#midi) clock to a drum machine. The answers come too slowly for a steady clock, so asking and ticking are two separate jobs. Each end worked on its own, but the complete program only compiles and has not been tried in the car yet. Never use it while driving.
+> **In short:** An [ESP32](glossary.md#esp32) asks a parked car for its engine speed over Bluetooth, turns it into a tempo and sends [MIDI](glossary.md#midi) clock to a drum machine. The answers come too slowly for a steady clock, so asking and ticking are two separate jobs. I tested each end on its own first, and then the complete program led the drums in the parked car. Never use it while driving.
 
 ## The question
 
@@ -8,7 +8,7 @@ I have a car and a small drum machine, a Korg volca sample. When I push the gas 
 
 The two have more in common than it seems. The car knows how many turns a minute its engine makes, and tells it to anybody who asks through the diagnostic socket, the one a mechanic uses. The drum machine can follow a tempo that comes from outside. In between I needed something that asks one and leads the other, and an ESP32, a small processor with Bluetooth, can do both.
 
-![The car gives its engine speed to an adapter in the diagnostic socket, and the adapter sends it over Bluetooth to an ESP32. In the ESP32 there are two jobs. Job 1 asks for the engine speed and waits for the answer. Job 2 sends 24 MIDI ticks for every beat to the drum machine. Job 1 gives job 2 only two things, the tempo and whether to play or stop. Tested in the car with a small test program: from the car to job 1, 27.8 answers a second, no errors. Tested with the drum machine: a simpler clock without the glide, with a new random tempo every 2 seconds. The whole way at once was only compiled and has not been tried in the car. Only with the car parked outdoors, and never while driving.](../images/engine_way_to_the_drums.svg)
+![The car gives its engine speed to an adapter in the diagnostic socket, and the adapter sends it over Bluetooth to an ESP32. In the ESP32 there are two jobs. Job 1 asks for the engine speed and waits for the answer. Job 2 sends 24 MIDI ticks for every beat to the drum machine. Job 1 gives job 2 only two things, the tempo and whether to play or stop. Tested in the car with a small test program: from the car to job 1, 27.8 answers a second, no errors. Tested with the drum machine: a simpler clock without the glide, with a new random tempo every 2 seconds. The whole way at once worked in the parked car. Only with the car parked outdoors, and never while driving.](../images/engine_way_to_the_drums.svg)
 
 The adapter is a plug with an ELM327 chip or a copy of it. It takes short lines of text over Bluetooth, asks the car and sends the answer back.
 
@@ -34,15 +34,17 @@ Before that, the first connection had failed with `UNABLE TO CONNECT`, because t
 
 ## What I built from it
 
-The complete program joins the two. So far it only compiles. One job asks the car and turns the engine speed into a tempo: 800 turns a minute is 56 BPM, 6,000 is 240, and everything between lies on a straight line. The other job only sends ticks. They share only two things: the wanted tempo, and whether the drums should play. If the car answers late, the clock goes on with the last one.
+The complete program joins the two. One job asks the car and turns the engine speed into a tempo: 800 turns a minute is 56 BPM, 6,000 is 240, and everything between lies on a straight line. The other job only sends ticks. They share only two things: the wanted tempo, and whether the drums should play. If the car answers late, the clock goes on with the last one.
 
 The ticks shouldn't jump to a new tempo either. With every tick the clock goes 15 % of the way to the new tempo, and never more than 6 BPM at once. It's the same idea as [a glide on a knob](32-knob-without-zipper-noise.md).
 
-This is what the clock would make of my recording:
+This is what the clock makes of my recording:
 
-![Two charts over the same 13.7 seconds. Top, the engine speed recorded in the parked car: about 1,000 turns a minute at rest, a push on the gas pedal to 5,218 and back in about 4 seconds, a second push to 5,802, and then the engine stops and its speed falls to 0. Bottom, the tempo calculated from it: about 63 BPM at rest, 209 BPM at the first push, 229 at the second, and 56 BPM, the lowest tempo, when the engine stops. A dashed line shows the tempo without the glide. The blue line, with the glide, follows it a little later when the engine speeds up. Below 200 turns a minute the program sends MIDI Stop, at 12.7 seconds. The tempo is calculated and has not been heard on the drum machine yet.](../images/engine_two_revs.svg)
+![Two charts over the same 13.7 seconds. Top, the engine speed recorded in the parked car: about 1,000 turns a minute at rest, a push on the gas pedal to 5,218 and back in about 4 seconds, a second push to 5,802, and then the engine stops and its speed falls to 0. Bottom, the tempo calculated from it: about 63 BPM at rest, 209 BPM at the first push, 229 at the second, and 56 BPM, the lowest tempo, when the engine stops. A dashed line shows the tempo without the glide. The blue line, with the glide, follows it a little later when the engine speeds up. Below 200 turns a minute the program sends MIDI Stop, at 12.7 seconds. The tempo is calculated with the rule and the glide of the program.](../images/engine_two_revs.svg)
 
 The engine also starts and stops the drums. Above 500 turns a minute the program sends MIDI Start, and below 200 it sends Stop. The space between the two numbers keeps the drums from switching on and off when the engine is just at the limit. If no answer comes for two seconds, the program treats the engine as switched off.
+
+Then I took the whole thing to the car. With every push on the gas the beat sped up, it calmed down together with the engine, and when I switched the engine off, the drums stopped too.
 
 ## Why this way
 
@@ -205,7 +207,7 @@ The adapter has to use Bluetooth Classic, not only Bluetooth LE. That's also why
 4. Start the engine and let it warm up. You should see its speed at rest, about 1,000 in my car. Now push the gas gently and let it go. You don't need to go as high as my recording: 3,000 turns a minute already make 134 BPM.
 5. Switch the engine and the ignition off, and take the adapter out, so that it doesn't drain the battery.
 
-To join steps 2 and 3, the answer of the car goes where the made-up engine is now. My complete program does that. If you try it before me, all the rules above apply: parked outdoors, one person only for the pedal. Start with the volume down, and keep the ESP32 and the drum machine on the passenger side.
+To join steps 2 and 3, the answer of the car goes where the made-up engine is now. My complete program does that. All the rules above still apply: parked outdoors, one person only for the pedal. Start with the volume down, and keep the ESP32 and the drum machine on the passenger side.
 
 ## Going deeper
 

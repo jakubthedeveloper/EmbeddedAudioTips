@@ -12,7 +12,7 @@ It's easy to add one more reviewer. But each one reads the whole change and writ
 
 ## Two teams
 
-At first every task went through the full team. Later I ran three tasks on the device with a lighter one: the knobs, the fix for a hum and the clip light.
+At first every task went through the full team. Its work took too long, so to save time I ran three later tasks on the device with a lighter one: the knobs, the fix for a hum and the clip light.
 
 ![Two flows. The full team, by its first rules: a task in writing, a writer who makes tests and code, a test runner, then four reviewers who check the change against the task, against the coding rules, the sound math if it changes, and the fit with the whole project. Mistakes go back to the writer and everybody reads again, up to three rounds. Then the box, if needed. The lighter team: a task in writing, one writer, the tests of this part, one reviewer for the fit with the whole project, and a short test on the box. Mistakes go back to the writer here too.](../images/team_full_and_light.svg)
 

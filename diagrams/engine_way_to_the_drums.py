@@ -14,7 +14,7 @@ def draw():
         "In the ESP32 there are two jobs. Job 1 asks for the engine speed and waits for the answer. Job 2 sends 24 MIDI ticks "
         "for every beat to the drum machine. Job 1 gives job 2 only two things, the tempo and whether to play or stop. Tested in the car with a small test program: "
         "from the car to job 1, 27.8 answers a second, no errors. Tested with the drum machine: a simpler clock without the glide, with a new random tempo every 2 seconds. "
-        "The whole way at once was only compiled and has not been tried in the car. Only with the car parked outdoors.",
+        "The whole way at once worked in the parked car. Only with the car parked outdoors.",
     )
     y = 150
     d.parts.append(f'<rect x="378" y="76" width="332" height="146" rx="12" fill="{GLOW}" fill-opacity="0.4"/>')
@@ -32,7 +32,7 @@ def draw():
     d.wire((706, y), (742, y), kind="analog", arrow=True)
     _span(d, 24, 522, 262, "Tested in the car", "a small test program,\n27.8 answers a second, no errors", "digital")
     _span(d, 571, 878, 262, "Tested with the drum machine", "a simpler clock, with a new\nrandom tempo every 2 seconds", "analog")
-    _span(d, 24, 878, 356, "The whole way at once", "only compiled, not yet tried in the car", "power")
+    _span(d, 24, 878, 356, "The whole way at once", "the complete program, worked in the parked car", "power")
     d.text(24, 424, "Only with the car parked outdoors, and never while driving.", size=15, bold=True)
     return d
 

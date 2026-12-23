@@ -1,4 +1,4 @@
-"""Engine speed recorded in the car, and the tempo that the clock would make of it.
+"""Engine speed recorded in the car, and the tempo that the clock makes of it.
 
 One recording of 380 answers in 13.7 seconds, drawn evenly spaced. The tempo is calculated with the rule
 and the glide of the car tempo project, which is not public.
@@ -54,7 +54,7 @@ def draw():
         "its speed falls to 0. Bottom, the tempo calculated from it: about 63 BPM at rest, 209 BPM at the first push, 229 at the second, and "
         "56 BPM, the lowest tempo, when the engine stops. A dashed line shows the tempo without the glide. The blue line, with the "
         "glide, follows it a little later when the engine speeds up. Below 200 turns a minute the program sends MIDI Stop, at 12.7 seconds. "
-        "The engine speed is measured, the tempo is calculated, and nobody has heard it on the drum machine yet.",
+        "The engine speed is measured, the tempo is calculated with the rule and the glide of the program.",
     )
     step = SECONDS / (len(SPEED) - 1)
     top = d.chart(80, 104, 870, 264, (0, 14), (0, 6000))
@@ -66,7 +66,7 @@ def draw():
     d.text(top.x(11.6), 200, "engine stops")
     low = d.chart(80, 334, 870, 484, (0, 14), (40, 240))
     low.y_axis({60: "60", 120: "120", 180: "180", 240: "240"}, "")
-    d.text(24, 306, "Tempo, BPM (calculated, not yet heard on the drum machine)", size=15, bold=True)
+    d.text(24, 306, "Tempo, BPM (calculated from this recording)", size=15, bold=True)
     low.curve([(n * step, tempo(v)) for n, v in enumerate(SPEED)], kind="digital")
     low.curve(clock())
     d.text(low.x(3.2), 362, "209 BPM")
