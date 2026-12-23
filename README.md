@@ -101,7 +101,7 @@ python3 diagrams/build.py
 
 ## License
 
-The texts and diagrams are under [CC BY 4.0](https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/LICENSE): you can share and change them if you credit me and link to the original. The Python scripts in `diagrams/` are under the [MIT license](https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/diagrams/LICENSE).
+The texts and diagrams are under [CC BY 4.0](https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/LICENSE): you can share and change them if you credit me and link to the original. The code shown on the pages and the Python scripts in `diagrams/` are under the [MIT license](https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/diagrams/LICENSE).
 
 ## Did it help?
 
