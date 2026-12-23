@@ -77,7 +77,7 @@ You don't need to know all three. Every page starts with what you hear or see, e
 | [DubVoxBox](https://github.com/jakubthedeveloper/DubVoxBox) | Delay and reverb box for voice and melodica, with an analog dry path |
 | [RudeBox](https://github.com/jakubthedeveloper/RudeBox) | Drum synthesizer played from a pad |
 | [Samplotron](https://github.com/jakubthedeveloper/Samplotron) | Sampler with a keypad, MIDI and an SD card |
-| ESP32 Oscilloscope | Sound on a small color screen |
+| [ESP32 Oscilloscope](https://github.com/jakubthedeveloper/ESP32-oscilloscope) | Sound on a small color screen |
 
 ## What AI did here
 

@@ -4,7 +4,7 @@
 
 ## The question
 
-I have a small oscilloscope, a screen that shows sound as a moving wave. An ESP32 (a small processor board) listens to the music and draws the wave on a color screen, up to 25 times a second. Behind the wave there is a grid that never moves.
+I have a [small oscilloscope](https://github.com/jakubthedeveloper/ESP32-oscilloscope), a screen that shows sound as a moving wave. An ESP32 (a small processor board) listens to the music and draws the wave on a color screen, up to 25 times a second. Behind the wave there is a grid that never moves.
 
 The first idea for a moving picture is simple: clear the screen, draw the grid, draw the wave, repeat. Why does this flicker, and what can you do instead?
 
@@ -158,7 +158,7 @@ for (int16_t x = 0; x < width_; ++x) {
 
 ## Where this comes from
 
-- The code of the oscilloscope is not public, so the parts that matter are described above.
+- [ESP32 Oscilloscope](https://github.com/jakubthedeveloper/ESP32-oscilloscope): [`OscilloscopeVisualization.cpp`](https://github.com/jakubthedeveloper/ESP32-oscilloscope/blob/main/src/visualizations/OscilloscopeVisualization.cpp), the drawing. `eraseDisplayedColumn()` erases one column and `drawLatestColumn()` draws it.
 - Samplotron: [`display_ssd1309.cpp`](https://github.com/jakubthedeveloper/Samplotron/blob/main/src/display_ssd1309.cpp), the picture built in memory. `clearBuffer()` clears the memory and not the screen, and `sendBuffer()` sends the finished picture.
 - [TFT_eSPI](https://github.com/Bodmer/TFT_eSPI), the library that sends the dots. The calculations count what version 2.5.43 sends.
 
