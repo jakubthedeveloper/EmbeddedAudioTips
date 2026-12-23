@@ -1,0 +1,42 @@
+/* The question about cookies, at the bottom of the window, and the button that brings it back. */
+
+.consent {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 16px;
+  padding: 12px 16px;
+  font-size: 14px;
+  background: #f3f6f9;
+  border-top: 1px solid #cfd8e0;
+}
+
+.consent[hidden] { display: none; }
+.consent p.consent-text { margin: 0; max-width: 560px; }
+
+.consent button,
+.consent-settings {
+  padding: 4px 12px;
+  font: inherit;
+  font-size: 14px;
+  color: inherit;
+  background: transparent;
+  border: 1px solid #8795a3;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.consent-settings { margin-top: 32px; border-color: #cfd8e0; }
+
+[data-theme="dark"] .consent { background: #161b22; border-top-color: #30363d; }
+[data-theme="dark"] .consent button { border-color: #6e7781; }
+[data-theme="dark"] .consent-settings { border-color: #3b434d; }
+
+@media print {
+  .consent, .consent-settings { display: none; }
+}

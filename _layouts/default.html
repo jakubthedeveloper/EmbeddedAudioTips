@@ -10,6 +10,7 @@
     <link rel="apple-touch-icon" href="{{ "/assets/apple-touch-icon.png" | relative_url }}">
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
     <link rel="stylesheet" href="{{ "/assets/css/dark.css?v=" | append: site.github.build_revision | relative_url }}">
+    <link rel="stylesheet" href="{{ "/assets/css/consent.css?v=" | append: site.github.build_revision | relative_url }}">
     <script>
       // Set the theme before the page is drawn, so that a dark page does not flash white.
       (function () {
@@ -30,7 +31,17 @@
       {% endif %}
 
       {{ content }}
+
+      <button type="button" id="consent-settings" class="consent-settings" hidden>Cookie settings</button>
     </div>
+    <div id="consent" class="consent markdown-body" role="region" aria-label="Cookies" hidden>
+      <p class="consent-text">May I count visits with Google Analytics? It saves cookies in your browser.
+        The pages work the same if you say no.
+        <a href="https://policies.google.com/technologies/partner-sites">How Google uses the data</a></p>
+      <button type="button" id="consent-yes">Accept</button>
+      <button type="button" id="consent-no">Decline</button>
+    </div>
+    <script src="{{ "/assets/js/consent.js?v=" | append: site.github.build_revision | relative_url }}"></script>
     <script>
       (function () {
         var root = document.documentElement;
