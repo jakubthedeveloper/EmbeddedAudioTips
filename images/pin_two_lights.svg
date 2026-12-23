@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 514" width="900" height="514" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">One pin, two lights</title>
+<desc id="description">The same wiring drawn three times. From 3.3 volts the way goes down through the resistor R14 and LED4, both on the audio board, to the pin GPIO22 of the ESP32. From the pin it goes on through 680 ohms and the red panel light to ground. On the left the program hasn&#x27;t set the pin yet, so the pin lets go. Current runs from 3.3 volts through both lights to ground and both glow. In the middle the program sets the pin LOW, 0 volts. Current runs from 3.3 volts into the pin, only the light on the board is on, and the panel light is dark. On the right the program sets the pin HIGH, 3.3 volts. Current runs from the pin to ground, only the panel light is on. LED4 and R14 are from the schematic of the ESP32 Audio Kit V2.2, 680 ohms and the panel light are in my box. Currents not measured.</desc>
+<rect width="900" height="514" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">One pin, two lights</text>
+<text x="172" y="74" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">The program hasn&#x27;t set it yet</text>
+<polyline points="172,124 172,262" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="172,262 172,400" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="172" cy="118" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="185" y="123" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">3.3 V</text>
+<rect x="164" y="138" width="16" height="40" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="192" y="163" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">R14</text>
+<circle cx="172" cy="212" r="19.6" fill="#b5daf0" opacity="0.34"/>
+<path d="M161,203H183L172,221Z" fill="#f3f6f9"/><path d="M161,203H183L172,221Z" fill="#b5daf0" fill-opacity="0.45" stroke="#3b8fc6" stroke-width="2"/><path d="M161,221H183" stroke="#3b8fc6" stroke-width="2"/>
+<text x="206" y="210" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">LED4,</text>
+<text x="206" y="228.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">on the board</text>
+<polyline points="114,262 172,262" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="172" cy="262" r="4" fill="#3b8fc6"/>
+<rect x="30" y="235" width="92" height="54" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="76" y="259" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">GPIO22</text>
+<text x="76" y="277" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">lets go</text>
+<rect x="164" y="288" width="16" height="40" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="192" y="313" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">680 Ω</text>
+<circle cx="172" cy="362" r="19.6" fill="#d03a4b" opacity="0.34"/>
+<path d="M161,353H183L172,371Z" fill="#f3f6f9"/><path d="M161,353H183L172,371Z" fill="#d03a4b" fill-opacity="0.45" stroke="#3b8fc6" stroke-width="2"/><path d="M161,371H183" stroke="#3b8fc6" stroke-width="2"/>
+<text x="206" y="367" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">panel light</text>
+<path d="M172,400v10M158,410h28M163,415h18M168,420h8" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="172" y="446" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">both glow</text>
+<text x="472" y="74" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">The program sets it LOW</text>
+<polyline points="472,124 472,262" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="472,262 472,400" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="472" cy="118" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="485" y="123" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">3.3 V</text>
+<rect x="464" y="138" width="16" height="40" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="492" y="163" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">R14</text>
+<circle cx="472" cy="212" r="24" fill="#b5daf0" opacity="0.45"/>
+<path d="M461,203H483L472,221Z" fill="#f3f6f9"/><path d="M461,203H483L472,221Z" fill="#b5daf0" fill-opacity="1" stroke="#3b8fc6" stroke-width="2"/><path d="M461,221H483" stroke="#3b8fc6" stroke-width="2"/>
+<text x="506" y="210" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">LED4,</text>
+<text x="506" y="228.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">on the board</text>
+<polyline points="414,262 472,262" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="472" cy="262" r="4" fill="#3b8fc6"/>
+<rect x="330" y="235" width="92" height="54" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="376" y="259" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">GPIO22</text>
+<text x="376" y="277" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0 V</text>
+<rect x="464" y="288" width="16" height="40" fill="#f3f6f9" stroke="#738292" stroke-width="2"/>
+<text x="492" y="313" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">680 Ω</text>
+<path d="M461,353H483L472,371Z" fill="#f3f6f9"/><path d="M461,353H483L472,371Z" fill="#f3f6f9" fill-opacity="1" stroke="#738292" stroke-width="2"/><path d="M461,371H483" stroke="#738292" stroke-width="2"/>
+<text x="506" y="367" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">panel light</text>
+<path d="M472,400v10M458,410h28M463,415h18M468,420h8" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="472" y="446" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">only the one on the board</text>
+<text x="772" y="74" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">The program sets it HIGH</text>
+<polyline points="772,124 772,262" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="772,262 772,400" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="772" cy="118" r="5" fill="#f3f6f9" stroke="#738292" stroke-width="2"/>
+<text x="785" y="123" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">3.3 V</text>
+<rect x="764" y="138" width="16" height="40" fill="#f3f6f9" stroke="#738292" stroke-width="2"/>
+<text x="792" y="163" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">R14</text>
+<path d="M761,203H783L772,221Z" fill="#f3f6f9"/><path d="M761,203H783L772,221Z" fill="#f3f6f9" fill-opacity="1" stroke="#738292" stroke-width="2"/><path d="M761,221H783" stroke="#738292" stroke-width="2"/>
+<text x="806" y="210" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">LED4,</text>
+<text x="806" y="228.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">on the board</text>
+<polyline points="714,262 772,262" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="772" cy="262" r="4" fill="#3b8fc6"/>
+<rect x="630" y="235" width="92" height="54" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="676" y="259" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">GPIO22</text>
+<text x="676" y="277" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">3.3 V</text>
+<rect x="764" y="288" width="16" height="40" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="792" y="313" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">680 Ω</text>
+<circle cx="772" cy="362" r="24" fill="#d03a4b" opacity="0.45"/>
+<path d="M761,353H783L772,371Z" fill="#f3f6f9"/><path d="M761,353H783L772,371Z" fill="#d03a4b" fill-opacity="1" stroke="#3b8fc6" stroke-width="2"/><path d="M761,371H783" stroke="#3b8fc6" stroke-width="2"/>
+<text x="806" y="367" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">panel light</text>
+<path d="M772,400v10M758,410h28M763,415h18M768,420h8" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="772" y="446" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">only the one on the panel</text>
+<text x="24" y="482" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Solid light blue: where the current runs. LED4 and R14: from the schematic of the ESP32 Audio Kit V2.2.</text>
+<text x="24" y="500.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">680 Ω and the panel light: my box. Currents not measured.</text>
+</svg>

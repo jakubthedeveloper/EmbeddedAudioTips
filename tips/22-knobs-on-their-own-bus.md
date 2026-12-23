@@ -36,7 +36,7 @@ Two other reasons sound good, but they don't matter here. The addresses would no
 
 ### Separate wires are only half of it
 
-The program must also be able to go on without the panel. In DubVoxBox one half of the processor (a *core*) makes the sound and the other one reads the knobs, so a slow or failed reading can't make a gap in the sound. After a failed reading the box keeps the last positions of the knobs, which a unit test checks.
+The program must also be able to go on without the panel. In DubVoxBox one half of the processor (a *core*) makes the sound and the other one reads the knobs, so a slow or failed reading can't make a gap in the sound. How the positions get from one to the other is in [Can reading the knobs make gaps in the sound?](29-two-cores.md) After a failed reading the box keeps the last positions of the knobs, which a unit test checks.
 
 RudeBox is simpler. If the converter doesn't answer at switch-on, the program stops and the box stays silent, even though the codec has its settings. If your box has to play on stage, let it start with safe values instead.
 
@@ -50,7 +50,7 @@ So don't split by chip. Put everything on the panel together, and leave the code
 
 ![The six pins of header P2 on the ESP32 Audio Kit V2.2, in the order of its schematic. Pin 1, GPIO21, switches the speaker amplifiers; my boxes keep them off, except RudeBox. Pin 2, GPIO22, has a small LED on the board; I use it for the panel light or MIDI in. Pin 3, GPIO19, has a small LED and the button KEY3; not used. Pin 4, GPIO23, has the button KEY4 and is SDA of the panel. Pin 5, GPIO18, has the button KEY5 and is SCL of the panel. Pin 6, GPIO5, has the button KEY6 and is read by the ESP32 at start; in the sampler it takes a signal from the expander. KEY4 and KEY5 pull the panel's wires toward ground, so don't press them while you play. Other boards can differ.](../images/own_bus_header_pins.svg)
 
-[GPIO23](glossary.md#gpio) and GPIO18 have only a button each, so they are the easiest to take. This header has no supply. Take 3.3 V and ground from P4, a small header with only these two, and check on the schematic which pin is which.
+[GPIO23](glossary.md#gpio) and GPIO18 are the easiest to take. Each has only a button, with a few resistors and a capacitor around it, and my panels work on these pins. This header has no supply. Take 3.3 V and ground from P4, a small header with only these two, and check on the schematic which pin is which.
 
 Keep the panel away from these pins, which also come out to a header:
 
@@ -58,6 +58,8 @@ Keep the panel away from these pins, which also come out to a header:
 - **GPIO0** carries the clock of the codec. Anything else on it can disturb the sound.
 - **GPIO12** is read at start and sets the voltage of the flash memory, where the program is stored. A pull-up there can stop the board from starting.
 - **GPIO13, 14 and 15** go to the SD card slot.
+
+How to check any other pin is in [Is this pin of my ESP32 really free?](26-pin-already-taken.md)
 
 On other ESP32 boards also leave out GPIO34 to 39, which are only inputs and can't pull a wire down, and GPIO6 to 11, which belong to the flash memory.
 

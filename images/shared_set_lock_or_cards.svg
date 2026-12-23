@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">A block starts while the knobs are being written</title>
+<desc id="description">Three ways to hand over the knobs, at a moment when the knob core has written the new SEND and TIME, but not FEEDBACK and LEVEL. With one shared set the audio core gets half of the new set and half of the old one. With a lock it has to wait until the writing is done. With three cards, the way DubVoxBox does it, it gets the last finished set at once, all old, and the new one comes with a later block. An illustration with four knobs.</desc>
+<rect width="900" height="430" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">A block starts while the knobs are being written</text>
+<text x="24" y="60" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">The knob core has written SEND and TIME. FEEDBACK and LEVEL are still to come.</text>
+<text x="236" y="96" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">what the audio core gets</text>
+<text x="24" y="142" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">One shared set</text>
+<rect x="236" y="112" width="88" height="48" rx="5" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="2"/>
+<text x="280" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">SEND</text>
+<text x="280" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">new</text>
+<rect x="328" y="112" width="88" height="48" rx="5" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="2"/>
+<text x="372" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">TIME</text>
+<text x="372" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">new</text>
+<rect x="420" y="112" width="88" height="48" rx="5" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="464" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">FEEDBACK</text>
+<text x="464" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">old</text>
+<rect x="512" y="112" width="88" height="48" rx="5" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="556" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">LEVEL</text>
+<text x="556" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">old</text>
+<text x="624" y="132" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">The audio core reads in the middle</text>
+<text x="624" y="150.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">of the writing: half new, half old.</text>
+<text x="24" y="234" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">One set with a lock</text>
+<rect x="236" y="204" width="364" height="48" rx="5" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="418" y="234" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">nothing yet: it waits</text>
+<text x="624" y="224" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">The audio core waits at the door</text>
+<text x="624" y="242.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">until the writing is done.</text>
+<text x="24" y="326" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Three cards (mine)</text>
+<rect x="236" y="296" width="88" height="48" rx="5" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="280" y="316" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">SEND</text>
+<text x="280" y="334" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">old</text>
+<rect x="328" y="296" width="88" height="48" rx="5" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="372" y="316" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">TIME</text>
+<text x="372" y="334" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">old</text>
+<rect x="420" y="296" width="88" height="48" rx="5" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="464" y="316" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">FEEDBACK</text>
+<text x="464" y="334" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">old</text>
+<rect x="512" y="296" width="88" height="48" rx="5" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="556" y="316" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">LEVEL</text>
+<text x="556" y="334" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">old</text>
+<text x="624" y="316" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">The audio core takes the last</text>
+<text x="624" y="334.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">finished set at once.</text>
+<text x="24" y="402" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">An illustration with four knobs. The new set comes complete with a later block.</text>
+</svg>

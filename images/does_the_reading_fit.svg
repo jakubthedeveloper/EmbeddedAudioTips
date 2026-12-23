@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Is there time to read the knobs while one block plays?</title>
+<desc id="description">Bars of time. In RudeBox one block of sound lasts 5.8 milliseconds and reading the knobs takes about 3, so it fits and about 2.8 are left for making the sound. In DubVoxBox a block lasts 1.45 milliseconds, so one reading takes as long as two blocks and doesn&#x27;t fit. The 3 milliseconds were measured in DubVoxBox. RudeBox has the same converter chip at the same speed, but there the time was not measured.</desc>
+<rect width="900" height="390" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Is there time to read the knobs while one block plays?</text>
+<text x="24" y="72" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">RudeBox, a drum synth</text>
+<text x="24" y="108" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">one block</text>
+<rect x="150" y="86" width="667.6" height="34" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="162" y="108" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">5.8 ms</text>
+<text x="24" y="148" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">the knobs</text>
+<rect x="150" y="126" width="345.0" height="34" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="162" y="148" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">about 3 ms</text>
+<text x="511" y="148" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">It fits. About 2.8 ms are left to make the sound.</text>
+<text x="24" y="218" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">DubVoxBox, an echo and reverb</text>
+<text x="24" y="254" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">one block</text>
+<rect x="150" y="232" width="166.9" height="34" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="162" y="254" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">1.45 ms</text>
+<text x="24" y="294" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">the knobs</text>
+<rect x="150" y="272" width="345.0" height="34" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="162" y="294" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">about 3 ms</text>
+<text x="511" y="294" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">It doesn&#x27;t fit: one reading takes as long as two blocks.</text>
+<text x="24" y="354" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The 3 ms were measured in DubVoxBox. RudeBox has the same converter chip at the same speed,</text>
+<text x="24" y="374" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">but there I calculate with this number.</text>
+</svg>

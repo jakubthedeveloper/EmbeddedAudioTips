@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 446" width="900" height="446" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Four places where a pin can be taken</title>
+<desc id="description">A table with four rows: where to look, what I found there, and why it matters. 1, the board: search its schematic, every sheet. GPIO22 has a small light, which can light up your part before the program runs. 2, the processor: its datasheet. GPIO0, 2, 5, 12 and 15 are read at start, and some of them, held the wrong way, stop the box from starting. 3, the module: the drawing in its datasheet. It shows extra memory on GPIO16 and 17. If you use these pins, the program can crash, and the drawing of my board doesn&#x27;t mention it. 4, the program: your list of pins and the libraries. GPIO21 had two names and one number, so two parts hang on one switch and nothing warns you. The numbers are for the classic ESP32 and the ESP32 Audio Kit V2.2.</desc>
+<rect width="900" height="446" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Four places where a pin can be taken</text>
+<text x="36" y="76" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Where to look</text>
+<text x="320" y="76" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">What I found</text>
+<text x="600" y="76" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Why it matters</text>
+<rect x="30" y="100" width="256" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="158" y="127" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">1. The board</text>
+<text x="158" y="145" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">its schematic, every sheet</text>
+<polyline points="288,130 314,130" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(314 130) rotate(0)"/>
+<rect x="318" y="100" width="256" height="60" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="446" y="127" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">GPIO22</text>
+<text x="446" y="145" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a small light</text>
+<text x="600" y="126" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">It can light up your part</text>
+<text x="600" y="145.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">before the program runs.</text>
+<rect x="30" y="180" width="256" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="158" y="207" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">2. The processor</text>
+<text x="158" y="225" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">its datasheet</text>
+<polyline points="288,210 314,210" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(314 210) rotate(0)"/>
+<rect x="318" y="180" width="256" height="60" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="446" y="207" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">GPIO0, 2, 5, 12, 15</text>
+<text x="446" y="225" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">read at start</text>
+<text x="600" y="206" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">Held the wrong way, some of them</text>
+<text x="600" y="225.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">stop the box from starting.</text>
+<rect x="30" y="260" width="256" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="158" y="287" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">3. The module</text>
+<text x="158" y="305" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the drawing in its datasheet</text>
+<polyline points="288,290 314,290" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(314 290) rotate(0)"/>
+<rect x="318" y="260" width="256" height="60" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="446" y="287" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">GPIO16, 17</text>
+<text x="446" y="305" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">extra memory</text>
+<text x="600" y="286" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">The program can crash. The drawing</text>
+<text x="600" y="305.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">of my board doesn&#x27;t mention it.</text>
+<rect x="30" y="340" width="256" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="158" y="367" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">4. The program</text>
+<text x="158" y="385" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">your list of pins, the libraries</text>
+<polyline points="288,370 314,370" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(314 370) rotate(0)"/>
+<rect x="318" y="340" width="256" height="60" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="446" y="367" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">GPIO21</text>
+<text x="446" y="385" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">two names, one number</text>
+<text x="600" y="366" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">Two parts hang on one switch</text>
+<text x="600" y="385.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">and nothing warns you.</text>
+<text x="24" y="430" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Classic ESP32 on the ESP32 Audio Kit V2.2. Other chips and boards have other numbers.</text>
+</svg>

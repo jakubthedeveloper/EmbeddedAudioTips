@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">An echo reads in one place, a reverb in many</title>
+<desc id="description">Two strips of memory drawn to the same scale. The echo of up to 1.5 seconds is one long strip with one place where the sound is written and one where it is read, here 750 milliseconds later. The reverb is twelve short strips, 0.76 seconds together, with twelve writing places and 26 reading places. For every sample, all of them are used once. Further to the right is older sound. The echo has a second strip like this for the tape positions, not drawn. From the lengths in my program.</desc>
+<rect width="900" height="490" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">An echo reads in one place, a reverb in many</text>
+<text x="24" y="58" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The memory of both effects to the same scale, from the lengths in my program</text>
+<path d="M34.0,92L29.0,77H39.0Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<text x="48" y="89" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">read for every sample</text>
+<path d="M244.0,77L239.0,92H249.0Z" fill="#2f4a63"/>
+<text x="258" y="89" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">written for every sample</text>
+<text x="40" y="132" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Echo: one long strip, 1.5 seconds</text>
+<rect x="40.0" y="168" width="820.0" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<path d="M450.0,168L445.0,153H455.0Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M40.0,212L35.0,227H45.0Z" fill="#2f4a63"/>
+<text x="464" y="160" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">TIME moves this place, here 750 ms back</text>
+<text x="54" y="228" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">the voice goes in here</text>
+<text x="40" y="250" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">My echo has a second strip like this for the tape positions, not drawn here.</text>
+<text x="40" y="304" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Reverb: twelve short strips, 0.76 seconds together</text>
+<rect x="40.0" y="340" width="2.6" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<path d="M42.6,340L37.6,325H47.6Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M40.0,384L35.0,399H45.0Z" fill="#2f4a63"/>
+<rect x="46.6" y="340" width="2.0" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<path d="M48.6,340L43.6,325H53.6Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M46.6,384L41.6,399H51.6Z" fill="#2f4a63"/>
+<rect x="52.6" y="340" width="7.0" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<path d="M59.5,340L54.5,325H64.5Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M52.6,384L47.6,399H57.6Z" fill="#2f4a63"/>
+<rect x="63.5" y="340" width="5.1" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<path d="M68.6,340L63.6,325H73.6Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M63.5,384L58.5,399H68.5Z" fill="#2f4a63"/>
+<rect x="72.6" y="340" width="12.3" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<path d="M85.0,340L80.0,325H90.0Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M72.6,384L67.6,399H77.6Z" fill="#2f4a63"/>
+<rect x="89.0" y="340" width="81.8" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<path d="M170.8,340L165.8,325H175.8Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M125.5,340L120.5,325H130.5Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M95.5,340L90.5,325H100.5Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M155.6,340L150.6,325H160.6Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M89.0,384L84.0,399H94.0Z" fill="#2f4a63"/>
+<rect x="174.8" y="340" width="33.1" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<path d="M207.8,340L202.8,325H212.8Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M178.2,340L173.2,325H183.2Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M197.3,340L192.3,325H202.3Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M174.8,384L169.8,399H179.8Z" fill="#2f4a63"/>
+<rect x="211.8" y="340" width="68.3" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<path d="M280.1,340L275.1,325H285.1Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M231.4,340L226.4,325H236.4Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M260.9,340L255.9,325H265.9Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M211.8,384L206.8,399H216.8Z" fill="#2f4a63"/>
+<rect x="284.1" y="340" width="16.7" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<path d="M300.8,340L295.8,325H305.8Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M284.1,384L279.1,399H289.1Z" fill="#2f4a63"/>
+<rect x="304.8" y="340" width="77.5" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<path d="M382.3,340L377.3,325H387.3Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M309.7,340L304.7,325H314.7Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M359.4,340L354.4,325H364.4Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M343.6,340L338.6,325H348.6Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M304.8,384L299.8,399H309.8Z" fill="#2f4a63"/>
+<rect x="386.3" y="340" width="48.8" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<path d="M435.1,340L430.1,325H440.1Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M421.4,340L416.4,325H426.4Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M392.4,340L387.4,325H397.4Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M386.3,384L381.3,399H391.3Z" fill="#2f4a63"/>
+<rect x="439.1" y="340" width="58.1" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<path d="M497.2,340L492.2,325H502.2Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M475.7,340L470.7,325H480.7Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M441.3,340L436.3,325H446.3Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.2"/>
+<path d="M439.1,384L434.1,399H444.1Z" fill="#2f4a63"/>
+<text x="521.173" y="348" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">26 reading places</text>
+<text x="521.173" y="370" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">12 writing places</text>
+<text x="521.173" y="392" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The longest strip is 150 ms.</text>
+<text x="24" y="428" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">Further to the right is older sound.</text>
+<text x="24" y="449" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">For every sample, 44,100 times a second, each place is used once and the sound moves on by one number.</text>
+<text x="24" y="472" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The first four strips of the reverb are only 4 to 13 ms long.</text>
+</svg>

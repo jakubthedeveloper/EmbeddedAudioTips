@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 424" width="900" height="424" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Two jobs, one switch</title>
+<desc id="description">GPIO21 of the ESP32 goes to two parts at once: to the reset input of the screen, named OLED_RES in the program, and to the switch of the speaker amplifiers, named PA_EN. A table shows both levels. With the pin HIGH the screen works and the amplifiers are on. With the pin LOW the screen is held in reset and the amplifiers are off. What I need now is a screen that works and amplifiers that are off. No level of the pin gives both. From the wiring and the program of an early version of my sampler, on the ESP32 Audio Kit V2.2.</desc>
+<rect width="900" height="424" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Two jobs, one switch</text>
+<rect x="38" y="70" width="160" height="60" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="118" y="97" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">ESP32</text>
+<text x="118" y="115" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">GPIO21</text>
+<polyline points="200,100 362,100" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(362 100) rotate(0)"/>
+<polyline points="290,100 290,154 610,154 610,100 656,100" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(656 100) rotate(0)"/>
+<circle cx="290" cy="100" r="4" fill="#3b8fc6"/>
+<rect x="365" y="70" width="210" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="470" y="97" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Screen</text>
+<text x="470" y="115" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">OLED_RES, reset</text>
+<rect x="659" y="70" width="210" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="764" y="97" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Speaker amplifiers</text>
+<text x="764" y="115" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">PA_EN, on or off</text>
+<text x="118" y="200" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">The pin</text>
+<text x="470" y="200" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Screen</text>
+<text x="764" y="200" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Amplifiers</text>
+<text x="118" y="238" font-size="16" font-weight="400" text-anchor="middle" fill="#26303a">HIGH</text>
+<rect x="365" y="212" width="210" height="40" rx="7" fill="#b5daf0" stroke="#8fc7e8" stroke-width="2"/>
+<text x="470" y="238" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">works</text>
+<rect x="659" y="212" width="210" height="40" rx="7" fill="#ffffff" stroke="#cfd8e0" stroke-width="2"/>
+<text x="764" y="238" font-size="16" font-weight="400" text-anchor="middle" fill="#26303a">on</text>
+<text x="118" y="294" font-size="16" font-weight="400" text-anchor="middle" fill="#26303a">LOW</text>
+<rect x="365" y="268" width="210" height="40" rx="7" fill="#ffffff" stroke="#cfd8e0" stroke-width="2"/>
+<text x="470" y="294" font-size="16" font-weight="400" text-anchor="middle" fill="#26303a">held in reset</text>
+<rect x="659" y="268" width="210" height="40" rx="7" fill="#b5daf0" stroke="#8fc7e8" stroke-width="2"/>
+<text x="764" y="294" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">off</text>
+<text x="24" y="350" font-size="16" font-weight="400" text-anchor="start" fill="#26303a">Blue: what I need now, a screen that works and amplifiers that are off.</text>
+<text x="24" y="374" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">No level of the pin gives both.</text>
+<text x="24" y="406" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">From the wiring and the program of an early version of my sampler, on the ESP32 Audio Kit V2.2.</text>
+</svg>

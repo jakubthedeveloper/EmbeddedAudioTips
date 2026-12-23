@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">What if the core that makes the echo also reads the knobs?</title>
+<desc id="description">Bars of the work that has to fit into 10 milliseconds, the time from one reading of the knobs to the next. On one core the knobs take 3 milliseconds and the sound 9.2, together 12.2. That is 2.2 milliseconds too much in every round, so gaps in the sound keep coming back. On two cores, core 1 makes the sound in 9.2 milliseconds and core 0 reads the knobs in 3 at the same time, so both fit. Calculated from times measured in DubVoxBox, with the slow blocks that usually need 92 percent of their time.</desc>
+<rect width="900" height="440" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">What if the core that makes the echo also reads the knobs?</text>
+<polyline points="710,88 710,344" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="710" y="78" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">the next reading starts</text>
+<text x="24" y="96" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">One core does both</text>
+<text x="24" y="137" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">both jobs</text>
+<rect x="150.0" y="110" width="168.0" height="42" rx="5" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="234" y="137" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">knobs, 3 ms</text>
+<rect x="318.0" y="110" width="515.2" height="42" rx="5" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="575.6" y="137" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">sound, 9.2 ms</text>
+<text x="24" y="178" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">2.2 ms too much in every round of 10 ms, so gaps in the sound keep coming back.</text>
+<text x="24" y="230" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Two cores: this is how my box works</text>
+<text x="24" y="271" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">core 1: sound</text>
+<rect x="150.0" y="244" width="515.2" height="42" rx="5" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="407.6" y="271" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">sound, 9.2 ms</text>
+<text x="24" y="323" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">core 0: knobs</text>
+<rect x="150.0" y="296" width="168.0" height="42" rx="5" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="234" y="323" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">knobs, 3 ms</text>
+<text x="332" y="323" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">rests until the next reading</text>
+<text x="150" y="366" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<text x="262" y="366" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">2</text>
+<text x="374" y="366" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">4</text>
+<text x="486" y="366" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">6</text>
+<text x="598" y="366" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">8</text>
+<text x="710" y="366" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">10</text>
+<text x="822" y="366" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">12</text>
+<text x="24" y="366" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">milliseconds</text>
+<text x="24" y="402" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Calculated from times measured in DubVoxBox. The sound is made in small blocks, drawn here as one bar.</text>
+<text x="24" y="422" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The slow blocks usually need 92 % of their time, and the bar counts with them.</text>
+</svg>

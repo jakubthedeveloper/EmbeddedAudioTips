@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 574" width="900" height="574" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Three cards: how the knobs get to the sound</title>
+<desc id="description">Four steps with three cards, A, B and C. The knob core holds one, the audio core holds one, and one lies on the table between them. 1: the knob core writes set 5 on its card A, which nobody else can see yet. 2: it swaps A with card B on the table and marks it NEW. 3: set 6 is ready before the audio core has looked, so the knob core writes it on card B and swaps again. Set 5 comes back and is never played. This is rare in DubVoxBox. 4: at the start of the next block the audio core sees NEW and swaps its card C for card B. It plays the whole set 6. If nothing is new, it keeps its card and plays the same set again. The blue card is the one that the audio core holds.</desc>
+<rect width="900" height="574" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Three cards: how the knobs get to the sound</text>
+<rect x="24" y="62" width="416" height="212" rx="9" fill="#f3f6f9" stroke="#738292"/>
+<text x="40" y="89" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">1. The knob core writes a card</text>
+<text x="96" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">knob core</text>
+<text x="232" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">table</text>
+<text x="368" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">audio core</text>
+<rect x="48" y="128" width="96" height="78" rx="6" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="96" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">card A</text>
+<text x="96" y="175" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">set 5</text>
+<text x="96" y="196" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">writing</text>
+<rect x="184" y="128" width="96" height="78" rx="6" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="232" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">card B</text>
+<text x="232" y="175" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">set 3</text>
+<text x="232" y="196" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">old</text>
+<rect x="320" y="128" width="96" height="78" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="2"/>
+<text x="368" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">card C</text>
+<text x="368" y="175" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">set 4</text>
+<text x="368" y="196" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">playing</text>
+<text x="40" y="242" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">Set 5 goes on card A.</text>
+<text x="40" y="261.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">Nobody else can see it yet.</text>
+<rect x="460" y="62" width="416" height="212" rx="9" fill="#f3f6f9" stroke="#738292"/>
+<text x="476" y="89" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">2. It swaps</text>
+<text x="532" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">knob core</text>
+<text x="668" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">table</text>
+<text x="804" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">audio core</text>
+<rect x="484" y="128" width="96" height="78" rx="6" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="532" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">card B</text>
+<text x="532" y="175" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">set 3</text>
+<text x="532" y="196" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">free again</text>
+<rect x="620" y="128" width="96" height="78" rx="6" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="668" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">card A</text>
+<text x="668" y="175" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">set 5</text>
+<text x="668" y="196" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">NEW</text>
+<rect x="756" y="128" width="96" height="78" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="2"/>
+<text x="804" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">card C</text>
+<text x="804" y="175" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">set 4</text>
+<text x="804" y="196" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">playing</text>
+<polyline points="584,162 616,162" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(616 162) rotate(0)"/>
+<polyline points="616,172 584,172" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(584 172) rotate(180)"/>
+<text x="476" y="242" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">One step: card A goes to the</text>
+<text x="476" y="261.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">table, and B comes back.</text>
+<rect x="24" y="288" width="416" height="212" rx="9" fill="#f3f6f9" stroke="#738292"/>
+<text x="40" y="315" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">3. If set 6 comes before the sound looks</text>
+<text x="96" y="344" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">knob core</text>
+<text x="232" y="344" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">table</text>
+<text x="368" y="344" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">audio core</text>
+<rect x="48" y="354" width="96" height="78" rx="6" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="96" y="376" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">card A</text>
+<text x="96" y="401" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">set 5</text>
+<text x="96" y="422" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">never played</text>
+<rect x="184" y="354" width="96" height="78" rx="6" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="232" y="376" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">card B</text>
+<text x="232" y="401" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">set 6</text>
+<text x="232" y="422" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">NEW</text>
+<rect x="320" y="354" width="96" height="78" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="2"/>
+<text x="368" y="376" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">card C</text>
+<text x="368" y="401" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">set 4</text>
+<text x="368" y="422" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">playing</text>
+<polyline points="148,388 180,388" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(180 388) rotate(0)"/>
+<polyline points="180,398 148,398" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(148 398) rotate(180)"/>
+<text x="40" y="468" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">Nobody has taken set 5 yet.</text>
+<text x="40" y="487.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">Set 6 takes its place.</text>
+<rect x="460" y="288" width="416" height="212" rx="9" fill="#f3f6f9" stroke="#738292"/>
+<text x="476" y="315" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">4. The next block starts</text>
+<text x="532" y="344" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">knob core</text>
+<text x="668" y="344" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">table</text>
+<text x="804" y="344" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">audio core</text>
+<rect x="484" y="354" width="96" height="78" rx="6" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="532" y="376" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">card A</text>
+<text x="532" y="401" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">set 5</text>
+<text x="532" y="422" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">free again</text>
+<rect x="620" y="354" width="96" height="78" rx="6" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="668" y="376" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">card C</text>
+<text x="668" y="401" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">set 4</text>
+<text x="668" y="422" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">old</text>
+<rect x="756" y="354" width="96" height="78" rx="6" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="2"/>
+<text x="804" y="376" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">card B</text>
+<text x="804" y="401" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">set 6</text>
+<text x="804" y="422" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">playing</text>
+<polyline points="720,388 752,388" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(752 388) rotate(0)"/>
+<polyline points="752,398 720,398" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(720 398) rotate(180)"/>
+<text x="476" y="468" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">The audio core sees NEW, swaps</text>
+<text x="476" y="487.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">and plays the whole set 6.</text>
+<text x="24" y="530" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">Nothing new? The audio core keeps its card and plays the same set again. It never waits.</text>
+<text x="24" y="555" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">An example. In my box step 3 is rare: a new set comes every 10 ms, a block every 1.45 ms.</text>
+</svg>

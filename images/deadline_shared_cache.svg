@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="900" height="550" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Two ways for the program to reach the processor</title>
+<desc id="description">Left, build 3 with -O2 and LTO: the program from the flash chip and the echo&#x27;s sound from the PSRAM chip both reach the processor core through one cache of 32 kilobytes. The echo pushes the program out of the cache and it has to be fetched again. The slowest block takes 121 percent of its time. Right, build 4 with -O2, LTO and IRAM: the busy sound code is in IRAM, inside the ESP32, and goes straight to the core. The cache is left for the echo and the rest of the program. The slowest block takes 63 percent. Measured with silence going in and nothing else running.</desc>
+<rect width="900" height="550" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Two ways for the program to reach the processor</text>
+<text x="30" y="66" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Build 3: the program in flash</text>
+<text x="30" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">-O2, LTO</text>
+<rect x="40" y="103" width="170" height="74" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="125" y="137" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Flash chip</text>
+<text x="125" y="155" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the program</text>
+<rect x="250" y="103" width="170" height="74" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="335" y="137" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">PSRAM chip</text>
+<text x="335" y="155" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the echo&#x27;s sound</text>
+<rect x="115" y="238" width="230" height="74" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="230" y="272" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Cache, 32 KB</text>
+<text x="230" y="290" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">copies of what was used last</text>
+<polyline points="125,177 125,238" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(125 238) rotate(90)"/>
+<polyline points="335,177 335,238" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(335 238) rotate(90)"/>
+<rect x="145" y="363" width="170" height="74" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="230" y="397" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Processor core</text>
+<text x="230" y="415" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">makes the sound</text>
+<polyline points="205,312 205,363" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(205 363) rotate(90)"/>
+<polyline points="255,312 255,363" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(255 363) rotate(90)"/>
+<text x="470" y="66" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Build 4: the busy code in IRAM</text>
+<text x="470" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">-O2, LTO, IRAM</text>
+<rect x="480" y="103" width="170" height="74" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="565" y="137" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Flash chip</text>
+<text x="565" y="155" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">rest of the program</text>
+<rect x="690" y="103" width="170" height="74" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="775" y="137" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">PSRAM chip</text>
+<text x="775" y="155" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the echo&#x27;s sound</text>
+<rect x="555" y="238" width="230" height="74" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="670" y="272" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Cache, 32 KB</text>
+<text x="670" y="290" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">copies of what was used last</text>
+<polyline points="565,177 565,238" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(565 238) rotate(90)"/>
+<polyline points="775,177 775,238" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(775 238) rotate(90)"/>
+<rect x="480" y="363" width="170" height="74" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="565" y="397" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">IRAM</text>
+<text x="565" y="415" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the busy sound code</text>
+<rect x="690" y="363" width="170" height="74" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="775" y="397" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Processor core</text>
+<text x="775" y="415" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">makes the sound</text>
+<polyline points="650,400 690,400" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(690 400) rotate(0)"/>
+<polyline points="775,312 775,363" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(775 363) rotate(90)"/>
+<path d="M450,54V516" stroke="#cfd8e0" stroke-width="2"/>
+<text x="30" y="472" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">The echo pushes the program out of the</text>
+<text x="30" y="490.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">cache, so it has to be fetched again.</text>
+<text x="30" y="512" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">Slowest block: 121 % of its time</text>
+<text x="470" y="472" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">The busy code has its own way. It is</text>
+<text x="470" y="490.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">always there and nothing pushes it out.</text>
+<text x="470" y="512" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">Slowest block: 63 % of its time</text>
+<text x="30" y="536" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Measured on the ESP32 of my echo box, with silence going in and nothing else running.</text>
+</svg>

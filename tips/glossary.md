@@ -4,11 +4,15 @@ Words that come back on many pages, in alphabetical order. Each entry says what 
 
 ### Block
 
-A small packet of sound. The program doesn't handle samples one at a time, it collects a block, works on it and passes it on. My echo box uses blocks of 64 samples, about 1.5 milliseconds, and my drum synth 256, about 6 milliseconds. A job that repeats with every block can become a tone: [The hum that was my own code](01-hum-from-my-own-code.md).
+A small packet of sound. The program doesn't handle samples one at a time, it collects a block, works on it and passes it on. My echo box uses blocks of 64 samples, about 1.5 milliseconds, and my drum synth 256, about 6 milliseconds. Each one has to be ready in time: [A millisecond and a half to make the next sound](27-audio-deadline.md). A job that repeats with every block can become a tone: [The hum that was my own code](01-hum-from-my-own-code.md).
 
 ### Buffer
 
 A piece of memory where sound waits for its turn. A bigger buffer makes gaps less likely, but the sound comes out later. What a late sound does to a voice is in [Keep the voice analog, make only the echo digital](10-keep-the-voice-analog.md).
+
+### Cache
+
+A small, fast memory in the processor that keeps copies of what it read last from slower memory. If the next thing it needs is already there, it doesn't have to wait. See [Which memory for the echo, which for the reverb?](28-memory-for-echo-and-reverb.md)
 
 ### Capacitor
 
@@ -21,6 +25,10 @@ What happens when a signal wants to go higher than a circuit or a number allows.
 ### Codec
 
 The chip between the analog and the digital side. It turns sound into numbers (ADC, analog to digital converter) and numbers into sound (DAC, digital to analog converter). The codec on my audio boards is the ES8388.
+
+### Core
+
+One of the processors inside a chip. The ESP32 has two, so it can make the sound on one and read the knobs on the other at the same time: [Can reading the knobs make gaps in the sound?](29-two-cores.md)
 
 ### dB
 
@@ -38,6 +46,10 @@ A small box from the stage. It takes the signal of an instrument and makes it fi
 
 A part that lets current through in one direction only, and only after the voltage reaches a certain level, about 0.6 V for an ordinary silicon one. Two of them can cut off a voltage that is too high for an input: [How do I protect an input without spoiling the sound?](13-protecting-an-input.md)
 
+### DMA
+
+Direct memory access, a part of the chip that moves data without the program's help. In my boxes it carries the finished sound from memory to the codec. The program only has to put the next block there in time.
+
 ### Dry and wet
 
 Dry is the sound as it is. Wet is only the effect, such as the echo or the reverb. What you hear from an effect box is usually a mix of both.
@@ -49,6 +61,10 @@ A small, cheap processor with Wi-Fi and Bluetooth, used in many homemade devices
 ### Firmware
 
 The program that lives inside a device and starts when you switch it on.
+
+### Flash
+
+The memory where the program is stored, also when the power is off. The ESP32 reads it through a cache, so code that isn't in the cache has to be fetched first, and that takes time.
 
 ### Gain
 
@@ -77,6 +93,10 @@ The connection that carries the sound itself, as numbers, between the processor 
 ### Impedance
 
 How much a device holds back the current of a changing signal, such as sound. It's given in ohms. An input with a high impedance takes little current, so a weak source can feed it without losing level.
+
+### IRAM
+
+A small, fast memory inside the ESP32 for pieces of the program that must not wait for flash. See [A millisecond and a half to make the next sound](27-audio-deadline.md).
 
 ### Line level
 
@@ -109,6 +129,10 @@ Two ways to say how strong a signal is. The peak is its highest point, and it de
 ### Potentiometer
 
 The part under a knob. It's a resistor with a contact that slides along it, so it can pass on any part of a voltage, from nothing to all of it. The program can read it as a position, or the sound can go straight through it: [Should the volume knob be analog?](16-analog-volume-knob.md)
+
+### PSRAM
+
+Extra memory in a separate chip next to the processor, larger and slower than the one inside. Not every ESP32 board has it. A long echo usually needs it: [Which memory for the echo, which for the reverb?](28-memory-for-echo-and-reverb.md)
 
 ### Pull-up
 

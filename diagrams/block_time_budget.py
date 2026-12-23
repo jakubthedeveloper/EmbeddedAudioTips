@@ -34,6 +34,6 @@ def draw():
     d.text(chart.x(3), chart.y(100) - 24, "the next block\narrives here", size=14, anchor="middle", color=INK)
     d.text(chart.x(1.5), 392, "without the fix", bold=True, anchor="middle")
     d.text(chart.x(5), 392, "with the fix", bold=True, anchor="middle")
-    d.text(24, 422, "No gaps were heard or counted: one spare block of sound covered the late ones.", size=14)
+    d.text(24, 422, "No gaps were heard or counted: finished blocks waiting in line covered the late ones.", size=14)
     d.text(24, 444, "TIME was not turned in the test without the fix.", size=14, color=SOFT)
     return d

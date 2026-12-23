@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The next block has to be ready before this one ends</title>
+<desc id="description">Three time strips. Each column is 1.45 milliseconds, the length of one block of 64 samples. First: every block takes 65 percent of a column to make, so it is ready when its turn to play comes. Second: every block takes 135 percent. It starts with silence, plays blocks 1 and 2, then silence, then 3, 4 and 5, then silence again. In the long run about a quarter of the sound is missing. Third, an example with one spare block: block 3 takes 129 percent, the others 92, and block 1 waits for one column before it plays. The spare block covers the late one and there is no gap. Calculated examples, for a program that plays silence when a block is late.</desc>
+<rect width="900" height="520" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The next block has to be ready before this one ends</text>
+<text x="24" y="58" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">One column is 1.45 ms, the length of one block (64 samples at 44,100 a second)</text>
+<text x="24" y="100" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Every block takes 65 % of its time: no gaps</text>
+<path d="M112,112V190" stroke="#5b6874" stroke-width="1"/>
+<path d="M196,112V190" stroke="#5b6874" stroke-width="1"/>
+<path d="M280,112V190" stroke="#5b6874" stroke-width="1"/>
+<path d="M364,112V190" stroke="#5b6874" stroke-width="1"/>
+<path d="M448,112V190" stroke="#5b6874" stroke-width="1"/>
+<path d="M532,112V190" stroke="#5b6874" stroke-width="1"/>
+<path d="M616,112V190" stroke="#5b6874" stroke-width="1"/>
+<path d="M700,112V190" stroke="#5b6874" stroke-width="1"/>
+<path d="M784,112V190" stroke="#5b6874" stroke-width="1"/>
+<path d="M868,112V190" stroke="#5b6874" stroke-width="1"/>
+<text x="24" y="136" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">made</text>
+<text x="24" y="176" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">played</text>
+<rect x="113" y="116" width="52.6" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="139.3" y="136" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<rect x="197" y="116" width="52.6" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="223.3" y="136" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">2</text>
+<rect x="281" y="116" width="52.6" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="307.3" y="136" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">3</text>
+<rect x="365" y="116" width="52.6" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="391.3" y="136" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">4</text>
+<rect x="449" y="116" width="52.6" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="475.3" y="136" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">5</text>
+<rect x="533" y="116" width="52.6" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="559.3" y="136" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">6</text>
+<rect x="617" y="116" width="52.6" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="643.3" y="136" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">7</text>
+<rect x="701" y="116" width="52.6" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="727.3" y="136" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">8</text>
+<rect x="785" y="116" width="52.6" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="811.3" y="136" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">9</text>
+<rect x="197" y="156" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="238" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<rect x="281" y="156" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="322" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">2</text>
+<rect x="365" y="156" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="406" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">3</text>
+<rect x="449" y="156" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="490" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">4</text>
+<rect x="533" y="156" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="574" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">5</text>
+<rect x="617" y="156" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="658" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">6</text>
+<rect x="701" y="156" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="742" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">7</text>
+<rect x="785" y="156" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="826" y="176" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">8</text>
+<text x="24" y="230" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Every block takes 135 %: in the long run, about a quarter of the sound is missing</text>
+<path d="M112,242V320" stroke="#5b6874" stroke-width="1"/>
+<path d="M196,242V320" stroke="#5b6874" stroke-width="1"/>
+<path d="M280,242V320" stroke="#5b6874" stroke-width="1"/>
+<path d="M364,242V320" stroke="#5b6874" stroke-width="1"/>
+<path d="M448,242V320" stroke="#5b6874" stroke-width="1"/>
+<path d="M532,242V320" stroke="#5b6874" stroke-width="1"/>
+<path d="M616,242V320" stroke="#5b6874" stroke-width="1"/>
+<path d="M700,242V320" stroke="#5b6874" stroke-width="1"/>
+<path d="M784,242V320" stroke="#5b6874" stroke-width="1"/>
+<path d="M868,242V320" stroke="#5b6874" stroke-width="1"/>
+<text x="24" y="266" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">made</text>
+<text x="24" y="306" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">played</text>
+<rect x="113" y="246" width="111.19" height="30" rx="4" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="168.595" y="266" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">1</text>
+<rect x="226.19" y="246" width="111.19" height="30" rx="4" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="281.785" y="266" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">2</text>
+<rect x="339.38" y="246" width="111.19" height="30" rx="4" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="394.975" y="266" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">3</text>
+<rect x="452.57" y="246" width="111.19" height="30" rx="4" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="508.165" y="266" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">4</text>
+<rect x="565.76" y="246" width="111.19" height="30" rx="4" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="621.355" y="266" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">5</text>
+<rect x="678.95" y="246" width="111.19" height="30" rx="4" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="734.545" y="266" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">6</text>
+<path d="M868,246H796.14q-4,0 -4,4v22q0,4 4,4H868" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="829.57" y="266" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">7 ...</text>
+<text x="238" y="306" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">silence</text>
+<rect x="281" y="286" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="322" y="306" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<rect x="365" y="286" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="406" y="306" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">2</text>
+<text x="490" y="306" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">silence</text>
+<rect x="533" y="286" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="574" y="306" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">3</text>
+<rect x="617" y="286" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="658" y="306" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">4</text>
+<rect x="701" y="286" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="742" y="306" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">5</text>
+<text x="826" y="306" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">silence</text>
+<text x="24" y="360" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">An example with one spare block. Block 3 takes 129 %, the others 92 %: no gaps</text>
+<path d="M112,372V450" stroke="#5b6874" stroke-width="1"/>
+<path d="M196,372V450" stroke="#5b6874" stroke-width="1"/>
+<path d="M280,372V450" stroke="#5b6874" stroke-width="1"/>
+<path d="M364,372V450" stroke="#5b6874" stroke-width="1"/>
+<path d="M448,372V450" stroke="#5b6874" stroke-width="1"/>
+<path d="M532,372V450" stroke="#5b6874" stroke-width="1"/>
+<path d="M616,372V450" stroke="#5b6874" stroke-width="1"/>
+<path d="M700,372V450" stroke="#5b6874" stroke-width="1"/>
+<path d="M784,372V450" stroke="#5b6874" stroke-width="1"/>
+<path d="M868,372V450" stroke="#5b6874" stroke-width="1"/>
+<text x="24" y="396" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">made</text>
+<text x="24" y="436" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">played</text>
+<rect x="113" y="376" width="75.28" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="150.64" y="396" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<rect x="197" y="376" width="75.28" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="234.64" y="396" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">2</text>
+<rect x="281" y="376" width="106.36" height="30" rx="4" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="334.18" y="396" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">3</text>
+<rect x="389.36" y="376" width="75.28" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="427" y="396" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">4</text>
+<rect x="466.64" y="376" width="75.28" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="504.28" y="396" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">5</text>
+<rect x="543.92" y="376" width="75.28" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="581.56" y="396" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">6</text>
+<rect x="621.2" y="376" width="75.28" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="658.84" y="396" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">7</text>
+<rect x="701" y="376" width="75.28" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="738.64" y="396" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">8</text>
+<rect x="785" y="376" width="75.28" height="30" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="822.64" y="396" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">9</text>
+<text x="238" y="436" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">1 waits</text>
+<rect x="281" y="416" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="322" y="436" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">1</text>
+<rect x="365" y="416" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="406" y="436" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">2</text>
+<rect x="449" y="416" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="490" y="436" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">3</text>
+<rect x="533" y="416" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="574" y="436" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">4</text>
+<rect x="617" y="416" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="658" y="436" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">5</text>
+<rect x="701" y="416" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="742" y="436" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">6</text>
+<rect x="785" y="416" width="82" height="30" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="826" y="436" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">7</text>
+<text x="24" y="480" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Dark blocks take longer to make than they last.</text>
+<text x="24" y="502" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Calculated examples, for a program that plays silence when the next block is not ready.</text>
+</svg>

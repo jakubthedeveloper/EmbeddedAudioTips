@@ -41,6 +41,14 @@ You don't need to know all three. Every page starts with what you hear or see, e
 - 23 [A screen that does not flicker](tips/23-screen-without-flicker.md): how the order of drawing keeps a wave on the screen without black gaps.
 - 24 [Sixteen keys on two wires](tips/24-sixteen-keys-on-two-wires.md): how to read a keypad, why one press can look like several, and where ghost keys come from.
 - 25 [How does a MIDI input work without a shared ground?](tips/25-midi-in-without-a-shared-ground.md): how notes cross on light, and how to test the input with a battery first.
+- 26 [Is this pin of my ESP32 really free?](tips/26-pin-already-taken.md): where to look before you solder to a pin, and how to test it with a multimeter.
+
+### Code that makes sound
+
+- 27 [A millisecond and a half to make the next sound](tips/27-audio-deadline.md): what an audio deadline is, and how compiler settings and fast memory helped my echo to meet it.
+- 28 [Which memory for the echo, which for the reverb?](tips/28-memory-for-echo-and-reverb.md): why the echo can live in slow memory outside the ESP32 and the reverb stays inside.
+- 29 [Can reading the knobs make gaps in the sound?](tips/29-two-cores.md): when to give the sound a processor core of its own, and how the knobs reach it without waiting.
+- 30 [Stuttering when sounds overlap](tips/30-stuttering-when-sounds-overlap.md): why my sampler broke up with several sounds at once, and why it now hands over 128 samples in one call.
 
 More pages are planned.
 

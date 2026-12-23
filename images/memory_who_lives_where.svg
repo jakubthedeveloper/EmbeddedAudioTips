@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The echo outside, the reverb inside</title>
+<desc id="description">Measured at the start of my program. Outside the ESP32 the program can use 4,194,304 bytes. The echo takes 267,284 bytes for the sound and the same again for the tape positions, and the rest is free. Inside, 267,608 bytes were free, one sixteenth of that. The reverb takes 68,584 and 64,980 bytes in two pieces, and 132,432 bytes stay free for everything else.</desc>
+<rect width="900" height="500" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The echo outside, the reverb inside</text>
+<text x="24" y="58" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">In bytes, measured when my program starts</text>
+<text x="40" y="96" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Outside: large and slow, a separate chip (PSRAM)</text>
+<rect x="40.0" y="110" width="820.0" height="56" fill="#ffffff" stroke="#738292" stroke-width="1.5"/>
+<rect x="40.0" y="110" width="52.3" height="56" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="92.3" y="110" width="52.3" height="56" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="168.51" y="143" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">free</text>
+<text x="848" y="143" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">4,194,304 in all</text>
+<polyline points="66.1274,160 66.1274,209 80.1274,209" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="86.1274" y="214" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">the echo&#x27;s sound: 267,284</text>
+<polyline points="118.382,160 118.382,187 132.382,187" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="138.382" y="192" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">the echo&#x27;s tape positions: 267,284</text>
+<text x="40" y="262" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Inside: small and fast, a part of the ESP32</text>
+<rect x="40.0" y="276" width="52.3" height="34" fill="#ffffff" stroke="#738292" stroke-width="1.5"/>
+<text x="106.318" y="298" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">267,608 free at the start, to the same scale as above</text>
+<path d="M40.0,310L40,352" stroke="#cfd8e0" stroke-width="2"/>
+<path d="M92.3,310L860,352" stroke="#cfd8e0" stroke-width="2"/>
+<text x="252.318" y="340" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">the same piece, 16 times larger</text>
+<rect x="40.0" y="352" width="210.2" height="72" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="250.2" y="352" width="199.1" height="72" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="449.3" y="352" width="410.7" height="72" fill="#ffffff" stroke="#738292" stroke-width="1.5"/>
+<text x="145.077" y="383" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">reverb, one half</text>
+<text x="145.077" y="405" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">68,584</text>
+<text x="349.709" y="383" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">reverb, other half</text>
+<text x="349.709" y="405" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">64,980</text>
+<text x="654.632" y="383" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">free for everything else</text>
+<text x="654.632" y="405" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">132,432</text>
+<text x="24" y="456" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">The busy part of the sound code has a room of its own inside. It is not in this picture.</text>
+<text x="24" y="480" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The chip outside has 8 MB, and the ESP32 sees 4 MB of it at a time (data sheets).</text>
+</svg>

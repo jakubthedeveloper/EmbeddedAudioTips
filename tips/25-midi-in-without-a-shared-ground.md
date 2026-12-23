@@ -79,7 +79,7 @@ Two more wrong readings can come from the box side of the chip. If A shows 0 V i
 ### 4. The first bytes
 
 1. Switch the box off and take the battery away. If the box has its own power supply, unplug it before you connect USB, so that the board never gets power from two places at once. Load [the test program](#going-deeper), which only prints what comes in.
-2. Unplug USB and connect chip pin 6 to [GPIO22](glossary.md#gpio), the RX pin of my sampler. My synthesizer uses GPIO16, but a WROVER module needs that one for its memory.
+2. Unplug USB and connect chip pin 6 to [GPIO22](glossary.md#gpio), the RX pin of my sampler. My synthesizer uses GPIO16, but a WROVER module needs that one for its memory. [How to check a pin](26-pin-already-taken.md) has a page of its own.
 3. Plug USB in again and open the serial monitor at 115200. It should say "ready". Connect the keyboard and press a key, then let it go. For middle C you should see something like this:
 
 ```text

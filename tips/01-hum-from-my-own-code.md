@@ -53,9 +53,9 @@ With the final version 689 Hz is 40 dB lower, which means a signal a hundred tim
 
 The busy tasks were much better at 100 Hz and the final version is much better at 689 Hz. All the noise together is almost the same, only 1.4 dB apart. I listened to the recordings and chose the version that removes 689 Hz best, because that tone annoyed me most. It also keeps the watchdog.
 
-It costs processor time, because each block has to be ready before the next one arrives. There were no gaps in the sound, because one spare block covers a late one, but there is no safety margin left.
+It costs processor time, because [each block has to be ready before the next one arrives](27-audio-deadline.md). There were no gaps in the sound, because finished blocks that wait in line cover for a late one, but there is no safety margin left.
 
-![Bars of the time that the slowest block of each half second takes, as a part of the 1.45 milliseconds it has. Without the fix: usually 80 percent, at worst 94. With the fix: usually 92, at worst 105, and 129 while turning the TIME knob, which was not turned without the fix. The next block arrives at 100. One spare block covered the late ones, so there were no gaps.](../images/block_time_budget.svg)
+![Bars of the time that the slowest block of each half second takes, as a part of the 1.45 milliseconds it has. Without the fix: usually 80 percent, at worst 94. With the fix: usually 92, at worst 105, and 129 while turning the TIME knob, which was not turned without the fix. The next block arrives at 100. Finished blocks waiting in line covered the late ones, so there were no gaps.](../images/block_time_budget.svg)
 
 ## Check it on your bench
 

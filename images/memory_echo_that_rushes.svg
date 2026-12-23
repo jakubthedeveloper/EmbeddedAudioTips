@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The reverb takes the same time, the echo doesn&#x27;t</title>
+<desc id="description">Two bars, the slowest block of 64 samples in each test, as a part of the 1.45 milliseconds it has. With TIME standing still the echo and the filters take 29.0 percent and the reverb 35.7, together 64.7. With TIME jumping between its ends the echo and the filters take 56.5 percent and the reverb 36.9, together 93.4. Measured on the ESP32 of my box with only the effects running, with the reverb and without it. The part of the reverb is the difference. The slow blocks come for about 45 milliseconds after a jump, and the average block takes about 63 percent in both tests.</desc>
+<rect width="900" height="420" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The reverb takes the same time, the echo doesn&#x27;t</text>
+<text x="24" y="58" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The slowest block in each test, as a part of the 1.45 ms it has</text>
+<text x="40" y="106" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">TIME stands still</text>
+<rect x="40.0" y="118" width="220.4" height="62" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="150.2" y="145" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">echo and filters</text>
+<text x="150.2" y="165" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">29.0 %</text>
+<rect x="260.4" y="118" width="271.3" height="62" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="396.06" y="145" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">reverb</text>
+<text x="396.06" y="165" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">35.7 %</text>
+<text x="531.72" y="106" font-size="15" font-weight="600" text-anchor="end" fill="#26303a">together 64.7 %</text>
+<text x="40" y="228" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">TIME jumps between 50 ms and 1.5 s</text>
+<rect x="40.0" y="240" width="429.4" height="62" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="254.7" y="267" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">echo and filters</text>
+<text x="254.7" y="287" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">56.5 %</text>
+<rect x="469.4" y="240" width="280.4" height="62" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="609.62" y="267" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">reverb</text>
+<text x="609.62" y="287" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">36.9 %</text>
+<text x="749.84" y="228" font-size="15" font-weight="600" text-anchor="end" fill="#26303a">together 93.4 %</text>
+<polyline points="800,100 800,316" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="800" y="92" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">the next block</text>
+<text x="24" y="350" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">The slow blocks come for about 45 ms after a jump. The average block takes about 63 % in both tests.</text>
+<text x="24" y="376" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Measured on the ESP32 of my box, with only the effects running, and again without the reverb.</text>
+<text x="24" y="398" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The part of the reverb is the difference between the two.</text>
+</svg>

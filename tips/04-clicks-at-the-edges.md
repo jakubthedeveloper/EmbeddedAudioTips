@@ -62,6 +62,8 @@ Every fade takes something from the music. I had switched off an early fade-in b
 
 Turn the volume down first, especially in headphones, because a click can be loud.
 
+If the clicks come in the middle of a sound that simply plays on, look at [Stuttering when sounds overlap](30-stuttering-when-sounds-overlap.md) first.
+
 To check if a click at the end comes from the numbers or from the chip, take a sound that clicks and fade out its ending in an audio editor. Save two versions, one with 1 second of pure silence added and one with 3 seconds, and play both.
 
 ![Three results of one test, each with 1 second and 3 seconds of silence after the sound. No pop: the edge of the sound, so add a short fade in your code. A pop at the end of the file, later with the longer silence: the way your program ends a sound. A pop at the same moment in both: the chip and its mute settings.](../images/numbers_or_chip.svg)

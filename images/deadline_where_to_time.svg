@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Read the clock around the work, not around the waiting</title>
+<desc id="description">An example program that waits for the input for 40 percent of each block and makes sound for 60 percent. Right: the clock starts after the waiting and stops when the sound is made, so it shows 60 percent. Wrong: the clock starts before the waiting, so it shows about 100 percent, as long as the program keeps up.</desc>
+<rect width="900" height="410" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Read the clock around the work, not around the waiting</text>
+<text x="24" y="58" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">An example, three blocks in a row</text>
+<text x="24" y="96" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Right: start the clock when the input is there</text>
+<rect x="131" y="148" width="96" height="38" rx="4" fill="none" stroke="#738292" stroke-width="1.5"/>
+<text x="179" y="172" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">waits</text>
+<rect x="229" y="148" width="145" height="38" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="301.5" y="172" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">makes sound</text>
+<rect x="376" y="148" width="96" height="38" rx="4" fill="none" stroke="#738292" stroke-width="1.5"/>
+<text x="424" y="172" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">waits</text>
+<rect x="474" y="148" width="145" height="38" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="546.5" y="172" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">makes sound</text>
+<rect x="621" y="148" width="96" height="38" rx="4" fill="none" stroke="#738292" stroke-width="1.5"/>
+<text x="669" y="172" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">waits</text>
+<rect x="719" y="148" width="145" height="38" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="791.5" y="172" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">makes sound</text>
+<text x="24" y="172" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">program</text>
+<polyline points="473,124 473,206" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="480" y="136" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">start</text>
+<polyline points="620,124 620,206" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="627" y="136" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">stop</text>
+<polyline points="473,206 620,206" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="546.5" y="228" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">60 %, the real load</text>
+<text x="24" y="262" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Wrong: start it before the waiting</text>
+<rect x="131" y="314" width="96" height="38" rx="4" fill="none" stroke="#738292" stroke-width="1.5"/>
+<text x="179" y="338" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">waits</text>
+<rect x="229" y="314" width="145" height="38" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="301.5" y="338" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">makes sound</text>
+<rect x="376" y="314" width="96" height="38" rx="4" fill="none" stroke="#738292" stroke-width="1.5"/>
+<text x="424" y="338" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">waits</text>
+<rect x="474" y="314" width="145" height="38" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="546.5" y="338" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">makes sound</text>
+<rect x="621" y="314" width="96" height="38" rx="4" fill="none" stroke="#738292" stroke-width="1.5"/>
+<text x="669" y="338" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">waits</text>
+<rect x="719" y="314" width="145" height="38" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="791.5" y="338" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">makes sound</text>
+<text x="24" y="338" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">program</text>
+<polyline points="375,290 375,372" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="382" y="302" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">start</text>
+<polyline points="620,290 620,372" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="627" y="302" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">stop</text>
+<polyline points="375,372 620,372" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="497.5" y="394" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">about 100 %, as long as the program keeps up</text>
+</svg>

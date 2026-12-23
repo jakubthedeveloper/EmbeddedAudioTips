@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">How long an echo fits inside?</title>
+<desc id="description">A chart of bytes against seconds of a mono echo at 44,100 samples a second, for the sound alone, calculated. With 4 bytes per sample one second takes 176,400 bytes and 1.5 seconds take 264,600. With 2 bytes per sample it is half as much. The largest free piece inside my ESP32 was 110,580 bytes, enough for 0.63 or 1.25 seconds. After the reverb took its place it was 47,092 bytes, enough for 0.27 or 0.53 seconds. At 120 BPM one beat is 0.5 seconds. The echo in my box also stores a tape position for each sample, which doubles it.</desc>
+<rect width="900" height="500" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">How long an echo fits inside?</text>
+<text x="24" y="58" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Sound only, one channel at 44,100 samples a second, calculated. The two limits were measured in my box.</text>
+<path d="M100,400L700,400" stroke="#cfd8e0" stroke-width="1"/>
+<text x="91" y="404" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<path d="M100,303.333L700,303.333" stroke="#cfd8e0" stroke-width="1"/>
+<text x="91" y="307.333" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">100,000</text>
+<path d="M100,206.667L700,206.667" stroke="#cfd8e0" stroke-width="1"/>
+<text x="91" y="210.667" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">200,000</text>
+<path d="M100,110L700,110" stroke="#cfd8e0" stroke-width="1"/>
+<text x="91" y="114" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">300,000</text>
+<text x="100" y="96" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">bytes</text>
+<path d="M100,400L700,400" stroke="#5b6874" stroke-width="1"/>
+<text x="100" y="419" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<text x="300" y="419" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0.5 s</text>
+<text x="500" y="419" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">1 s</text>
+<text x="700" y="419" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">1.5 s</text>
+<text x="700" y="440" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">length of the echo</text>
+<text x="300" y="440" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">one beat at 120 BPM</text>
+<polyline points="100,293.106 700,293.106" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<polyline points="100,354.478 700,354.478" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="712" y="285.106" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">largest free piece</text>
+<text x="712" y="303.306" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">inside: 110,580</text>
+<text x="712" y="346.478" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">with the reverb</text>
+<text x="712" y="364.678" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">there: 47,092</text>
+<polyline points="100,400 700,144.2" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="350.748" cy="293.106" r="4" fill="#3b8fc6"/>
+<circle cx="206.785" cy="354.478" r="4" fill="#3b8fc6"/>
+<polyline points="100,400 700,272.1" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="601.497" cy="293.106" r="4" fill="#738292"/>
+<circle cx="313.569" cy="354.478" r="4" fill="#738292"/>
+<text x="712" y="149.22" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">4 bytes per sample:</text>
+<text x="712" y="167.42" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">264,600</text>
+<text x="712" y="256.11" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">2 bytes: 132,300</text>
+<text x="340.748" y="283.106" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">0.63 s</text>
+<text x="597.497" y="283.106" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">1.25 s</text>
+<text x="196.785" y="344.478" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">0.27 s</text>
+<text x="319.569" y="374.478" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">0.53 s</text>
+<text x="24" y="484" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Outside, 4,192,124 free bytes would hold almost 24 seconds of sound at 4 bytes per sample.</text>
+</svg>

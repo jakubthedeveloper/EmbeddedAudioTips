@@ -108,7 +108,7 @@ The project's tests run the real code on a computer. In 16-bit numbers, 23,198 l
 | After GAIN when it clips the bottom too | about 3.4 V |
 | Before GAIN, the highest peak that the op-amp's input is made for (TL074ACN) | about 0.9 V |
 
-**The pin.** The LED is on [GPIO22](glossary.md#gpio). After a reset this pin floats until the program sets it, and on my board (ESP32 Audio Kit) the LED then glows dimly, because another LED sits on the same pin. So the program makes it an output and switches the light off at the very start.
+**The pin.** The LED is on [GPIO22](glossary.md#gpio). After a reset this pin floats until the program sets it, and on my board (ESP32 Audio Kit) the LED then glows dimly, because [another LED sits on the same pin](26-pin-already-taken.md#what-was-going-on). So the program makes it an output and switches the light off at the very start.
 
 ## Where this comes from
 
