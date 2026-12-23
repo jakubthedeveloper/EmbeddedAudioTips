@@ -50,11 +50,11 @@ More pages are planned.
 
 ## What AI did here
 
-AI wrote the code for these devices, and I tested it on the real devices, not only with unit tests. I built the hardware, judged the sound by ear and made the decisions.
+AI wrote the code for these devices, and I tested it on the real devices, not only with unit tests. I built the hardware, judged the sound by ear and made the decisions. So when a page says "my code", it means the code in my device, not code that I typed myself.
 
-AI also ran some of the measurements, through a mixer connected to the device and the computer. It helped me write these pages and the scripts that draw the diagrams.
+AI also ran some of the measurements, through a mixer connected to the device and the computer, and wrote the scripts that draw the diagrams.
 
-So when a page says "my code", it means the code in my device, not code that I typed myself.
+The text of these pages was put together by AI too, so there may be mistakes. I try to catch them all, but if you find one that I missed, please [open an issue](https://github.com/jakubthedeveloper/EmbeddedAudioTips/issues).
 
 ## How sure is it?
 
