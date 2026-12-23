@@ -71,7 +71,7 @@ If both recordings sound the same, the connection to the box is not your problem
 
 ## Going deeper
 
-**Two minuses.** Samplotron has an isolator, a small converter whose output has no wire in common with its input. Only the minus of its output goes to the star point. The minus of the 9 V adapter stays on the other side, because joining the two would bypass the isolator. [Page 06](06-ground-loop-with-the-mixer.md) explains what it is for.
+**Two minuses.** Samplotron has an isolator, a small converter whose output has no wire in common with its input. Only the minus of its output goes to the star point. The minus of the 9 V adapter stays on the other side, because joining the two would bypass the isolator. What it is for is in [A ground loop between my sampler and the mixer](06-ground-loop-with-the-mixer.md).
 
 **The volume potentiometer** has three contacts: one end gets the sound, the other end goes to the star point, and the middle one feeds the tip of the jack. At minimum the middle contact is at the ground end, so the output is silent.
 

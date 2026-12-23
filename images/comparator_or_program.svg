@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 498" width="900" height="498" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Two ways to drive the same light</title>
+<desc id="description">Comparator, an idea that was not built: the voice after GAIN goes to a comparator, a trimmer sets its threshold, a resistor and a capacitor hold the light, and at least these are new parts. The threshold is set with a screwdriver and a meter, and the light works even when the program stops. Program, as in my box: the voice after GAIN goes through two resistors, the codec and the ESP32, which are already there, to the light. The threshold is one number in the code, but when the program stops, the light can&#x27;t be trusted. A block diagram, not a schematic.</desc>
+<rect width="900" height="498" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Two ways to drive the same light</text>
+<text x="24" y="74" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Comparator (not built)</text>
+<text x="24" y="123" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">after GAIN</text>
+<polyline points="100,118 140,118" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(140 118) rotate(0)"/>
+<rect x="140" y="91" width="120" height="54" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="200" y="115" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Comparator</text>
+<text x="200" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">too loud?</text>
+<rect x="140" y="189" width="120" height="54" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="200" y="213" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Trimmer</text>
+<text x="200" y="231" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">threshold</text>
+<polyline points="200,189 200,145" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(200 145) rotate(-90)"/>
+<polyline points="260,118 325,118" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(325 118) rotate(0)"/>
+<rect x="325" y="91" width="150" height="54" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="400" y="115" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">R and C</text>
+<text x="400" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">keep the light on</text>
+<polyline points="475,118 535,118" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(535 118) rotate(0)"/>
+<circle cx="548" cy="118" r="12" fill="#d03a4b" stroke="#26303a" stroke-width="2"/>
+<text x="600" y="98" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">To set the threshold</text>
+<text x="600" y="117" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">turn the trimmer and measure</text>
+<text x="600" y="144" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">New parts besides the LED</text>
+<text x="600" y="163" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">at least a chip, a trimmer, R and C</text>
+<text x="600" y="190" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">If the program stops, the light</text>
+<text x="600" y="209" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">still works</text>
+<polyline points="24,258 876,258" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="24" y="290" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Program (my box)</text>
+<text x="24" y="343" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">after GAIN</text>
+<polyline points="98,338 118,338" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(118 338) rotate(0)"/>
+<rect x="118" y="311" width="96" height="54" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="166" y="335" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">2 resistors</text>
+<text x="166" y="353" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">less level</text>
+<polyline points="214,338 234,338" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(234 338) rotate(0)"/>
+<rect x="234" y="311" width="128" height="54" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="298" y="335" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Codec</text>
+<text x="298" y="353" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">sound to numbers</text>
+<polyline points="362,338 382,338" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(382 338) rotate(0)"/>
+<rect x="382" y="311" width="134" height="54" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="449" y="335" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">ESP32</text>
+<text x="449" y="353" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">too loud? and hold</text>
+<polyline points="516,338 536,338" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(536 338) rotate(0)"/>
+<circle cx="548" cy="338" r="12" fill="#d03a4b" stroke="#26303a" stroke-width="2"/>
+<text x="600" y="302" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">To set the threshold</text>
+<text x="600" y="321" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">change one number</text>
+<text x="600" y="348" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">New parts besides the LED</text>
+<text x="600" y="367" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">none</text>
+<text x="600" y="394" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">If the program stops, the light</text>
+<text x="600" y="413" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">can&#x27;t be trusted</text>
+<rect x="24" y="437" width="28" height="18" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="38" y="451" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="62" y="451" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">a new part</text>
+<rect x="150" y="437" width="28" height="18" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="164" y="451" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="188" y="451" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">already in the box for the echo</text>
+<text x="24" y="480" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Block diagram, not a schematic. The LED&#x27;s own resistor is needed both ways and not drawn.</text>
+</svg>

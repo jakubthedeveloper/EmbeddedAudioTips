@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 520" width="940" height="520" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Out to the codec and back into SUM</title>
+<desc id="description">The output of GAIN splits. The upper way goes through 22 k and the DRY switch to the minus input of SUM, pin 6. The lower way goes through 1 uF, plus to GAIN, and 12 k to the right LINE IN of the audio board, on the jack side of the board&#x27;s own capacitor, C13, with 15 k to ground. The codec and the ESP32 make echo and reverb. They come back from the left channel of the headphone socket through 1 uF and 20 k, plus of the capacitor to the 20 k, to the same pin 6. The plus input, pin 5, is at 4.9 V. 22 k from the output, pin 7, back to pin 6 sets the level: voice 1.0 times, echo 1.1 times what comes back, calculated. In my box the echo path is 8 dB below the voice, measured. Never wire the point between 12 k and 15 k straight to the pin of the ESP32 module.</desc>
+<rect width="940" height="520" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Out to the codec and back into SUM</text>
+<text x="24" y="165" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">from GAIN</text>
+<polyline points="105,160 208,160" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="135" cy="160" r="4" fill="#3b8fc6"/>
+<g transform="translate(230 160) rotate(0)"><path d="M-22,0H-22M22,0H22" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="230" y="138" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">22 k</text>
+<polyline points="252,160 330,160" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="330" cy="160" r="4" fill="#3b8fc6"/>
+<circle cx="385" cy="160" r="4" fill="#3b8fc6"/>
+<polyline points="330,160 381,138" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="357" y="126" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">DRY switch</text>
+<polyline points="385,160 650,160" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="580" cy="160" r="4" fill="#3b8fc6"/>
+<text x="470" y="148" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">voice</text>
+<path d="M650,135V235L740,185Z" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="659" y="165" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">−</text>
+<text x="659" y="216" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">+</text>
+<text x="674" y="190" font-size="14" font-weight="600" text-anchor="start" fill="#26303a"></text>
+<text x="644" y="154" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">6</text>
+<text x="644" y="204" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">5</text>
+<text x="742" y="177" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">7</text>
+<polyline points="650,210 622,210 622,232" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="622" y="250" font-size="14" font-weight="600" text-anchor="middle" fill="#2f4a63">4.9 V</text>
+<polyline points="740,185 850,185" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(850 185) rotate(0)"/>
+<text x="858" y="183" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">to</text>
+<text x="858" y="201.2" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">VOLUME</text>
+<circle cx="780" cy="185" r="4" fill="#3b8fc6"/>
+<polyline points="580,160 580,92 668,92" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(690 92) rotate(0)"><path d="M-22,0H-22M22,0H22" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="690" y="70" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">22 k</text>
+<polyline points="712,92 780,92 780,185" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="135,160 135,240" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(135 245) rotate(90)"><path d="M-5,0H-5M5,0H5" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="155" y="250" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">1 µF</text>
+<text x="113" y="238" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">+</text>
+<polyline points="135,250 135,330 173,330" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(195 330) rotate(0)"><path d="M-22,0H-22M22,0H22" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="195" y="308" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">12 k</text>
+<polyline points="217,330 300,330" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(300 330) rotate(0)"/>
+<circle cx="255" cy="330" r="4" fill="#3b8fc6"/>
+<polyline points="255,330 255,350" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(255 372) rotate(90)"><path d="M-22,0H-22M22,0H22" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="275" y="377" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<polyline points="255,394 255,412" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="238" y="376" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">15 k</text>
+<path d="M255,412v10M241,422h28M246,427h18M251,432h8" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="300" y="288" width="210" height="84" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="405" y="327" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Codec and ESP32</text>
+<text x="405" y="345" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">echo and reverb</text>
+<text x="300" y="396" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">in: LINE IN, right channel, on the jack</text>
+<text x="300" y="414.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">side of the board&#x27;s own capacitor (C13)</text>
+<text x="300" y="440" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">out: headphone socket, left channel</text>
+<polyline points="510,330 540,330" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(545 330) rotate(0)"><path d="M-5,0H-5M5,0H5" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="545" y="308" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">1 µF</text>
+<text x="560" y="354" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">+</text>
+<polyline points="550,330 580,330 580,282" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(580 260) rotate(90)"><path d="M-22,0H-22M22,0H22" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="600" y="265" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<polyline points="580,238 580,160" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="564" y="265" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">20 k</text>
+<text x="620" y="325" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">The smaller the resistor, the louder:</text>
+<text x="620" y="347" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">voice: 22 k / 22 k = 1.0 times</text>
+<text x="620" y="365.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">echo: 22 k / 20 k = 1.1 times what comes back</text>
+<text x="620" y="383.4" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">(calculated)</text>
+<text x="620" y="412" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">In my box the echo path is 8 dB</text>
+<text x="620" y="430.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">below the voice (measured).</text>
+<text x="24" y="480" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">Never wire the 12 k / 15 k point straight to the pin of the ESP32 module.</text>
+<text x="24" y="502" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Small parts are left out.</text>
+</svg>

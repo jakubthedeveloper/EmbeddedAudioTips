@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">One chip with four amplifiers, one job for each</title>
+<desc id="description">A TL074 holds four amplifiers. Amplifier 1, REFERENCE, makes a steady 4.9 V for the other three. The signal path: microphone and DI box, amplifier 2 GAIN, then a split. One way goes through the DRY switch to amplifier 3, SUM. The other way goes to the codec and the ESP32, which make echo and reverb, and comes back to SUM. After SUM comes the VOLUME knob, then amplifier 4, OUTPUT, and the mixer.</desc>
+<rect width="940" height="440" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">One chip with four amplifiers, one job for each</text>
+<rect x="270" y="77" width="420" height="56" rx="7" fill="#e3e9ef" stroke="#2f4a63" stroke-width="2"/>
+<text x="480" y="102" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">1  REFERENCE</text>
+<text x="480" y="120" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a steady 4.9 V that the other three stand on</text>
+<polyline points="290,133 290,203" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2f4a63" transform="translate(290 203) rotate(90)"/>
+<polyline points="500,133 500,203" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2f4a63" transform="translate(500 203) rotate(90)"/>
+<polyline points="670,133 670,203" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2f4a63" transform="translate(670 203) rotate(90)"/>
+<rect x="24" y="205" width="116" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="82" y="232" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Microphone</text>
+<text x="82" y="250" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">and DI box</text>
+<polyline points="140,235 195,235" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(195 235) rotate(0)"/>
+<rect x="195" y="205" width="120" height="60" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="255" y="232" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">2  GAIN</text>
+<text x="255" y="250" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">makes it bigger</text>
+<polyline points="315,235 440,235" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(440 235) rotate(0)"/>
+<circle cx="345" cy="235" r="4" fill="#3b8fc6"/>
+<text x="388" y="223" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">DRY switch</text>
+<rect x="440" y="205" width="120" height="60" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="500" y="232" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">3  SUM</text>
+<text x="500" y="250" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">adds the two</text>
+<polyline points="560,235 640,235" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(640 235) rotate(0)"/>
+<circle cx="598" cy="235" r="13" fill="#ffffff" stroke="#3b8fc6" stroke-width="2"/><path d="M598,235L606,226" stroke="#3b8fc6" stroke-width="2"/>
+<text x="598" y="269" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">VOLUME</text>
+<rect x="640" y="205" width="130" height="60" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="705" y="232" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">4  OUTPUT</text>
+<text x="705" y="250" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">drives the cable</text>
+<polyline points="770,235 824,235" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(824 235) rotate(0)"/>
+<rect x="824" y="205" width="96" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="872" y="232" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Mixer</text>
+<text x="872" y="250" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">via DI box</text>
+<polyline points="345,235 345,336" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(345 336) rotate(90)"/>
+<rect x="293" y="336" width="190" height="60" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="388" y="363" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Codec and ESP32</text>
+<text x="388" y="381" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">echo and reverb</text>
+<polyline points="483,366 520,366 520,266" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(520 266) rotate(-90)"/>
+<polyline points="24,420 58,420" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="66" y="424" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">sound</text>
+<polyline points="149,420 183,420" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="191" y="424" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">steady voltage</text>
+</svg>

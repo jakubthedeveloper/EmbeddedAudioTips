@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Backwards, a DI box makes the input a hundred times heavier to drive</title>
+<desc id="description">A microphone feeds two different inputs through a reversed 1:10 DI box. The line input of my audio board has 20,000 ohms, and the microphone sees 200 ohms through the transformer, which is too heavy a load and makes it quieter. The GAIN stage of my box has 470,000 ohms and the microphone sees 4,700 ohms, which is an easy load. Calculated for a typical 1:10 box.</desc>
+<rect width="900" height="370" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Backwards, a DI box makes the input a hundred times heavier to drive</text>
+<rect x="30" y="97" width="130" height="56" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="95" y="130" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Microphone</text>
+<polyline points="160,125 315,125" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(315 125) rotate(0)"/>
+<text x="95" y="175" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">sees 200 Ω</text>
+<rect x="315" y="89" width="140" height="72" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="385" y="114" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">DI box</text>
+<text x="385" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">backwards</text>
+<text x="385" y="150.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">ohms ÷ 100</text>
+<polyline points="455,125 510,125" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(510 125) rotate(0)"/>
+<rect x="510" y="86" width="170" height="78" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="595" y="114" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">LINE IN</text>
+<text x="595" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">of the ESP32 board</text>
+<text x="595" y="150.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">20,000 Ω</text>
+<text x="700" y="113" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Heavy load:</text>
+<text x="700" y="135" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">quieter, and the</text>
+<text x="700" y="153.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">tone may change</text>
+<rect x="30" y="217" width="130" height="56" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="95" y="250" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Microphone</text>
+<polyline points="160,245 315,245" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(315 245) rotate(0)"/>
+<text x="95" y="295" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">sees 4,700 Ω</text>
+<rect x="315" y="209" width="140" height="72" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="385" y="234" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">DI box</text>
+<text x="385" y="252" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">backwards</text>
+<text x="385" y="270.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">ohms ÷ 100</text>
+<polyline points="455,245 510,245" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(510 245) rotate(0)"/>
+<rect x="510" y="206" width="170" height="78" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="595" y="234" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">GAIN input</text>
+<text x="595" y="252" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">of my analog board</text>
+<text x="595" y="270.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">470,000 Ω</text>
+<text x="700" y="233" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Easy load:</text>
+<text x="700" y="255" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">almost all of the</text>
+<text x="700" y="273.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">voltage stays</text>
+<text x="24" y="334" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Ω (ohm) says how hard an input is to drive: the fewer ohms, the heavier the load.</text>
+<text x="24" y="352.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Calculated for a typical 1:10 box.</text>
+</svg>

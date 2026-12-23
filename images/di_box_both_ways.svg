@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" width="900" height="510" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The same DI box, forwards and backwards</title>
+<desc id="description">A passive DI box holds a transformer: two coils on one iron core, the jack side with ten times more turns than the XLR side. Forwards, a guitar goes into the jack and comes out of the XLR ten times smaller, for example 1 volt becomes 0.1 volt, for the microphone input of a mixer. Backwards, a microphone goes into the XLR and comes out of the jack ten times bigger, 0.04 volt from a loud voice close to an SM58 becomes 0.4 volt, for the input of my box. Calculated for a typical 1:10 box without load. An active DI box works only forwards.</desc>
+<rect width="900" height="510" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The same DI box, forwards and backwards</text>
+<text x="24" y="78" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Forwards: smaller</text>
+<rect x="24" y="120" width="132" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="90" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Guitar</text>
+<text x="90" y="165" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">for example 1 V</text>
+<rect x="734" y="120" width="142" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="805" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Mixer</text>
+<text x="805" y="165" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">mic input</text>
+<rect x="265" y="72" width="330" height="156" rx="10" fill="#ffffff" stroke="#5b6874" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="430" y="64" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">passive DI box</text>
+<path d="M400,94V100a7,5 0 0 0 0,10a7,5 0 0 0 0,10a7,5 0 0 0 0,10a7,5 0 0 0 0,10a7,5 0 0 0 0,10a7,5 0 0 0 0,10a7,5 0 0 0 0,10a7,5 0 0 0 0,10a7,5 0 0 0 0,10a7,5 0 0 0 0,10V206" fill="none" stroke="#3b8fc6" stroke-width="2.5"/>
+<path d="M460,94V145a7,5 0 0 1 0,10V206" fill="none" stroke="#3b8fc6" stroke-width="2.5"/>
+<polyline points="426,94 426,206" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="434,94 434,206" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="338" y="155" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">10 turns</text>
+<text x="522" y="155" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">1 turn</text>
+<polyline points="156,150 259,150" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(259 150) rotate(0)"/>
+<polyline points="601,150 734,150" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(734 150) rotate(0)"/>
+<text x="208" y="138" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">jack</text>
+<text x="666" y="138" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">XLR</text>
+<text x="666" y="176" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">0.1 V</text>
+<text x="24" y="283" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Backwards: bigger</text>
+<rect x="24" y="325" width="132" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="90" y="352" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Microphone</text>
+<text x="90" y="370" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">about 0.04 V</text>
+<rect x="734" y="325" width="142" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="805" y="352" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">My box</text>
+<text x="805" y="370" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">GAIN input</text>
+<rect x="265" y="277" width="330" height="156" rx="10" fill="#ffffff" stroke="#5b6874" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="430" y="269" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">passive DI box</text>
+<path d="M400,299V350a7,5 0 0 0 0,10V411" fill="none" stroke="#3b8fc6" stroke-width="2.5"/>
+<path d="M460,299V305a7,5 0 0 1 0,10a7,5 0 0 1 0,10a7,5 0 0 1 0,10a7,5 0 0 1 0,10a7,5 0 0 1 0,10a7,5 0 0 1 0,10a7,5 0 0 1 0,10a7,5 0 0 1 0,10a7,5 0 0 1 0,10a7,5 0 0 1 0,10V411" fill="none" stroke="#3b8fc6" stroke-width="2.5"/>
+<polyline points="426,299 426,411" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="434,299 434,411" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="338" y="360" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">1 turn</text>
+<text x="522" y="360" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">10 turns</text>
+<polyline points="156,355 259,355" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(259 355) rotate(0)"/>
+<polyline points="601,355 734,355" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(734 355) rotate(0)"/>
+<text x="208" y="343" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">XLR</text>
+<text x="666" y="343" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">jack</text>
+<text x="666" y="381" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">0.4 V</text>
+<path d="M24,252H876" stroke="#5b6874" stroke-width="1"/>
+<text x="24" y="474" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Calculated for a typical 1:10 box, without load. 1 V is only an example. 0.04 V is a loud voice close to an SM58.</text>
+<text x="24" y="492.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The turns show the ratio, real coils have many more. An active DI box works only forwards.</text>
+</svg>

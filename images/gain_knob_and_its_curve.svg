@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 470" width="940" height="470" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">GAIN: one knob sets how much bigger</title>
+<desc id="description">Left, the gain stage. The input goes through 100 nF to the plus input, pin 3, which 470 k ties to the 4.9 V reference. The output, pin 1, goes back to the minus input, pin 2, through 10 k. From pin 2, 3.3 k, the 100 k GAIN knob and 47 uF, plus to the knob, lead to ground. Right, the calculated gain: 0.8 dB, or 1.1 times, with the knob at 100 k; 1.5 dB at 50 k; 4.9 dB at 10 k; and 12.1 dB, or 4 times, at 0. Small parts are left out of the drawing.</desc>
+<rect width="940" height="470" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">GAIN: one knob sets how much bigger</text>
+<circle cx="75" cy="140" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="62" y="145" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">in</text>
+<g transform="translate(135 140) rotate(0)"><path d="M-5,0H-5M5,0H5" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="135" y="118" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">100 nF</text>
+<polyline points="80,140 130,140" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="140,140 270,140" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="195" cy="140" r="4" fill="#3b8fc6"/>
+<polyline points="195,140 195,162" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(195 184) rotate(90)"><path d="M-22,0H-22M22,0H22" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="215" y="189" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<polyline points="195,206 195,226" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="180" y="188" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">470 k</text>
+<text x="195" y="244" font-size="14" font-weight="600" text-anchor="middle" fill="#2f4a63">4.9 V</text>
+<path d="M270,115V215L360,165Z" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="279" y="145" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">+</text>
+<text x="279" y="196" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">−</text>
+<text x="294" y="170" font-size="14" font-weight="600" text-anchor="start" fill="#26303a"></text>
+<text x="264" y="134" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">3</text>
+<text x="264" y="184" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">2</text>
+<text x="362" y="157" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">1</text>
+<polyline points="360,165 455,165" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(455 165) rotate(0)"/>
+<text x="462" y="170" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">out</text>
+<circle cx="400" cy="165" r="4" fill="#3b8fc6"/>
+<polyline points="270,190 245,190 245,275" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="400,165 400,275" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(322.5 275) rotate(0)"><path d="M-77.5,0H-22M22,0H77.5" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="322.5" y="253" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">10 k</text>
+<circle cx="245" cy="275" r="4" fill="#26303a"/>
+<g transform="translate(245 305) rotate(90)"><path d="M-30,0H-22M22,0H30" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="265" y="310" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">3.3 k</text>
+<g transform="translate(245 363.5) rotate(90)"><path d="M-28.5,0H-22M22,0H28.5" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="265" y="368.5" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<text x="276" y="370" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">GAIN knob, 100 k</text>
+<path d="M224,378L266,349M266,349l-9,1M266,349l-4,8" stroke="#26303a" stroke-width="2" fill="none"/>
+<g transform="translate(245 410) rotate(90)"><path d="M-18,0H-5M5,0H18" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="265" y="415" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">47 µF</text>
+<text x="223" y="403" font-size="17" font-weight="600" text-anchor="middle" fill="#26303a">+</text>
+<path d="M245,428v10M231,438h28M236,443h18M241,448h8" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="24" y="450" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Small parts are left out.</text>
+<text x="550" y="70" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">How much bigger (calculated)</text>
+<path d="M590,380L905,380" stroke="#cfd8e0" stroke-width="1"/>
+<text x="581" y="384" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0 dB</text>
+<path d="M590,317.692L905,317.692" stroke="#cfd8e0" stroke-width="1"/>
+<text x="581" y="321.692" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">3</text>
+<path d="M590,255.385L905,255.385" stroke="#cfd8e0" stroke-width="1"/>
+<text x="581" y="259.385" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">6</text>
+<path d="M590,193.077L905,193.077" stroke="#cfd8e0" stroke-width="1"/>
+<text x="581" y="197.077" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">9</text>
+<path d="M590,130.769L905,130.769" stroke="#cfd8e0" stroke-width="1"/>
+<text x="581" y="134.769" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">12</text>
+<text x="590" y="96" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874"></text>
+<path d="M590,380L905,380" stroke="#5b6874" stroke-width="1"/>
+<text x="590" y="399" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">100 k</text>
+<text x="747.5" y="399" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">50 k</text>
+<text x="873.5" y="399" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">10 k</text>
+<text x="905" y="399" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<text x="905" y="420" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">resistance of the knob, turning it up →</text>
+<polyline points="590,363.3 591.6,363.3 593.1,363.2 594.7,363.1 596.3,363 597.9,362.9 599.5,362.9 601,362.8 602.6,362.7 604.2,362.6 605.8,362.5 607.3,362.4 608.9,362.4 610.5,362.3 612,362.2 613.6,362.1 615.2,362 616.8,361.9 618.4,361.8 619.9,361.7 621.5,361.6 623.1,361.5 624.6,361.4 626.2,361.3 627.8,361.3 629.4,361.2 631,361.1 632.5,361 634.1,360.9 635.7,360.7 637.2,360.6 638.8,360.5 640.4,360.4 642,360.3 643.5,360.2 645.1,360.1 646.7,360 648.3,359.9 649.9,359.8 651.4,359.7 653,359.5 654.6,359.4 656.1,359.3 657.7,359.2 659.3,359.1 660.9,359 662.5,358.8 664,358.7 665.6,358.6 667.2,358.4 668.8,358.3 670.3,358.2 671.9,358.1 673.5,357.9 675,357.8 676.6,357.6 678.2,357.5 679.8,357.4 681.4,357.2 682.9,357.1 684.5,356.9 686.1,356.8 687.6,356.6 689.2,356.5 690.8,356.3 692.4,356.2 694,356 695.5,355.8 697.1,355.7 698.7,355.5 700.2,355.4 701.8,355.2 703.4,355 705,354.8 706.5,354.7 708.1,354.5 709.7,354.3 711.3,354.1 712.9,353.9 714.4,353.7 716,353.5 717.6,353.3 719.1,353.1 720.7,352.9 722.3,352.7 723.9,352.5 725.5,352.3 727,352.1 728.6,351.9 730.2,351.7 731.8,351.4 733.3,351.2 734.9,351 736.5,350.7 738,350.5 739.6,350.3 741.2,350 742.8,349.8 744.4,349.5 745.9,349.2 747.5,349 749.1,348.7 750.6,348.4 752.2,348.2 753.8,347.9 755.4,347.6 757,347.3 758.5,347 760.1,346.7 761.7,346.4 763.2,346.1 764.8,345.7 766.4,345.4 768,345.1 769.5,344.7 771.1,344.4 772.7,344 774.3,343.7 775.9,343.3 777.4,342.9 779,342.5 780.6,342.1 782.1,341.7 783.7,341.3 785.3,340.9 786.9,340.5 788.5,340 790,339.6 791.6,339.1 793.2,338.6 794.8,338.2 796.3,337.7 797.9,337.2 799.5,336.6 801,336.1 802.6,335.6 804.2,335 805.8,334.4 807.4,333.8 808.9,333.2 810.5,332.6 812.1,332 813.6,331.3 815.2,330.7 816.8,330 818.4,329.3 820,328.5 821.5,327.8 823.1,327 824.7,326.2 826.2,325.4 827.8,324.6 829.4,323.7 831,322.8 832.5,321.9 834.1,320.9 835.7,319.9 837.3,318.9 838.9,317.8 840.4,316.7 842,315.6 843.6,314.4 845.1,313.2 846.7,311.9 848.3,310.6 849.9,309.2 851.5,307.7 853,306.2 854.6,304.7 856.2,303.1 857.8,301.4 859.3,299.6 860.9,297.7 862.5,295.7 864,293.7 865.6,291.5 867.2,289.3 868.8,286.9 870.4,284.3 871.9,281.7 873.5,278.9 875.1,275.9 876.7,272.7 878.2,269.3 879.8,265.6 881.4,261.8 883,257.6 884.5,253.1 886.1,248.3 887.7,243.1 889.2,237.4 890.8,231.2 892.4,224.3 894,216.8 895.5,208.5 897.1,199.2 898.7,188.8 900.3,176.9 901.9,163.2 903.4,147.3 905,128.6" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="590" cy="363.331" r="4" fill="#3b8fc6"/>
+<text x="598" y="351.331" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">1.1 times</text>
+<circle cx="747.5" cy="348.981" r="4" fill="#3b8fc6"/>
+<text x="747.5" y="334.981" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">1.2 times</text>
+<circle cx="873.5" cy="278.852" r="4" fill="#3b8fc6"/>
+<text x="863.5" y="270.852" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">1.75 times</text>
+<circle cx="905" cy="128.552" r="4" fill="#3b8fc6"/>
+<text x="895" y="121.552" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">4 times</text>
+</svg>

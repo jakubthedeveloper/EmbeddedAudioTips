@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">A peak too short to see, a light long enough to see</title>
+<desc id="description">Left: one top of a 1 kHz tone at -2 dBFS drawn as single samples. Only 7 samples, about 0.15 milliseconds, are above the line at -3 dBFS. Right: the light on a scale of 300 milliseconds. Without a hold it would be on for about 10 ms, one round of the program that drives it. With the hold it is on for at least 150 ms. With a second peak 100 ms after the first it is on for at least 250 ms, because each peak starts the 150 ms again. Calculated.</desc>
+<rect width="900" height="430" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">A peak too short to see, a light long enough to see</text>
+<text x="24" y="72" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">The peak, half a millisecond</text>
+<path d="M70,105L360,105" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="109" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<text x="70" y="91" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874"></text>
+<polyline points="70,172.172 360,172.172" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="61" y="177.172" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">-3</text>
+<path d="M70,335L360,335" stroke="#5b6874" stroke-width="1"/>
+<text x="70" y="354" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<text x="215" y="354" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0.25</text>
+<text x="360" y="354" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0.5 ms</text>
+<circle cx="70.0" cy="335.0" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="83.2" cy="309.1" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="96.3" cy="283.6" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="109.5" cy="259.3" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="122.6" cy="236.4" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="135.8" cy="215.6" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="148.9" cy="197.2" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="162.1" cy="181.5" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="175.2" cy="169.0" r="5" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="188.4" cy="159.9" r="5" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="201.5" cy="154.2" r="5" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="214.7" cy="152.3" r="5" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="227.8" cy="154.1" r="5" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="241.0" cy="159.5" r="5" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="254.1" cy="168.5" r="5" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="267.3" cy="180.8" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="280.4" cy="196.3" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="293.6" cy="214.6" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="306.7" cy="235.3" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="319.9" cy="258.1" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="333.0" cy="282.4" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="346.2" cy="307.8" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="359.3" cy="333.7" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="215" y="235" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">7 samples above</text>
+<text x="215" y="253.2" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">the line, 0.15 ms</text>
+<text x="440" y="72" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">The light, 300 milliseconds</text>
+<text x="440" y="122" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">No hold: about 10 ms, one round of the program</text>
+<polyline points="440,162 860,162" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="468" y="140" width="14" height="22" fill="#d03a4b"/>
+<path d="M468,163l-6,11h12z" fill="#26303a"/>
+<text x="440" y="200" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">150 ms hold, my box: at least 150 ms</text>
+<polyline points="440,240 860,240" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="468" y="218" width="210" height="22" fill="#d03a4b"/>
+<path d="M468,241l-6,11h12z" fill="#26303a"/>
+<text x="440" y="278" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">150 ms hold, two peaks 100 ms apart: at least 250 ms</text>
+<polyline points="440,318 860,318" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="468" y="296" width="350" height="22" fill="#d03a4b"/>
+<path d="M468,319l-6,11h12z" fill="#26303a"/>
+<path d="M608,319l-6,11h12z" fill="#26303a"/>
+<path d="M440,335L860,335" stroke="#5b6874" stroke-width="1"/>
+<text x="440" y="354" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<text x="580" y="354" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">100</text>
+<text x="720" y="354" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">200</text>
+<text x="860" y="354" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">300 ms</text>
+<path d="M447,377l-6,11h12z" fill="#26303a"/>
+<text x="462" y="388" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">a peak</text>
+<rect x="540" y="377" width="30" height="12" fill="#d03a4b"/>
+<text x="578" y="388" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">the light is on</text>
+<text x="24" y="415" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Calculated for one top of a 1 kHz tone at -2 dBFS, 44,100 samples a second. Levels in dBFS.</text>
+</svg>

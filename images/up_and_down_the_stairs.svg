@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 450" width="940" height="450" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">A capacitor at every change of floor</title>
+<desc id="description">The steady voltage under the voice, drawn as two floors: 4.9 V upstairs and 0 V downstairs. The voice comes in at the input jack at 0 V, goes up through 100 nF to GAIN at 4.9 V and stays there to SUM, with no capacitor between them. It goes down through 10 uF to the VOLUME knob at 0 V, up through 1 uF to OUTPUT at 4.9 V and down through 10 uF to the output jack at 0 V. The way to the codec goes down through 1 uF, and the way back goes up through 1 uF to SUM. 4.9 V was measured. 0 V comes from the circuit and was not checked at the codec&#x27;s output. Resistors are left out, also the 12 k and 15 k that protect the codec.</desc>
+<rect width="940" height="450" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">A capacitor at every change of floor</text>
+<path d="M80,140H920" stroke="#cfd8e0" stroke-width="10"/>
+<text x="24" y="145" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">4.9 V</text>
+<path d="M80,340H920" stroke="#cfd8e0" stroke-width="10"/>
+<text x="24" y="345" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">0 V</text>
+<polyline points="95,340 185,340" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="185,140 530,140" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="530,340 690,340" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="690,140 820,140" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="820,340 905,340" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(905 340) rotate(0)"/>
+<g transform="translate(185 240) rotate(90)"><path d="M-5,0H-5M5,0H5" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="205" y="245" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<polyline points="185,140 185,235" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="185,245 185,340" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="205" y="245" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">100 nF</text>
+<polyline points="185,202 185,190" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(185 190) rotate(-90)"/>
+<g transform="translate(310 240) rotate(90)"><path d="M-5,0H-5M5,0H5" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="330" y="245" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<polyline points="310,140 310,235" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="310,245 310,340" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="290" y="245" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">1 µF</text>
+<polyline points="310,290 310,302" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(310 302) rotate(90)"/>
+<g transform="translate(435 240) rotate(90)"><path d="M-5,0H-5M5,0H5" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="455" y="245" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<polyline points="435,140 435,235" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="435,245 435,340" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="455" y="245" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">1 µF</text>
+<polyline points="435,202 435,190" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(435 190) rotate(-90)"/>
+<g transform="translate(530 240) rotate(90)"><path d="M-5,0H-5M5,0H5" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="550" y="245" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<polyline points="530,140 530,235" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="530,245 530,340" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="550" y="245" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">10 µF</text>
+<polyline points="530,290 530,302" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(530 302) rotate(90)"/>
+<g transform="translate(690 240) rotate(90)"><path d="M-5,0H-5M5,0H5" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="710" y="245" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<polyline points="690,140 690,235" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="690,245 690,340" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="710" y="245" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">1 µF</text>
+<polyline points="690,202 690,190" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(690 190) rotate(-90)"/>
+<g transform="translate(820 240) rotate(90)"><path d="M-5,0H-5M5,0H5" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="840" y="245" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<polyline points="820,140 820,235" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="820,245 820,340" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="840" y="245" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">10 µF</text>
+<polyline points="820,290 820,302" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(820 302) rotate(90)"/>
+<circle cx="310" cy="140" r="4" fill="#3b8fc6"/>
+<circle cx="435" cy="140" r="4" fill="#3b8fc6"/>
+<rect x="293" y="319" width="158" height="54" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="372" y="343" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Codec, ESP32</text>
+<text x="372" y="361" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">echo and reverb</text>
+<polyline points="98,306 99,303.5 100,301 101,298.8 102,296.8 103,295.2 104,294 105,293.2 106,293 107,293.2 108,294 109,295.2 110,296.8 111,298.8 112,301 113,303.5 114,306 115,308.5 116,311 117,313.2 118,315.2 119,316.8 120,318 121,318.8 122,319 123,318.8 124,318 125,316.8 126,315.2 127,313.2 128,311 129,308.5 130,306 131,303.5 132,301 133,298.8 134,296.8 135,295.2 136,294 137,293.2 138,293 139,293.2 140,294 141,295.2 142,296.8 143,298.8 144,301 145,303.5 146,306 147,308.5 148,311 149,313.2 150,315.2 151,316.8 152,318 153,318.8 154,319 155,318.8 156,318 157,316.8 158,315.2 159,313.2 160,311 161,308.5 162,306" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="130" y="368" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">input jack</text>
+<polyline points="213,106 214,103.5 215,101 216,98.8 217,96.8 218,95.2 219,94 220,93.2 221,93 222,93.2 223,94 224,95.2 225,96.8 226,98.8 227,101 228,103.5 229,106 230,108.5 231,111 232,113.2 233,115.2 234,116.8 235,118 236,118.8 237,119 238,118.8 239,118 240,116.8 241,115.2 242,113.2 243,111 244,108.5 245,106 246,103.5 247,101 248,98.8 249,96.8 250,95.2 251,94 252,93.2 253,93 254,93.2 255,94 256,95.2 257,96.8 258,98.8 259,101 260,103.5 261,106 262,108.5 263,111 264,113.2 265,115.2 266,116.8 267,118 268,118.8 269,119 270,118.8 271,118 272,116.8 273,115.2 274,113.2 275,111 276,108.5 277,106" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="245" y="80" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">GAIN</text>
+<polyline points="450,106 451,103.5 452,101 453,98.8 454,96.8 455,95.2 456,94 457,93.2 458,93 459,93.2 460,94 461,95.2 462,96.8 463,98.8 464,101 465,103.5 466,106 467,108.5 468,111 469,113.2 470,115.2 471,116.8 472,118 473,118.8 474,119 475,118.8 476,118 477,116.8 478,115.2 479,113.2 480,111 481,108.5 482,106 483,103.5 484,101 485,98.8 486,96.8 487,95.2 488,94 489,93.2 490,93 491,93.2 492,94 493,95.2 494,96.8 495,98.8 496,101 497,103.5 498,106 499,108.5 500,111 501,113.2 502,115.2 503,116.8 504,118 505,118.8 506,119 507,118.8 508,118 509,116.8 510,115.2 511,113.2 512,111 513,108.5 514,106" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="482" y="80" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">SUM</text>
+<polyline points="578,306 579,303.5 580,301 581,298.8 582,296.8 583,295.2 584,294 585,293.2 586,293 587,293.2 588,294 589,295.2 590,296.8 591,298.8 592,301 593,303.5 594,306 595,308.5 596,311 597,313.2 598,315.2 599,316.8 600,318 601,318.8 602,319 603,318.8 604,318 605,316.8 606,315.2 607,313.2 608,311 609,308.5 610,306 611,303.5 612,301 613,298.8 614,296.8 615,295.2 616,294 617,293.2 618,293 619,293.2 620,294 621,295.2 622,296.8 623,298.8 624,301 625,303.5 626,306 627,308.5 628,311 629,313.2 630,315.2 631,316.8 632,318 633,318.8 634,319 635,318.8 636,318 637,316.8 638,315.2 639,313.2 640,311 641,308.5 642,306" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="610" y="368" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">VOLUME knob</text>
+<polyline points="723,106 724,103.5 725,101 726,98.8 727,96.8 728,95.2 729,94 730,93.2 731,93 732,93.2 733,94 734,95.2 735,96.8 736,98.8 737,101 738,103.5 739,106 740,108.5 741,111 742,113.2 743,115.2 744,116.8 745,118 746,118.8 747,119 748,118.8 749,118 750,116.8 751,115.2 752,113.2 753,111 754,108.5 755,106 756,103.5 757,101 758,98.8 759,96.8 760,95.2 761,94 762,93.2 763,93 764,93.2 765,94 766,95.2 767,96.8 768,98.8 769,101 770,103.5 771,106 772,108.5 773,111 774,113.2 775,115.2 776,116.8 777,118 778,118.8 779,119 780,118.8 781,118 782,116.8 783,115.2 784,113.2 785,111 786,108.5 787,106" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="755" y="80" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">OUTPUT</text>
+<polyline points="830,306 831,303.5 832,301 833,298.8 834,296.8 835,295.2 836,294 837,293.2 838,293 839,293.2 840,294 841,295.2 842,296.8 843,298.8 844,301 845,303.5 846,306 847,308.5 848,311 849,313.2 850,315.2 851,316.8 852,318 853,318.8 854,319 855,318.8 856,318 857,316.8 858,315.2 859,313.2 860,311 861,308.5 862,306 863,303.5 864,301 865,298.8 866,296.8 867,295.2 868,294 869,293.2 870,293 871,293.2 872,294 873,295.2 874,296.8 875,298.8 876,301 877,303.5 878,306 879,308.5 880,311 881,313.2 882,315.2 883,316.8 884,318 885,318.8 886,319 887,318.8 888,318 889,316.8 890,315.2 891,313.2 892,311 893,308.5 894,306" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="862" y="368" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">output jack</text>
+<text x="24" y="412" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">4.9 V: measured. 0 V: from the circuit, but not checked at the codec&#x27;s output. Resistors are left out, also the 12 k and</text>
+<text x="24" y="430.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">15 k that protect the codec. The small waves show where the voice is, not how big it is.</text>
+</svg>

@@ -61,7 +61,7 @@ Now the box builds its effects again after the self-check. In the computer test,
 
 Samplotron can't play before its samples are loaded anyway, so it costs nothing to keep it muted until then. And if the audio fails to start, the output stays muted.
 
-Later I moved the Samplotron output to the headphone socket, which doesn't need the speaker amplifier, so now the amplifier stays off for good. DubVoxBox keeps it off too. RudeBox still uses it and switches it on as the last step.
+Later I moved the Samplotron output to [the headphone socket](08-speaker-terminals-are-not-a-line-output.md), which doesn't need the speaker amplifier, so now the amplifier stays off for good. DubVoxBox keeps it off too. RudeBox still uses it and switches it on as the last step.
 
 ## Check it on your bench
 

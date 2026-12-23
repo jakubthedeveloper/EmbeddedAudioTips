@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The microphone is gone, its parts are not</title>
+<desc id="description">Simplified circuit, ESP32 Audio Kit V2.2, right channel. My signal goes through 12k, with 15k to ground, into LINE IN and through a capacitor to the module pin LINEINR. Inside the module that pin is joined to the pin MIC2N, and both go to the same codec input. From MIC2N a capacitor, most likely C20, and the resistors R44 and R45 lead to ground. High tones leak away there, and removing that capacitor was the fix. The microphone capsule between them, drawn in grey, had been removed long before.</desc>
+<rect width="900" height="470" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The microphone is gone, its parts are not</text>
+<text x="24" y="58" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Right channel of the ESP32 Audio Kit V2.2, simplified</text>
+<circle cx="85" cy="125" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="72" y="130" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">My</text>
+<text x="72" y="148.2" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">signal</text>
+<polyline points="90,125 150,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(190 125) rotate(0)"><path d="M-40,0H-22M22,0H40" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="190" y="103" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">12k</text>
+<polyline points="230,125 380,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="260" cy="125" r="4" fill="#3b8fc6"/>
+<g transform="translate(260 175) rotate(90)"><path d="M-50,0H-22M22,0H50" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="280" y="180" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">15k</text>
+<path d="M260,225v10M246,235h28M251,240h18M256,245h8" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="385" cy="125" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="398" y="130" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<text x="385" y="107" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">LINE IN</text>
+<polyline points="390,125 450,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(480 125) rotate(0)"><path d="M-30,0H-5M5,0H30" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="480" y="103" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">C13</text>
+<polyline points="510,125 600,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<rect x="600" y="80" width="276" height="235" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="738" y="104" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Inside the module</text>
+<polyline points="600,125 720,125 720,200" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="600,280 720,280 720,200" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="720" cy="200" r="4" fill="#3b8fc6"/>
+<polyline points="720,200 765,200" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(765 200) rotate(0)"/>
+<rect x="767" y="172" width="96" height="56" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="815" y="197" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">codec</text>
+<text x="815" y="215" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">one input</text>
+<circle cx="600" cy="125" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="587" y="130" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<circle cx="600" cy="280" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="587" y="285" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<text x="612" y="147" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">LINEINR</text>
+<text x="612" y="302" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">MIC2N</text>
+<polyline points="595,280 550,280" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(510 280) rotate(180)"><path d="M-40,0H-5M5,0H40" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="510" y="258" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a"></text>
+<text x="510" y="238" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">most likely C20</text>
+<text x="510" y="256.2" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">removing it was the fix</text>
+<polyline points="470,280 420,280" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="420" cy="280" r="4" fill="#3b8fc6"/>
+<g transform="translate(420 327.5) rotate(90)"><path d="M-47.5,0H-22M22,0H47.5" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="440" y="332.5" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">R44, R45</text>
+<path d="M420,375v10M406,385h28M411,390h18M416,395h8" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M416,280H335" fill="none" stroke="#5b6874" stroke-width="2" stroke-dasharray="3 5"/><circle cx="310" cy="280" r="25" fill="none" stroke="#5b6874" stroke-width="2" stroke-dasharray="3 5"/>
+<text x="272" y="276" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">microphone MIC2:</text>
+<text x="272" y="294.2" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">removed long before</text>
+<text x="545" y="352" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">High tones pass the capacitor easily</text>
+<text x="545" y="370.2" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">and leak to ground. Low tones mostly stay.</text>
+<text x="24" y="448" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The order of the parts comes from the board&#x27;s schematic. Some of the microphone&#x27;s other parts are left out.</text>
+</svg>

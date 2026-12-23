@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="940" height="500" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The multimeter check: almost every pin at the reference</title>
+<desc id="description">A TL074 in a 14-pin case seen from above, notch at the top, the box on, no sound playing, a meter on DC volts and its black probe on ground. Left side from the top: pins 1 and 2 (GAIN) about 4.9 V, pin 3 (its input) reads lower because the meter loads it, pin 4 is the supply, 8.85 V, pin 5 about 4.9 V, pin 6 (SUM) 4.86 V, pin 7 about 4.9 V. Right side from the top: pins 14, 13 and 12 (REFERENCE) 4.90 V at pin 14, pin 11 ground, 0 V, pins 10, 9 and 8 (OUTPUT) about 4.9 V. Measured in my box: the supply, the reference and pin 6. The others are what the circuit should give.</desc>
+<rect width="940" height="500" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The multimeter check: almost every pin at the reference</text>
+<rect x="380" y="82" width="180" height="336" rx="8" fill="#ffffff" stroke="#26303a" stroke-width="2"/><path d="M455,82a15,15 0 0 0 30,0" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
+<text x="470" y="252" font-size="18" font-weight="600" text-anchor="middle" fill="#26303a">TL074</text>
+<text x="470" y="274" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">from above</text>
+<polyline points="380,106 354,106" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="390" y="111" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">1</text>
+<text x="344" y="111" font-size="16" font-weight="600" text-anchor="end" fill="#26303a">about 4.9 V</text>
+<text x="200" y="111" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">GAIN</text>
+<polyline points="380,154 354,154" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="390" y="159" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">2</text>
+<text x="344" y="159" font-size="16" font-weight="600" text-anchor="end" fill="#26303a">about 4.9 V</text>
+<text x="200" y="159" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">GAIN</text>
+<polyline points="380,202 354,202" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="390" y="207" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">3</text>
+<text x="344" y="207" font-size="16" font-weight="600" text-anchor="end" fill="#26303a">reads a bit lower</text>
+<text x="200" y="207" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">GAIN input</text>
+<polyline points="380,250 354,250" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="390" y="255" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">4</text>
+<text x="344" y="255" font-size="16" font-weight="600" text-anchor="end" fill="#2f4a63">8.85 V *</text>
+<text x="200" y="255" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">supply</text>
+<polyline points="380,298 354,298" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="390" y="303" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">5</text>
+<text x="344" y="303" font-size="16" font-weight="600" text-anchor="end" fill="#26303a">about 4.9 V</text>
+<text x="200" y="303" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">reference for SUM</text>
+<polyline points="380,346 354,346" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="390" y="351" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">6</text>
+<text x="344" y="351" font-size="16" font-weight="600" text-anchor="end" fill="#26303a">4.86 V *</text>
+<text x="200" y="351" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">SUM</text>
+<polyline points="380,394 354,394" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="390" y="399" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">7</text>
+<text x="344" y="399" font-size="16" font-weight="600" text-anchor="end" fill="#26303a">about 4.9 V</text>
+<text x="200" y="399" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">SUM</text>
+<polyline points="560,394 586,394" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="550" y="399" font-size="14" font-weight="600" text-anchor="end" fill="#26303a">8</text>
+<text x="596" y="399" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">about 4.9 V</text>
+<text x="740" y="399" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">OUTPUT</text>
+<polyline points="560,346 586,346" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="550" y="351" font-size="14" font-weight="600" text-anchor="end" fill="#26303a">9</text>
+<text x="596" y="351" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">about 4.9 V</text>
+<text x="740" y="351" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">OUTPUT</text>
+<polyline points="560,298 586,298" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="550" y="303" font-size="14" font-weight="600" text-anchor="end" fill="#26303a">10</text>
+<text x="596" y="303" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">about 4.9 V</text>
+<text x="740" y="303" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">reference for OUTPUT</text>
+<polyline points="560,250 586,250" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="550" y="255" font-size="14" font-weight="600" text-anchor="end" fill="#26303a">11</text>
+<text x="596" y="255" font-size="16" font-weight="600" text-anchor="start" fill="#2f4a63">0 V</text>
+<text x="740" y="255" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">ground</text>
+<polyline points="560,202 586,202" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="550" y="207" font-size="14" font-weight="600" text-anchor="end" fill="#26303a">12</text>
+<text x="596" y="207" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">about 4.9 V</text>
+<text x="740" y="207" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">REFERENCE input</text>
+<polyline points="560,154 586,154" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="550" y="159" font-size="14" font-weight="600" text-anchor="end" fill="#26303a">13</text>
+<text x="596" y="159" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">about 4.9 V</text>
+<text x="740" y="159" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">REFERENCE</text>
+<polyline points="560,106 586,106" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="550" y="111" font-size="14" font-weight="600" text-anchor="end" fill="#26303a">14</text>
+<text x="596" y="111" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">4.90 V *</text>
+<text x="740" y="111" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">REFERENCE</text>
+<text x="24" y="446" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Box on, DC volts, black probe on ground, no sound.   * measured in my box; the rest is what the circuit should give.</text>
+<text x="24" y="470" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">Touch one pin at a time. A slip between pins 3 and 4 or 4 and 5 joins them to the supply.</text>
+</svg>

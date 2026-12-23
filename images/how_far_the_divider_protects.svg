@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The divider protects only up to a known voltage</title>
+<desc id="description">A calculated chart of the highest voltage at the codec input against the highest voltage before the protection, from 0 to 6 volts, both counted from rest. The limit of the codec input is 1.95 volts. The two clamps stay at about 0.3 volts all the way. The divider rises in a straight line. If the op-amp stops 1.5 volts above ground, which is assumed, it pushes 3.4 volts and the codec gets 1.4 volts. If it goes all the way to ground, it pushes 4.9 volts and the codec gets about 2.0 volts, slightly over the limit. The limit is reached at 4.7 volts with the codec&#x27;s own 20 kilohms, and at 3.5 volts without them, shown as a thinner line.</desc>
+<rect width="900" height="560" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The divider protects only up to a known voltage</text>
+<path d="M90,440L640,440" stroke="#cfd8e0" stroke-width="1"/>
+<text x="81" y="444" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<path d="M90,350L640,350" stroke="#cfd8e0" stroke-width="1"/>
+<text x="81" y="354" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">1 V</text>
+<path d="M90,260L640,260" stroke="#cfd8e0" stroke-width="1"/>
+<text x="81" y="264" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">2 V</text>
+<path d="M90,170L640,170" stroke="#cfd8e0" stroke-width="1"/>
+<text x="81" y="174" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">3 V</text>
+<text x="90" y="156" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">highest voltage at the codec input</text>
+<path d="M90,440L640,440" stroke="#5b6874" stroke-width="1"/>
+<text x="90" y="459" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<text x="181.667" y="459" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">1 V</text>
+<text x="273.333" y="459" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">2 V</text>
+<text x="365" y="459" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">3 V</text>
+<text x="456.667" y="459" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">4 V</text>
+<text x="548.333" y="459" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">5 V</text>
+<text x="640" y="459" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">6 V</text>
+<text x="640" y="480" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">highest voltage before the protection</text>
+<polyline points="401.667,440 401.667,112" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="407.667" y="80" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">3.4 V, assumed: the op-amp</text>
+<text x="407.667" y="98.2" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">stops 1.5 V above ground</text>
+<polyline points="539.167,440 539.167,112" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="533.167" y="80" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">4.9 V: the op-amp goes</text>
+<text x="533.167" y="98.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">all the way to ground</text>
+<polyline points="90,264.5 640,264.5" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="652" y="269.5" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">limit, 1.95 V</text>
+<path d="M90,440L585,170" stroke="#3b8fc6" stroke-width="1"/>
+<text x="595" y="175" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">divider without the codec&#x27;s 20 kΩ</text>
+<polyline points="90,440 640,215" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="652" y="220" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">divider with the codec&#x27;s 20 kΩ</text>
+<polyline points="90,440 94.6,437.3 99.2,434.7 103.8,432.3 108.3,430.3 112.9,428.6 117.5,427.2 122.1,426.1 126.7,425.2 131.2,424.4 135.8,423.8 140.4,423.3 145,422.8 149.6,422.4 154.2,422 158.8,421.7 163.3,421.3 167.9,421.1 172.5,420.8 177.1,420.5 181.7,420.3 186.2,420.1 190.8,419.9 195.4,419.7 200,419.5 204.6,419.4 209.2,419.2 213.8,419 218.3,418.9 222.9,418.8 227.5,418.6 232.1,418.5 236.7,418.4 241.2,418.2 245.8,418.1 250.4,418 255,417.9 259.6,417.8 264.2,417.7 268.8,417.6 273.3,417.5 277.9,417.4 282.5,417.3 287.1,417.2 291.7,417.1 296.2,417.1 300.8,417 305.4,416.9 310,416.8 314.6,416.7 319.2,416.7 323.8,416.6 328.3,416.5 332.9,416.5 337.5,416.4 342.1,416.3 346.7,416.3 351.2,416.2 355.8,416.1 360.4,416.1 365,416 369.6,416 374.2,415.9 378.8,415.8 383.3,415.8 387.9,415.7 392.5,415.7 397.1,415.6 401.7,415.6 406.3,415.5 410.8,415.5 415.4,415.4 420,415.4 424.6,415.3 429.2,415.3 433.8,415.2 438.3,415.2 442.9,415.1 447.5,415.1 452.1,415 456.7,415 461.2,415 465.8,414.9 470.4,414.9 475,414.8 479.6,414.8 484.2,414.8 488.8,414.7 493.3,414.7 497.9,414.6 502.5,414.6 507.1,414.6 511.7,414.5 516.2,414.5 520.8,414.4 525.4,414.4 530,414.4 534.6,414.3 539.2,414.3 543.8,414.3 548.3,414.2 552.9,414.2 557.5,414.2 562.1,414.1 566.7,414.1 571.2,414.1 575.8,414 580.4,414 585,414 589.6,413.9 594.2,413.9 598.8,413.9 603.3,413.9 607.9,413.8 612.5,413.8 617.1,413.8 621.7,413.7 626.2,413.7 630.8,413.7 635.4,413.6 640,413.6" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="652" y="418.622" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">two clamps</text>
+<circle cx="411.75" cy="264.5" r="4" fill="#2f4a63"/>
+<text x="391.667" y="252.5" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">3.5 V: the limit without the 20 kΩ</text>
+<circle cx="519" cy="264.5" r="4" fill="#2f4a63"/>
+<text x="549.167" y="288.5" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">4.7 V: the limit with the codec&#x27;s 20 kΩ</text>
+<text x="549.167" y="306.7" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">4.9 V: about 2.0 V, slightly over</text>
+<circle cx="401.667" cy="312.5" r="4" fill="#3b8fc6"/>
+<text x="413.667" y="330.5" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">1.4 V</text>
+<circle cx="539.167" cy="256.25" r="4" fill="#3b8fc6"/>
+<text x="24" y="504" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Calculated for 12 kΩ in series, 15 kΩ to ground and an op-amp that rests at 4.90 V, with BAT85S diodes as the</text>
+<text x="24" y="522.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">example. Peaks counted from rest. The limit is for an ES8388 that is switched on, with a 3.3 V supply and its</text>
+<text x="24" y="540.4" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">input resting at 1.65 V.</text>
+</svg>

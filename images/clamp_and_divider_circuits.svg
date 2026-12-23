@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Two ways to keep a codec input safe</title>
+<desc id="description">Two simplified circuits. For the drum pad, the pad tip goes through 100 kilohms to a point from which 10 kilohms and two Schottky diodes in opposite directions go to ground, and then through 100 nanofarads to LINE IN. The diodes open at about 0.2 to 0.3 volts. For the voice, the op-amp goes through 1 microfarad, with the plus side to the op-amp, and 12 kilohms to a point from which 15 kilohms go to ground, and then to LINE IN. The codec gets about 42 percent of the voltage, quiet or loud. In both, the board&#x27;s own capacitor stands between LINE IN and the codec. The capacitors block the steady voltage. Never connect the divider straight to the codec pin. The pad&#x27;s 1 nanofarad filter is left out. The diode voltage and the 42 percent, which includes the codec&#x27;s own 20 kilohms, are calculated.</desc>
+<rect width="900" height="580" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Two ways to keep a codec input safe</text>
+<text x="24" y="72" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Drum pad: two clamps</text>
+<g transform="translate(185 126) rotate(0)"><path d="M-35,0H-22M22,0H35" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="185" y="104" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">100 kΩ</text>
+<g transform="translate(525 126) rotate(0)"><path d="M-30,0H-5M5,0H30" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="525" y="104" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">100 nF</text>
+<g transform="translate(685 126) rotate(0)"><path d="M-30,0H-5M5,0H30" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="685" y="104" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a"></text>
+<rect x="750" y="104" width="100" height="44" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="800" y="131" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Codec</text>
+<polyline points="120,126 163,126" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="207,126 520,126" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="530,126 680,126" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="690,126 750,126" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(750 126) rotate(0)"/>
+<circle cx="120" cy="126" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="107" y="131" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">Pad tip</text>
+<circle cx="590" cy="126" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="577" y="131" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<text x="590" y="104" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">LINE IN</text>
+<g transform="translate(255 172) rotate(90)"><path d="M-46,0H-22M22,0H46" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="275" y="177" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">10 kΩ</text>
+<g transform="translate(365 172) rotate(90)"><path d="M-46,0H-10M10,0H46" stroke="#26303a" stroke-width="2"/><path d="M-10,-10V10L10,0ZM4,-7V-11H10V11H16V7" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="385" y="177" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<g transform="translate(445 172) rotate(-90)"><path d="M-46,0H-10M10,0H46" stroke="#26303a" stroke-width="2"/><path d="M-10,-10V10L10,0ZM4,-7V-11H10V11H16V7" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="465" y="177" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<polyline points="255,218 445,218" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="255" cy="126" r="4" fill="#3b8fc6"/>
+<circle cx="365" cy="126" r="4" fill="#3b8fc6"/>
+<circle cx="445" cy="126" r="4" fill="#3b8fc6"/>
+<circle cx="365" cy="218" r="4" fill="#26303a"/>
+<path d="M365,218v10M351,228h28M356,233h18M361,238h8" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="490" y="181" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Closed for a small voltage. Open at about</text>
+<text x="490" y="199.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">0.2-0.3 V and send the rest to ground.</text>
+<text x="24" y="312" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Voice: a voltage divider</text>
+<g transform="translate(185 366) rotate(0)"><path d="M-35,0H-5M5,0H35" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="185" y="344" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">1 µF</text>
+<text x="168" y="360" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">+</text>
+<g transform="translate(295 366) rotate(0)"><path d="M-40,0H-22M22,0H40" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="295" y="344" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">12 kΩ</text>
+<g transform="translate(685 366) rotate(0)"><path d="M-30,0H-5M5,0H30" stroke="#26303a" stroke-width="2"/><path d="M-5,-14V14M5,-14V14" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="685" y="344" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a"></text>
+<rect x="750" y="344" width="100" height="44" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="800" y="371" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Codec</text>
+<polyline points="120,366 180,366" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="190,366 273,366" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="317,366 680,366" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="690,366 750,366" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(750 366) rotate(0)"/>
+<circle cx="120" cy="366" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="107" y="371" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">Op-amp</text>
+<circle cx="590" cy="366" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="577" y="371" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<text x="590" y="344" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">LINE IN</text>
+<g transform="translate(445 412) rotate(90)"><path d="M-46,0H-22M22,0H46" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="465" y="417" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">15 kΩ</text>
+<circle cx="445" cy="366" r="4" fill="#3b8fc6"/>
+<path d="M445,458v10M431,468h28M436,473h18M441,478h8" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="540" y="421" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Always passes the same share, about 42 %,</text>
+<text x="540" y="439.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">of a quiet voice and of a loud one.</text>
+<text x="688" y="104" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">board&#x27;s own</text>
+<text x="688" y="344" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">board&#x27;s own</text>
+<text x="24" y="520" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">Connect the divider on the LINE IN side of the board&#x27;s capacitor, never straight to the codec pin.</text>
+<text x="24" y="546" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Simplified: the pad&#x27;s 1 nF filter is left out. Calculated: the diode voltage, and the 42 %, which includes</text>
+<text x="24" y="564.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">the codec&#x27;s own 20 kΩ.</text>
+</svg>

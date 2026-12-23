@@ -49,7 +49,7 @@ The pitch gave me two good suspects, the audio block and the knob reading. What 
 
 ## Check it on your bench
 
-1. Connect the line or headphone output to a mixer or an audio interface. **Never connect a speaker output, because it can damage the input.** Start with the input level low and your speakers turned down. Don't use a phone held to the speaker, it barely hears 100 Hz.
+1. Connect the line or headphone output to a mixer or an audio interface. **Never connect [a speaker output](08-speaker-terminals-are-not-a-line-output.md), because it can damage the input.** Start with the input level low and your speakers turned down. Don't use a phone held to the speaker, it barely hears 100 Hz.
 2. Record 10 seconds of the hum with nothing playing. Write down every knob position and how the device is powered.
 3. Record 10 more seconds with the device off and the cable still in. Tones that stay do not come from the running device.
 4. Look at the spectrum, a graph of how strong each frequency is. In Audacity, which is free, select the hum and open *Analyze -> Plot Spectrum*. Set *Size* to 65536 and *Axis* to *Log frequency*, which gives low tones more room. Point near a peak and read *Peak*, not *Cursor*, which only follows your mouse.

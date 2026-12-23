@@ -44,7 +44,7 @@ A late copy can also get in through a reverb. Many reverbs have a dry/wet mix an
 
 The analog path has its price:
 
-- It needs its own small board, with the gain, the sum and the volume.
+- It needs [its own small board](11-board-between-microphone-and-esp32.md), with the gain, the sum and the volume.
 - The program can't change the voice. TONE filters only the effects, and the limit that protects the effects from getting too loud doesn't protect the voice.
 - It doesn't keep the noise of the processor out, because the echo wire still joins the voice at SUM. That is how [the hum from my own code](01-hum-from-my-own-code.md) got to the output.
 

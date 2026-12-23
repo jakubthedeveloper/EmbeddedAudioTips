@@ -6,7 +6,7 @@
 
 DubVoxBox is my echo box for voice and melodica. It used to be quiet, and then I recorded a hum at the output.
 
-The first question is always the same: what did I change since it was last quiet? I had fitted a smaller resistor where the echo joins the voice, which makes everything on that wire 15.7 dB louder (calculated), noise included.
+The first question is always the same: what did I change since it was last quiet? I had fitted a smaller resistor where the echo joins the voice, which makes everything on that wire 15.7 dB louder (calculated), noise included. Why the echo was too quiet in the first place is in [The microphone hiding on my line input](14-microphone-on-my-line-input.md).
 
 Here I look for the source by removing parts. The pitch of a hum is a good hint too, and that is described in [What is that hum?](02-what-is-that-hum.md).
 
@@ -16,7 +16,7 @@ Think of the box as a chain from the input to the mixer:
 
 input -> GAIN -> SUM -> VOLUME -> mixer
 
-The direct voice stays on this analog path the whole way. After GAIN a copy goes to the Audio Kit, a ready-made board with the ESP32 (the processor that makes the echo) and the codec (the chip that turns sound into numbers and back), and the echo joins the voice again at SUM.
+The direct voice stays on this analog path the whole way. After GAIN a copy goes to the Audio Kit, a ready-made board with the ESP32 (the processor that makes the echo) and the codec (the chip that turns sound into numbers and back), and the echo joins the voice again at SUM. How the analog part works is in [The little board between a microphone and an ESP32](11-board-between-microphone-and-esp32.md).
 
 Each test cuts or silences one place. If the hum stops, it needed that part. If it stays, it can live without it.
 
@@ -103,7 +103,7 @@ Does not rule out: anything inside the box
 **Smaller cuts** that did not change the hum:
 
 - one of the ground wires to the ESP32 removed,
-- the ground of J2 separated from the ground of the box, so a ground loop (two ground paths forming a ring) through J2 was not the cause,
+- the ground of J2 separated from the ground of the box, so a [ground loop](06-ground-loop-with-the-mixer.md) (two ground paths forming a ring) through J2 was not the cause,
 - both channels of J2 driven by the firmware.
 
 Don't copy the two ground cuts, for the reason in the safety list above.

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">What the microphone&#x27;s parts take from the signal</title>
+<desc id="description">Bars of the level lost at 4 kHz to the parts of the microphone MIC2, by the resistance in front of LINE IN: about 100 Ω 0.5 dB, 1 kΩ 4 dB, 6.7 kΩ 14 dB, 10 kΩ 16 dB. Calculated: 90 nF and 1.7k in series to ground, a model fitted to my measurements. At 6.7k, which is my box with its 12k and 15k, 13.9 dB was measured. The higher the resistance, the more is lost.</desc>
+<rect width="900" height="440" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">What the microphone&#x27;s parts take from the signal</text>
+<text x="24" y="58" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Calculated: 90 nF and 1.7k in series to ground, a model fitted to my measurements.</text>
+<path d="M80,330L870,330" stroke="#cfd8e0" stroke-width="1"/>
+<text x="71" y="334" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<path d="M80,286.4L870,286.4" stroke="#cfd8e0" stroke-width="1"/>
+<text x="71" y="290.4" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">4</text>
+<path d="M80,242.8L870,242.8" stroke="#cfd8e0" stroke-width="1"/>
+<text x="71" y="246.8" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">8</text>
+<path d="M80,199.2L870,199.2" stroke="#cfd8e0" stroke-width="1"/>
+<text x="71" y="203.2" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">12</text>
+<path d="M80,155.6L870,155.6" stroke="#cfd8e0" stroke-width="1"/>
+<text x="71" y="159.6" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">16</text>
+<path d="M80,112L870,112" stroke="#cfd8e0" stroke-width="1"/>
+<text x="71" y="116" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">20</text>
+<text x="80" y="98" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Level lost at 4 kHz, dB</text>
+<path d="M138.75,330V328.914q0,-4 4,-4H214.75q4,0 4,4V330Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="178.75" y="316.914" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">0.5</text>
+<text x="178.75" y="372" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">for example</text>
+<text x="178.75" y="390.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a phone</text>
+<path d="M336.25,330V292.046q0,-4 4,-4H412.25q4,0 4,4V330Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="376.25" y="280.046" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">4</text>
+<text x="376.25" y="372" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874"></text>
+<path d="M533.75,330V186.084q0,-4 4,-4H609.75q4,0 4,4V330Z" fill="#2f4a63" stroke="#2f4a63" stroke-width="1.5"/>
+<text x="573.75" y="174.084" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">14</text>
+<text x="573.75" y="372" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">my box: 12k and 15k</text>
+<text x="573.75" y="390.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">(measured: 13.9)</text>
+<path d="M731.25,330V154.404q0,-4 4,-4H807.25q4,0 4,4V330Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="771.25" y="142.404" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">16</text>
+<text x="771.25" y="372" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874"></text>
+<path d="M80,330L870,330" stroke="#5b6874" stroke-width="1"/>
+<text x="178.75" y="349" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">100 Ω</text>
+<text x="376.25" y="349" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">1 kΩ</text>
+<text x="573.75" y="349" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">6.7 kΩ</text>
+<text x="771.25" y="349" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">10 kΩ</text>
+<text x="475" y="425" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">Resistance of the source, with every resistor on the way to LINE IN</text>
+</svg>

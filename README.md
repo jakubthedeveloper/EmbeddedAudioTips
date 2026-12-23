@@ -23,6 +23,11 @@ You don't need to know all three. Every page starts with what you hear or see, e
 ### Where analog meets digital
 
 - 10 [Keep the voice analog, make only the echo digital](tips/10-keep-the-voice-analog.md): what a late copy does to a voice, and why my program never sends one.
+- 11 [The little board between a microphone and an ESP32](tips/11-board-between-microphone-and-esp32.md): gain, mixing and volume with one op-amp chip, and the steady voltage that all of it needs.
+- 12 [Can a DI box used backwards be a microphone input?](tips/12-di-box-used-backwards.md): what a passive DI box does in the other direction, and what the input behind it must be like.
+- 13 [How do I protect an input without spoiling the sound?](tips/13-protecting-an-input.md): two diodes are fine for a drum pad, but a voice needs two resistors.
+- 14 [The microphone hiding on my line input](tips/14-microphone-on-my-line-input.md): how the leftover parts of a removed microphone took the high tones out of my echo.
+- 15 [A clip light: comparator or code?](tips/15-clip-light-comparator-or-code.md): why the program drives the overload light, and what that light can't see.
 
 More pages are planned.
 

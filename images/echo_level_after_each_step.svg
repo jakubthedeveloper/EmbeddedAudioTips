@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The echo after each repair</title>
+<desc id="description">Three measured curves of echo level against the direct sound, from 31 Hz to 16 kHz. At the start: -26.9 dB at 31 Hz, -35.1 at 1 kHz, -38.4 at 4 kHz. With a new 20k resistor at the mixing point and the first capacitor removed: -9.8, -18.7 and -22.0, so louder but with the same slope. Removing the second capacitor changed nothing. With the third capacitor removed: -8.5, -7.9 and -8.1, a flat line. A dashed line shows the expected level, about -7 dB, calculated. The capacitors belong to the microphone MIC2 of the audio board, which is missing in this box.</desc>
+<rect width="900" height="520" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The echo after each repair</text>
+<text x="24" y="58" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Measured at the output of the box. A flat line means that all tones come back equally loud.</text>
+<text x="24" y="76.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The capacitors belong to the board&#x27;s microphone MIC2, which is missing in this box.</text>
+<path d="M70,405.778L610,405.778" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="409.778" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">−40</text>
+<path d="M70,337.333L610,337.333" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="341.333" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">−30</text>
+<path d="M70,268.889L610,268.889" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="272.889" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">−20</text>
+<path d="M70,200.444L610,200.444" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="204.444" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">−10</text>
+<path d="M70,132L610,132" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="136" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<text x="70" y="118" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Echo against the direct sound, dB</text>
+<path d="M70,440L610,440" stroke="#5b6874" stroke-width="1"/>
+<text x="87.3772" y="459" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">31 Hz</text>
+<text x="200.015" y="459" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">125 Hz</text>
+<text x="312.003" y="459" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">500 Hz</text>
+<text x="367.997" y="459" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">1 kHz</text>
+<text x="479.985" y="459" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">4 kHz</text>
+<text x="591.974" y="459" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">16 kHz</text>
+<text x="610" y="480" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">low tones on the left, high tones on the right</text>
+<path d="M70,177.9H610" stroke="#26303a" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="604" y="167.9" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">expected: about −7 dB, calculated</text>
+<polyline points="87.4,190.2 144.7,184.7 200,186.8 256,186.8 312,186.8 368,186.1 424,186.8 480,187.4 536,187.4 592,184.7" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="87.4" cy="190.2" r="4" fill="#3b8fc6"/>
+<circle cx="144.7" cy="184.7" r="4" fill="#3b8fc6"/>
+<circle cx="200" cy="186.8" r="4" fill="#3b8fc6"/>
+<circle cx="256" cy="186.8" r="4" fill="#3b8fc6"/>
+<circle cx="312" cy="186.8" r="4" fill="#3b8fc6"/>
+<circle cx="368" cy="186.1" r="4" fill="#3b8fc6"/>
+<circle cx="424" cy="186.8" r="4" fill="#3b8fc6"/>
+<circle cx="480" cy="187.4" r="4" fill="#3b8fc6"/>
+<circle cx="536" cy="187.4" r="4" fill="#3b8fc6"/>
+<circle cx="592" cy="184.7" r="4" fill="#3b8fc6"/>
+<text x="628" y="184.702" font-size="15" font-weight="600" text-anchor="start" fill="#246f9f">3. Third capacitor removed</text>
+<text x="628" y="204.702" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">flat: the high tones are back</text>
+<polyline points="87.4,199.1 200,202.5 312,235.4 368,260 424,274.4 480,282.6 536,281.9 592,275.7" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="87.4" cy="199.1" r="4" fill="#738292"/>
+<circle cx="200" cy="202.5" r="4" fill="#738292"/>
+<circle cx="312" cy="235.4" r="4" fill="#738292"/>
+<circle cx="368" cy="260" r="4" fill="#738292"/>
+<circle cx="424" cy="274.4" r="4" fill="#738292"/>
+<circle cx="480" cy="282.6" r="4" fill="#738292"/>
+<circle cx="536" cy="281.9" r="4" fill="#738292"/>
+<circle cx="592" cy="275.7" r="4" fill="#738292"/>
+<text x="628" y="275.733" font-size="15" font-weight="600" text-anchor="start" fill="#5b6874">2. Louder, same slope</text>
+<text x="628" y="295.733" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">new 20k resistor at the mixing</text>
+<text x="628" y="313.933" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">point, first capacitor removed.</text>
+<text x="628" y="332.133" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Removing the second</text>
+<text x="628" y="350.333" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">changed nothing.</text>
+<polyline points="87.4,316.1 200,316.1 312,349.7 368,372.2 424,387.3 480,394.8 536,392.1 592,395.5" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<circle cx="87.4" cy="316.1" r="4" fill="#2f4a63"/>
+<circle cx="200" cy="316.1" r="4" fill="#2f4a63"/>
+<circle cx="312" cy="349.7" r="4" fill="#2f4a63"/>
+<circle cx="368" cy="372.2" r="4" fill="#2f4a63"/>
+<circle cx="424" cy="387.3" r="4" fill="#2f4a63"/>
+<circle cx="480" cy="394.8" r="4" fill="#2f4a63"/>
+<circle cx="536" cy="392.1" r="4" fill="#2f4a63"/>
+<circle cx="592" cy="395.5" r="4" fill="#2f4a63"/>
+<text x="628" y="395.511" font-size="15" font-weight="600" text-anchor="start" fill="#2f4a63">1. At the start</text>
+<text x="628" y="415.511" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">too quiet, and high tones</text>
+<text x="628" y="433.711" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">lose more than low ones</text>
+</svg>

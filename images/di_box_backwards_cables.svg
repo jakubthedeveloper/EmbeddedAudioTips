@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">From the microphone to the input, step by step</title>
+<desc id="description">A dynamic microphone without phantom power goes through a microphone cable to a female to female XLR adapter, with holes on both sides, because the cable and the XLR of the DI box both end with pins. The adapter goes to the XLR of a passive DI box with its PAD switch off and GROUND LIFT off at the start. A mono jack cable goes from the jack of the DI box to an input with a high impedance, 470,000 ohms in my box, with a GAIN knob turned down at the start. The mixer is turned down too.</desc>
+<rect width="900" height="350" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">From the microphone to the input, step by step</text>
+<rect x="24" y="103" width="128" height="64" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="88" y="132" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Microphone</text>
+<text x="88" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">dynamic</text>
+<rect x="266" y="103" width="128" height="64" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="330" y="132" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">XLR adapter</text>
+<text x="330" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">female to female</text>
+<rect x="480" y="103" width="136" height="64" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="548" y="132" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Passive DI box</text>
+<text x="548" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">backwards</text>
+<rect x="724" y="103" width="152" height="64" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="800" y="132" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Input</text>
+<text x="800" y="150" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">with a GAIN knob</text>
+<polyline points="152,135 266,135" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(266 135) rotate(0)"/>
+<polyline points="394,135 480,135" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(480 135) rotate(0)"/>
+<polyline points="616,135 724,135" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(724 135) rotate(0)"/>
+<text x="209" y="91" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">microphone</text>
+<text x="209" y="109.2" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">cable</text>
+<text x="437" y="123" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">plugs in</text>
+<text x="670" y="91" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">mono</text>
+<text x="670" y="109.2" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">jack cable</text>
+<text x="24" y="205" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Not a microphone</text>
+<text x="24" y="226" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">that needs phantom</text>
+<text x="24" y="244.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">power: a DI box</text>
+<text x="24" y="262.4" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">can&#x27;t pass it on.</text>
+<text x="266" y="205" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Holes on both sides:</text>
+<text x="266" y="226" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">the XLR of my DI box</text>
+<text x="266" y="244.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">has pins, and so has</text>
+<text x="266" y="262.4" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">the cable.</text>
+<text x="480" y="205" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">PAD off,</text>
+<text x="480" y="226" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">or the signal gets</text>
+<text x="480" y="244.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">smaller again.</text>
+<text x="480" y="262.4" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">GROUND LIFT off</text>
+<text x="480" y="280.6" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">at the start.</text>
+<text x="724" y="205" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">High impedance:</text>
+<text x="724" y="226" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">470,000 Ω in my box.</text>
+<text x="724" y="244.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Start with GAIN and</text>
+<text x="724" y="262.4" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">the mixer turned down.</text>
+<text x="24" y="318" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The advice about the switches is general: check the labels on your own DI box.</text>
+</svg>

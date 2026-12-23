@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Five tests, from the output back to the input</title>
+<desc id="description">The path of the echo: direct voice, 12k resistor with 15k to ground, LINE IN, codec and ESP32, mixing point. Test 1: a smaller resistor, 3.6k, at the mixing point made the echo loud enough by ear, but it only hides the loss and adds noise. Test 2: driving both output channels changed nothing. Test 3: the signal was much weaker after the 12k than before it, so the loss is at the input. Test 4: with the power off, an ohmmeter showed 14.69k from LINE IN to ground, so the 15k resistor is fine, but capacitors don&#x27;t show in this test. Test 5: with the ESP32 in reset the signal at LINE IN was just as weak.</desc>
+<rect width="900" height="470" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Five tests, from the output back to the input</text>
+<rect x="29" y="88" width="132" height="74" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="95" y="114" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">direct voice</text>
+<text x="95" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a copy goes</text>
+<text x="95" y="150.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">to the echo</text>
+<polyline points="161,125 203,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(203 125) rotate(0)"/>
+<rect x="204" y="88" width="132" height="74" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="270" y="114" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">12k</text>
+<text x="270" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">and 15k</text>
+<text x="270" y="150.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">to ground</text>
+<polyline points="336,125 378,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(378 125) rotate(0)"/>
+<rect x="379" y="88" width="132" height="74" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="445" y="114" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">LINE IN</text>
+<text x="445" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">input of the</text>
+<text x="445" y="150.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">audio board</text>
+<polyline points="511,125 553,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(553 125) rotate(0)"/>
+<rect x="554" y="88" width="132" height="74" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="620" y="122" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">codec, ESP32</text>
+<text x="620" y="140" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">make the echo</text>
+<polyline points="686,125 728,125" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(728 125) rotate(0)"/>
+<rect x="729" y="88" width="132" height="74" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="795" y="114" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">mixing point</text>
+<text x="795" y="132" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">echo joins</text>
+<text x="795" y="150.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the voice</text>
+<circle cx="357" cy="98" r="12" fill="#2f4a63"/>
+<text x="357" y="103" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">3</text>
+<circle cx="445" cy="62" r="12" fill="#2f4a63"/>
+<text x="445" y="67" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">4</text>
+<circle cx="480" cy="62" r="12" fill="#2f4a63"/>
+<text x="480" y="67" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">5</text>
+<circle cx="707" cy="98" r="12" fill="#2f4a63"/>
+<text x="707" y="103" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">2</text>
+<circle cx="795" cy="62" r="12" fill="#2f4a63"/>
+<text x="795" y="67" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">1</text>
+<text x="60" y="215" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">What I did</text>
+<text x="400" y="215" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">What happened</text>
+<text x="640" y="215" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">What it told me</text>
+<circle cx="36" cy="248" r="12" fill="#2f4a63"/>
+<text x="36" y="253" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">1</text>
+<text x="60" y="253" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Smaller resistor, 3.6k, at the mixing point</text>
+<text x="400" y="253" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">echo loud enough, by ear</text>
+<text x="640" y="253" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">hides the loss, adds noise</text>
+<path d="M24,270H876" stroke="#cfd8e0" stroke-width="1"/>
+<circle cx="36" cy="292" r="12" fill="#2f4a63"/>
+<text x="36" y="297" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">2</text>
+<text x="60" y="297" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Program drives both output channels</text>
+<text x="400" y="297" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">no change</text>
+<text x="640" y="297" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">not a wrong channel</text>
+<path d="M24,314H876" stroke="#cfd8e0" stroke-width="1"/>
+<circle cx="36" cy="336" r="12" fill="#2f4a63"/>
+<text x="36" y="341" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">3</text>
+<text x="60" y="341" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Listened before and after the 12k</text>
+<text x="400" y="341" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">much weaker after it</text>
+<text x="640" y="341" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">the loss is at the input</text>
+<path d="M24,358H876" stroke="#cfd8e0" stroke-width="1"/>
+<circle cx="36" cy="380" r="12" fill="#2f4a63"/>
+<text x="36" y="385" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">4</text>
+<text x="60" y="385" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Ohmmeter from LINE IN to ground, power off</text>
+<text x="400" y="385" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">14.69k</text>
+<text x="640" y="385" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">15k is fine, capacitors don&#x27;t show</text>
+<path d="M24,402H876" stroke="#cfd8e0" stroke-width="1"/>
+<circle cx="36" cy="424" r="12" fill="#2f4a63"/>
+<text x="36" y="429" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">5</text>
+<text x="60" y="429" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">ESP32 held in reset, listened at LINE IN</text>
+<text x="400" y="429" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">just as weak</text>
+<text x="640" y="429" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">not the program</text>
+<path d="M24,446H876" stroke="#cfd8e0" stroke-width="1"/>
+</svg>
