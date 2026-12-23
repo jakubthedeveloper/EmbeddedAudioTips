@@ -1,42 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" width="900" height="350" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">The power path has two grounds that never touch</title>
 <desc id="description">The power goes from a 9 volt socket to a step-down converter set to 5 volts, then to an isolator and to the BAT connector of the ESP32 board. The socket, the step-down and the input of the isolator share the supply ground. The output of the isolator, the board and the sleeve of the output jack share the sampler ground. No wire joins the two grounds.</desc>
-<rect width="900" height="350" rx="12" fill="#fbf7ec"/>
-<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">The power path has two grounds that never touch</text>
-<rect x="24" y="64" width="392" height="230" rx="10" fill="#f1e9d6"/>
-<rect x="464" y="64" width="412" height="230" rx="10" fill="#f1e9d6"/>
-<text x="40" y="88" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">supply side</text>
-<text x="860" y="88" font-size="15" font-weight="600" text-anchor="end" fill="#2b2620">sampler side</text>
-<polyline points="135,150 185,150" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#8a1c3b" transform="translate(185 150) rotate(0)"/>
-<polyline points="315,150 370,150" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#8a1c3b" transform="translate(370 150) rotate(0)"/>
-<polyline points="510,150 570,150" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#8a1c3b" transform="translate(570 150) rotate(0)"/>
-<polyline points="710,150 755,150" fill="none" stroke="#b5450b" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(755 150) rotate(0)"/>
-<polyline points="85,150 85,250 395,250 395,150" fill="none" stroke="#2b2620" stroke-width="2"/>
-<polyline points="250,150 250,250" fill="none" stroke="#2b2620" stroke-width="2"/>
-<circle cx="250" cy="250" r="4" fill="#2b2620"/>
-<polyline points="485,150 485,250 810,250 810,150" fill="none" stroke="#2b2620" stroke-width="2"/>
-<polyline points="640,150 640,250" fill="none" stroke="#2b2620" stroke-width="2"/>
-<circle cx="640" cy="250" r="4" fill="#2b2620"/>
-<rect x="35" y="120" width="100" height="60" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="85" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">9 V</text>
-<text x="85" y="165" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">socket</text>
-<rect x="185" y="120" width="130" height="60" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="250" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Step-down</text>
-<text x="250" y="165" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">9 V to 5 V</text>
-<rect x="370" y="120" width="140" height="60" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
-<text x="440" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Isolator</text>
-<text x="440" y="165" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">5 V to 5 V</text>
-<rect x="570" y="120" width="140" height="60" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="640" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">ESP32 board</text>
-<text x="640" y="165" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">BAT connector</text>
-<rect x="755" y="120" width="110" height="60" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="810" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Output</text>
-<text x="810" y="165" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">jack</text>
-<text x="240" y="276" font-size="15" font-weight="400" text-anchor="middle" fill="#2b2620">supply ground</text>
-<text x="650" y="276" font-size="15" font-weight="400" text-anchor="middle" fill="#2b2620">sampler ground</text>
-<text x="440" y="326" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">No wire may cross this gap.</text>
+<rect width="900" height="350" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The power path has two grounds that never touch</text>
+<rect x="24" y="64" width="392" height="230" rx="10" fill="#dde4eb"/>
+<rect x="464" y="64" width="412" height="230" rx="10" fill="#dde4eb"/>
+<text x="40" y="88" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">supply side</text>
+<text x="860" y="88" font-size="15" font-weight="600" text-anchor="end" fill="#26303a">sampler side</text>
+<polyline points="135,150 185,150" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2f4a63" transform="translate(185 150) rotate(0)"/>
+<polyline points="315,150 370,150" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2f4a63" transform="translate(370 150) rotate(0)"/>
+<polyline points="510,150 570,150" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2f4a63" transform="translate(570 150) rotate(0)"/>
+<polyline points="710,150 755,150" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(755 150) rotate(0)"/>
+<polyline points="85,150 85,250 395,250 395,150" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="250,150 250,250" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="250" cy="250" r="4" fill="#26303a"/>
+<polyline points="485,150 485,250 810,250 810,150" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="640,150 640,250" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="640" cy="250" r="4" fill="#26303a"/>
+<rect x="35" y="120" width="100" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="85" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">9 V</text>
+<text x="85" y="165" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">socket</text>
+<rect x="185" y="120" width="130" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="250" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Step-down</text>
+<text x="250" y="165" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">9 V to 5 V</text>
+<rect x="370" y="120" width="140" height="60" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="440" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Isolator</text>
+<text x="440" y="165" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">5 V to 5 V</text>
+<rect x="570" y="120" width="140" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="640" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">ESP32 board</text>
+<text x="640" y="165" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">BAT connector</text>
+<rect x="755" y="120" width="110" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="810" y="147" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Output</text>
+<text x="810" y="165" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">jack</text>
+<text x="240" y="276" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">supply ground</text>
+<text x="650" y="276" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">sampler ground</text>
+<text x="440" y="326" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">No wire may cross this gap.</text>
 </svg>

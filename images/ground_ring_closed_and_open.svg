@@ -1,58 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">Two ground connections make a ring, one does not</title>
 <desc id="description">The sampler and the mixer twice. On the left their grounds are joined by the ground wire of the audio cable, and a second time through the power supply and a meeting point, which is one of these: the mains earth, a computer or a shared supply. Together this makes a closed ring. On the right an isolator sits between the power supply and the sampler. Its output and its input are drawn as two parts with a gap between them, so the ring is open.</desc>
-<rect width="900" height="470" rx="12" fill="#fbf7ec"/>
-<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">Two ground connections make a ring, one does not</text>
-<text x="24" y="72" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">Joined twice</text>
-<polyline points="99,150 349,150 349,375 99,375 99,143" fill="none" stroke="#f0c59b" stroke-width="16" stroke-linejoin="round"/>
-<polyline points="99,120 299,120" fill="none" stroke="#b5450b" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(299 120) rotate(0)"/>
-<text x="224" y="111" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">sound</text>
-<polyline points="99,150 349,150" fill="none" stroke="#2b2620" stroke-width="2"/>
-<text x="224" y="173" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">ground wire of</text>
-<text x="224" y="191.2" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">the audio cable</text>
-<polyline points="99,135 99,375 349,375 349,135" fill="none" stroke="#2b2620" stroke-width="2"/>
-<rect x="44" y="103" width="110" height="64" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="99" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Sampler</text>
-<rect x="299" y="103" width="100" height="64" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="349" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Mixer</text>
-<rect x="44" y="343" width="110" height="64" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="99" y="372" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Power</text>
-<text x="99" y="390" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">supply</text>
-<rect x="249" y="334" width="170" height="98" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="334" y="364" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Meeting point</text>
-<text x="334" y="382" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">one of these:</text>
-<text x="334" y="400.2" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">mains earth, a computer,</text>
-<text x="334" y="418.4" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">a shared supply</text>
-<text x="224" y="253" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">current can go</text>
-<text x="224" y="272.5" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">round and round</text>
-<text x="474" y="72" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">With an isolator</text>
-<polyline points="549,120 749,120" fill="none" stroke="#b5450b" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(749 120) rotate(0)"/>
-<text x="674" y="111" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">sound</text>
-<polyline points="549,150 799,150" fill="none" stroke="#2b2620" stroke-width="2"/>
-<text x="674" y="173" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">ground wire of</text>
-<text x="674" y="191.2" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">the audio cable</text>
-<polyline points="549,135 549,220" fill="none" stroke="#2b2620" stroke-width="2"/>
-<polyline points="549,290 549,375 799,375 799,135" fill="none" stroke="#2b2620" stroke-width="2"/>
-<rect x="494" y="103" width="110" height="64" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="549" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Sampler</text>
-<rect x="749" y="103" width="100" height="64" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="799" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Mixer</text>
-<rect x="494" y="343" width="110" height="64" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="549" y="372" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Power</text>
-<text x="549" y="390" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">supply</text>
-<rect x="699" y="334" width="170" height="98" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="784" y="364" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Meeting point</text>
-<text x="784" y="382" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">one of these:</text>
-<text x="784" y="400.2" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">mains earth, a computer,</text>
-<text x="784" y="418.4" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">a shared supply</text>
-<rect x="494" y="197" width="110" height="36" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
-<text x="549" y="220" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">output</text>
-<rect x="494" y="275" width="110" height="36" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
-<text x="549" y="298" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">input</text>
-<text x="617" y="250" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Isolator: a gap,</text>
-<text x="617" y="269.5" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">the ring is open</text>
-<polyline points="450,66 450,420" fill="none" stroke="#2b2620" stroke-width="2"/>
-<text x="450" y="452" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">Only the ground side of the power wires is drawn.</text>
+<rect width="900" height="470" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Two ground connections make a ring, one does not</text>
+<text x="24" y="72" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Joined twice</text>
+<polyline points="99,150 349,150 349,375 99,375 99,143" fill="none" stroke="#b5daf0" stroke-width="16" stroke-linejoin="round"/>
+<polyline points="99,120 299,120" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(299 120) rotate(0)"/>
+<text x="224" y="111" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">sound</text>
+<polyline points="99,150 349,150" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="224" y="173" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">ground wire of</text>
+<text x="224" y="191.2" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">the audio cable</text>
+<polyline points="99,135 99,375 349,375 349,135" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="44" y="103" width="110" height="64" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="99" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Sampler</text>
+<rect x="299" y="103" width="100" height="64" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="349" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Mixer</text>
+<rect x="44" y="343" width="110" height="64" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="99" y="372" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Power</text>
+<text x="99" y="390" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">supply</text>
+<rect x="249" y="334" width="170" height="98" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="334" y="364" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Meeting point</text>
+<text x="334" y="382" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">one of these:</text>
+<text x="334" y="400.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">mains earth, a computer,</text>
+<text x="334" y="418.4" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a shared supply</text>
+<text x="224" y="253" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">current can go</text>
+<text x="224" y="272.5" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">round and round</text>
+<text x="474" y="72" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">With an isolator</text>
+<polyline points="549,120 749,120" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(749 120) rotate(0)"/>
+<text x="674" y="111" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">sound</text>
+<polyline points="549,150 799,150" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="674" y="173" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">ground wire of</text>
+<text x="674" y="191.2" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">the audio cable</text>
+<polyline points="549,135 549,220" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="549,290 549,375 799,375 799,135" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="494" y="103" width="110" height="64" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="549" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Sampler</text>
+<rect x="749" y="103" width="100" height="64" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="799" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Mixer</text>
+<rect x="494" y="343" width="110" height="64" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="549" y="372" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Power</text>
+<text x="549" y="390" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">supply</text>
+<rect x="699" y="334" width="170" height="98" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="784" y="364" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Meeting point</text>
+<text x="784" y="382" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">one of these:</text>
+<text x="784" y="400.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">mains earth, a computer,</text>
+<text x="784" y="418.4" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a shared supply</text>
+<rect x="494" y="197" width="110" height="36" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="549" y="220" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">output</text>
+<rect x="494" y="275" width="110" height="36" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="549" y="298" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">input</text>
+<text x="617" y="250" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Isolator: a gap,</text>
+<text x="617" y="269.5" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">the ring is open</text>
+<polyline points="450,66 450,420" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="450" y="452" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">Only the ground side of the power wires is drawn.</text>
 </svg>

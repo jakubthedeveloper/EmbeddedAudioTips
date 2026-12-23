@@ -1,33 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">A fade that nobody hears</title>
 <desc id="description">Loudness of the old sound over 13 milliseconds, with a line every 2.9 ms where the output takes a chunk. The first fade, 1.2 ms long, starts and ends between two lines, so the sound that goes out is cut at the next line. Now the fade counts samples, so it goes out over 6 ms.</desc>
-<rect width="900" height="440" rx="12" fill="#fbf7ec"/>
-<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">A fade that nobody hears</text>
-<text x="24" y="122" font-size="14" font-weight="600" text-anchor="start" fill="#2b2620">First fade: in the program</text>
-<text x="24" y="142" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">the fade runs by the clock, 1.2 ms</text>
-<path d="M270,155L870,155" stroke="#6d6558" stroke-width="1"/>
-<polyline points="270,102.6 420,102.6 474.5,155 870,155" fill="none" stroke="#2b2620" stroke-width="2"/>
-<text x="24" y="222" font-size="14" font-weight="600" text-anchor="start" fill="#2b2620">First fade: what goes out</text>
-<text x="24" y="242" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">the fade is missed, so it is a cut</text>
-<path d="M270,255L870,255" stroke="#6d6558" stroke-width="1"/>
-<polyline points="270,202.6 533.9,202.6 533.9,255 870,255" fill="none" stroke="#b5450b" stroke-width="2"/>
-<text x="24" y="322" font-size="14" font-weight="600" text-anchor="start" fill="#2b2620">Now: what goes out</text>
-<text x="24" y="342" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">the fade counts samples, 6 ms</text>
-<path d="M270,355L870,355" stroke="#6d6558" stroke-width="1"/>
-<polyline points="270,302.6 533.9,302.6 806.6,355 870,355" fill="none" stroke="#b5450b" stroke-width="2"/>
-<polyline points="270,88 270,362" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<text x="270" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">0</text>
-<polyline points="401.932,88 401.932,362" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<text x="401.932" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">2.9</text>
-<polyline points="533.863,88 533.863,362" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<text x="533.863" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">5.8</text>
-<polyline points="665.795,88 665.795,362" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<text x="665.795" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">8.7</text>
-<polyline points="797.726,88 797.726,362" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<text x="797.726" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">11.6</text>
-<text x="870" y="400" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">time in milliseconds</text>
-<text x="420" y="78" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">second hit</text>
-<polyline points="420,84 420,98" fill="none" stroke="#2b2620" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(420 98) rotate(90)"/>
-<text x="24" y="424" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">Dotted lines: the output takes the next chunk of sound. Calculated from the code.</text>
+<rect width="900" height="440" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">A fade that nobody hears</text>
+<text x="24" y="122" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">First fade: in the program</text>
+<text x="24" y="142" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">the fade runs by the clock, 1.2 ms</text>
+<path d="M270,155L870,155" stroke="#5b6874" stroke-width="1"/>
+<polyline points="270,102.6 420,102.6 474.5,155 870,155" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="24" y="222" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">First fade: what goes out</text>
+<text x="24" y="242" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">the fade is missed, so it is a cut</text>
+<path d="M270,255L870,255" stroke="#5b6874" stroke-width="1"/>
+<polyline points="270,202.6 533.9,202.6 533.9,255 870,255" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="24" y="322" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">Now: what goes out</text>
+<text x="24" y="342" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">the fade counts samples, 6 ms</text>
+<path d="M270,355L870,355" stroke="#5b6874" stroke-width="1"/>
+<polyline points="270,302.6 533.9,302.6 806.6,355 870,355" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="270,88 270,362" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="270" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<polyline points="401.932,88 401.932,362" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="401.932" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">2.9</text>
+<polyline points="533.863,88 533.863,362" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="533.863" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">5.8</text>
+<polyline points="665.795,88 665.795,362" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="665.795" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">8.7</text>
+<polyline points="797.726,88 797.726,362" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="797.726" y="380" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">11.6</text>
+<text x="870" y="400" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">time in milliseconds</text>
+<text x="420" y="78" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">second hit</text>
+<polyline points="420,84 420,98" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(420 98) rotate(90)"/>
+<text x="24" y="424" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Dotted lines: the output takes the next chunk of sound. Calculated from the code.</text>
 </svg>

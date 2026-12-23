@@ -1,6 +1,6 @@
 """The ring of ground between Samplotron and a mixer, closed and opened. From its docs/documentation.md."""
 
-from sketch import SOFT, Drawing
+from sketch import GLOW, SOFT, Drawing
 
 TOP, BOTTOM = 135, 375
 
@@ -52,5 +52,5 @@ def band(d, *points):
     """A wide pale line under the wires, to mark a closed path."""
     path = " ".join(f"{x:g},{y:g}" for x, y in points)
     d.parts.append(
-        f'<polyline points="{path}" fill="none" stroke="#f0c59b" stroke-width="16" stroke-linejoin="round"/>'
+        f'<polyline points="{path}" fill="none" stroke="{GLOW}" stroke-width="16" stroke-linejoin="round"/>'
     )

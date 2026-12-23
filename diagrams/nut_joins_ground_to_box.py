@@ -1,10 +1,10 @@
 """How a metal jack joins ground to a metal box, and how insulating washers prevent it."""
 
-from sketch import INK, SOFT, Drawing
+from sketch import FILLS, INK, KINDS, SILVER, SOFT, Drawing
 
-GROUND = "#d9a58c"
-APART = "#ddd5c3"
-PLASTIC = "#1c5d99"
+GROUND = FILLS["analog"]
+APART = SILVER
+PLASTIC = KINDS["power"][0]
 
 
 def draw():

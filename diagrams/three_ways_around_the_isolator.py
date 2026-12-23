@@ -30,7 +30,7 @@ def draw():
     band(d, *path)
     d.wire(*path)
     d.parts.append(
-        '<rect x="326" y="106" width="248" height="149" rx="6" fill="none" stroke="#6d6558" stroke-width="5"/>'
+        f'<rect x="326" y="106" width="248" height="149" rx="6" fill="none" stroke="{SOFT}" stroke-width="5"/>'
     )
     d.dot(374, 255)
     d.dot(526, 255)

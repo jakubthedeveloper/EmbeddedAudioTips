@@ -10,17 +10,32 @@ points on a horizontal or a vertical line.
 import math
 from html import escape
 
-PAPER = "#fbf7ec"
-INK = "#2b2620"
-SOFT = "#6d6558"
+# Gray, silver and light blue. Scripts take their colours from here and never
+# write a colour of their own.
+PAPER = "#f3f6f9"
+INK = "#26303a"
+SOFT = "#5b6874"
+PANEL = "#ffffff"  # inside of a block
+SILVER = "#dde4eb"  # quiet areas and shading
+RULE = "#cfd8e0"  # faint lines
+GLOW = "#b5daf0"  # a light blue band that marks a place
+LIT = "#d03a4b"  # only for a red LED that is on
 # Every signal kind has its own colour and its own line pattern, so a diagram
 # still reads in greyscale.
 KINDS = {
-    "analog": ("#b5450b", ""),
-    "digital": ("#1c5d99", "7 5"),
-    "power": ("#8a1c3b", "2 4"),
+    "analog": ("#3b8fc6", ""),
+    "digital": ("#738292", "7 5"),
+    "power": ("#2f4a63", "2 4"),
     "plain": (INK, ""),
 }
+# A block is tinted lightly with its kind. Letters in the colour of a kind are
+# darker than its lines, so that they stay readable.
+TINTS = {"analog": "#e4f2fb", "digital": "#e9eef2", "power": "#e3e9ef", "plain": PANEL}
+# Bars are filled with a lighter shade than the lines, and ON_FILL is the
+# colour of a label that stands on them.
+FILLS = {"analog": "#8fc7e8", "digital": "#bac6d0", "power": "#2f4a63", "plain": INK}
+ON_FILL = {"analog": INK, "digital": INK, "power": PAPER, "plain": PAPER}
+LETTERS = {"#3b8fc6": "#246f9f", "#738292": "#5b6874"}
 FONT = "ui-sans-serif, 'Segoe UI', Helvetica, Arial, sans-serif"
 
 
@@ -35,6 +50,7 @@ class Drawing:
 
     def text(self, x, y, content, size=14, anchor="start", bold=False, color=INK):
         weight = "600" if bold else "400"
+        color = LETTERS.get(color, color)
         for number, line in enumerate(content.split("\n")):
             self.parts.append(
                 f'<text x="{x:g}" y="{y + number * size * 1.3:g}" font-size="{size}" '
@@ -72,7 +88,7 @@ class Drawing:
         color = KINDS[kind][0]
         self.parts.append(
             f'<rect x="{x - width / 2:g}" y="{y - height / 2:g}" width="{width:g}" '
-            f'height="{height:g}" rx="7" fill="#fffdf7" stroke="{color}" stroke-width="2"/>'
+            f'height="{height:g}" rx="7" fill="{TINTS[kind]}" stroke="{color}" stroke-width="2"/>'
         )
         note_lines = note.count("\n") + 1 if note else 0
         top = y + 5 - note_lines * 8
@@ -175,7 +191,7 @@ class Chart:
         """Faint lines at the ticks, a dict of value to text, and a label above."""
         for value, text in ticks.items():
             y = self.y(value)
-            self._line(self.left, y, self.right, y, "#ddd5c3", 1)
+            self._line(self.left, y, self.right, y, RULE, 1)
             self.drawing.text(self.left - 9, y + 4, text, size=14, anchor="end", color=SOFT)
         self.drawing.text(self.left, self.top - 14, label, size=14, color=SOFT)
 
@@ -197,7 +213,7 @@ class Chart:
         color = KINDS[kind][0]
         self.drawing.parts.append(
             f'<path d="M{x - half:g},{self.bottom:g}V{y + corner:g}q0,{-corner:g} 4,{-corner:g}'
-            f'H{x + half - 4:g}q4,0 4,{corner:g}V{self.bottom:g}Z" fill="{color}"/>'
+            f'H{x + half - 4:g}q4,0 4,{corner:g}V{self.bottom:g}Z" fill="{FILLS[kind]}" stroke="{color}" stroke-width="1.5"/>'
         )
         if label:
             self.drawing.text(x, y - 8, label, size=14, anchor="middle")

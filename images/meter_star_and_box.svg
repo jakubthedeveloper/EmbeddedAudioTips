@@ -1,52 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" width="900" height="510" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">Four checks with a meter that beeps</title>
 <desc id="description">Only for a low-voltage box with a separate adapter. Never remove the earth wire of a mains device. Power off and every cable unplugged. With one probe on the star point the meter should beep on the sleeve of the output jack and on the ground contact of the volume knob. If it does not, a ground wire is missing. On bare metal of the box it should be silent. If it beeps, something joins ground to the box, so take jacks, knobs and screws off the box one at a time until the beep stops. With one probe on bare metal of the box it should be silent on each contact of the power socket. If it beeps, keep the socket off the box and do not connect the box to the star point.</desc>
-<rect width="900" height="510" rx="12" fill="#fbf7ec"/>
-<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">Four checks with a meter that beeps</text>
-<text x="24" y="62" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Only for a low-voltage box with a separate adapter.</text>
-<text x="24" y="83" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Never remove the earth wire of a mains device.</text>
-<text x="24" y="108" font-size="15" font-weight="400" text-anchor="start" fill="#6d6558">Power off, every cable unplugged.</text>
-<text x="500" y="122" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">should</text>
-<text x="590" y="122" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">if not</text>
-<rect x="30" y="215" width="120" height="60" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="90" y="242" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Star point</text>
-<text x="90" y="260" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">first probe</text>
-<rect x="30" y="415" width="120" height="60" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="90" y="442" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Metal box</text>
-<text x="90" y="460" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">first probe</text>
-<polyline points="150,229 190,229 190,165 228,165" fill="none" stroke="#2b2620" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(228 165) rotate(0)"/>
-<rect x="230" y="136" width="180" height="58" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="320" y="162" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Output jack</text>
-<text x="320" y="180" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">sleeve</text>
-<rect x="445" y="148" width="110" height="34" rx="17" fill="#2b2620" stroke="#2b2620" stroke-width="2"/>
-<text x="500" y="170" font-size="15" font-weight="600" text-anchor="middle" fill="#fbf7ec">beep</text>
-<text x="590" y="170" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">a ground wire is missing</text>
-<polyline points="150,245 190,245 190,245 228,245" fill="none" stroke="#2b2620" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(228 245) rotate(0)"/>
-<rect x="230" y="216" width="180" height="58" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="320" y="242" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Volume knob</text>
-<text x="320" y="260" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">ground contact</text>
-<rect x="445" y="228" width="110" height="34" rx="17" fill="#2b2620" stroke="#2b2620" stroke-width="2"/>
-<text x="500" y="250" font-size="15" font-weight="600" text-anchor="middle" fill="#fbf7ec">beep</text>
-<text x="590" y="250" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">a ground wire is missing</text>
-<polyline points="150,261 190,261 190,340 228,340" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#8a1c3b" transform="translate(228 340) rotate(0)"/>
-<rect x="230" y="311" width="180" height="58" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="320" y="337" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Metal box</text>
-<text x="320" y="355" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">bare metal, not paint</text>
-<rect x="445" y="323" width="110" height="34" rx="17" fill="#fbf7ec" stroke="#2b2620" stroke-width="2"/>
-<text x="500" y="345" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">stay silent</text>
-<text x="590" y="327" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">something joins ground to the box:</text>
-<text x="590" y="345.2" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">take off jacks, knobs and screws</text>
-<text x="590" y="363.4" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">one at a time until the beep stops</text>
-<polyline points="150,445 190,445 190,445 228,445" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#8a1c3b" transform="translate(228 445) rotate(0)"/>
-<rect x="230" y="416" width="180" height="58" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="320" y="442" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Power socket</text>
-<text x="320" y="460" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">each contact in turn</text>
-<rect x="445" y="428" width="110" height="34" rx="17" fill="#fbf7ec" stroke="#2b2620" stroke-width="2"/>
-<text x="500" y="450" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">stay silent</text>
-<text x="590" y="441" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">keep the socket off the box, and</text>
-<text x="590" y="459.2" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">don&#x27;t connect the box to the star point</text>
+<rect width="900" height="510" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Four checks with a meter that beeps</text>
+<text x="24" y="62" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Only for a low-voltage box with a separate adapter.</text>
+<text x="24" y="83" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Never remove the earth wire of a mains device.</text>
+<text x="24" y="108" font-size="15" font-weight="400" text-anchor="start" fill="#5b6874">Power off, every cable unplugged.</text>
+<text x="500" y="122" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">should</text>
+<text x="590" y="122" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">if not</text>
+<rect x="30" y="215" width="120" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="90" y="242" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Star point</text>
+<text x="90" y="260" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">first probe</text>
+<rect x="30" y="415" width="120" height="60" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="90" y="442" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Metal box</text>
+<text x="90" y="460" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">first probe</text>
+<polyline points="150,229 190,229 190,165 228,165" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(228 165) rotate(0)"/>
+<rect x="230" y="136" width="180" height="58" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="320" y="162" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Output jack</text>
+<text x="320" y="180" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">sleeve</text>
+<rect x="445" y="148" width="110" height="34" rx="17" fill="#26303a" stroke="#26303a" stroke-width="2"/>
+<text x="500" y="170" font-size="15" font-weight="600" text-anchor="middle" fill="#f3f6f9">beep</text>
+<text x="590" y="170" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">a ground wire is missing</text>
+<polyline points="150,245 190,245 190,245 228,245" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(228 245) rotate(0)"/>
+<rect x="230" y="216" width="180" height="58" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="320" y="242" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Volume knob</text>
+<text x="320" y="260" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">ground contact</text>
+<rect x="445" y="228" width="110" height="34" rx="17" fill="#26303a" stroke="#26303a" stroke-width="2"/>
+<text x="500" y="250" font-size="15" font-weight="600" text-anchor="middle" fill="#f3f6f9">beep</text>
+<text x="590" y="250" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">a ground wire is missing</text>
+<polyline points="150,261 190,261 190,340 228,340" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2f4a63" transform="translate(228 340) rotate(0)"/>
+<rect x="230" y="311" width="180" height="58" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="320" y="337" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Metal box</text>
+<text x="320" y="355" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">bare metal, not paint</text>
+<rect x="445" y="323" width="110" height="34" rx="17" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
+<text x="500" y="345" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">stay silent</text>
+<text x="590" y="327" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">something joins ground to the box:</text>
+<text x="590" y="345.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">take off jacks, knobs and screws</text>
+<text x="590" y="363.4" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">one at a time until the beep stops</text>
+<polyline points="150,445 190,445 190,445 228,445" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2f4a63" transform="translate(228 445) rotate(0)"/>
+<rect x="230" y="416" width="180" height="58" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="320" y="442" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Power socket</text>
+<text x="320" y="460" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">each contact in turn</text>
+<rect x="445" y="428" width="110" height="34" rx="17" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
+<text x="500" y="450" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">stay silent</text>
+<text x="590" y="441" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">keep the socket off the box, and</text>
+<text x="590" y="459.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">don&#x27;t connect the box to the star point</text>
 </svg>

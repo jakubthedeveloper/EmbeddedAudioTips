@@ -1,61 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">One shared ground wire, or one point</title>
 <desc id="description">Two ways to connect the ground of a screen, a volume knob and an output jack to the minus of the supply. With one shared wire the current of the screen flows past the ground of the knob and of the jack. With a star every part has its own wire to one point, so the current of the screen does not pass the others.</desc>
-<rect width="900" height="400" rx="12" fill="#fbf7ec"/>
-<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">One shared ground wire, or one point</text>
-<rect x="38" y="98" width="104" height="54" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="90" y="122" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Screen</text>
-<text x="90" y="140" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">noisy</text>
-<rect x="163" y="98" width="104" height="54" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="215" y="122" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Volume</text>
-<text x="215" y="140" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">knob</text>
-<rect x="288" y="98" width="104" height="54" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="340" y="122" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Output</text>
-<text x="340" y="140" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">jack</text>
-<text x="30" y="74" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">Shared wire</text>
-<polyline points="90,152 90,240" fill="none" stroke="#2b2620" stroke-width="2"/>
-<circle cx="90" cy="240" r="4" fill="#2b2620"/>
-<polyline points="215,152 215,240" fill="none" stroke="#2b2620" stroke-width="2"/>
-<circle cx="215" cy="240" r="4" fill="#2b2620"/>
-<polyline points="340,152 340,240" fill="none" stroke="#2b2620" stroke-width="2"/>
-<circle cx="340" cy="240" r="4" fill="#2b2620"/>
-<polyline points="90,240 400,240 400,290" fill="none" stroke="#2b2620" stroke-width="2"/>
-<polyline points="90,164 102,164 102,228 388,228 388,288" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#8a1c3b" transform="translate(388 288) rotate(90)"/>
-<rect x="320" y="292" width="110" height="48" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="375" y="313" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Supply</text>
-<text x="375" y="331" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">minus</text>
-<text x="30" y="290" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">The screen&#x27;s current passes</text>
-<text x="30" y="309.5" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">the ground of the output.</text>
-<polyline points="450,60 450,350" fill="none" stroke="#2b2620" stroke-width="2"/>
-<rect x="488" y="98" width="104" height="54" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="540" y="122" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Screen</text>
-<text x="540" y="140" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">noisy</text>
-<rect x="613" y="98" width="104" height="54" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="665" y="122" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Volume</text>
-<text x="665" y="140" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">knob</text>
-<rect x="738" y="98" width="104" height="54" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="790" y="122" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Output</text>
-<text x="790" y="140" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">jack</text>
-<text x="480" y="74" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">Star</text>
-<polyline points="540,152 540,180 665,250" fill="none" stroke="#2b2620" stroke-width="2"/>
-<polyline points="665,152 665,180 665,250" fill="none" stroke="#2b2620" stroke-width="2"/>
-<polyline points="790,152 790,180 665,250" fill="none" stroke="#2b2620" stroke-width="2"/>
-<circle cx="665" cy="250" r="4" fill="#2b2620"/>
-<polyline points="665,250 665,292" fill="none" stroke="#2b2620" stroke-width="2"/>
-<polyline points="552,156 552,172 652,228" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<polyline points="652,228 652,290" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#8a1c3b" transform="translate(652 290) rotate(90)"/>
-<rect x="610" y="292" width="110" height="48" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="665" y="313" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Supply</text>
-<text x="665" y="331" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">minus</text>
-<text x="684" y="262" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">star point</text>
-<text x="480" y="262" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">The screen&#x27;s</text>
-<text x="480" y="281.5" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">current has</text>
-<text x="480" y="301" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">its own wire.</text>
-<polyline points="30,376 64,376" fill="none" stroke="#2b2620" stroke-width="2"/>
-<text x="72" y="381" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">ground wire</text>
-<polyline points="190,376 224,376" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<text x="232" y="381" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">current of the screen</text>
-<text x="870" y="381" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">illustration</text>
+<rect width="900" height="400" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">One shared ground wire, or one point</text>
+<rect x="38" y="98" width="104" height="54" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="90" y="122" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Screen</text>
+<text x="90" y="140" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">noisy</text>
+<rect x="163" y="98" width="104" height="54" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="215" y="122" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Volume</text>
+<text x="215" y="140" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">knob</text>
+<rect x="288" y="98" width="104" height="54" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="340" y="122" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Output</text>
+<text x="340" y="140" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">jack</text>
+<text x="30" y="74" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Shared wire</text>
+<polyline points="90,152 90,240" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="90" cy="240" r="4" fill="#26303a"/>
+<polyline points="215,152 215,240" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="215" cy="240" r="4" fill="#26303a"/>
+<polyline points="340,152 340,240" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="340" cy="240" r="4" fill="#26303a"/>
+<polyline points="90,240 400,240 400,290" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="90,164 102,164 102,228 388,228 388,288" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2f4a63" transform="translate(388 288) rotate(90)"/>
+<rect x="320" y="292" width="110" height="48" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="375" y="313" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Supply</text>
+<text x="375" y="331" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">minus</text>
+<text x="30" y="290" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">The screen&#x27;s current passes</text>
+<text x="30" y="309.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">the ground of the output.</text>
+<polyline points="450,60 450,350" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="488" y="98" width="104" height="54" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="540" y="122" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Screen</text>
+<text x="540" y="140" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">noisy</text>
+<rect x="613" y="98" width="104" height="54" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="665" y="122" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Volume</text>
+<text x="665" y="140" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">knob</text>
+<rect x="738" y="98" width="104" height="54" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="790" y="122" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Output</text>
+<text x="790" y="140" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">jack</text>
+<text x="480" y="74" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Star</text>
+<polyline points="540,152 540,180 665,250" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="665,152 665,180 665,250" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="790,152 790,180 665,250" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="665" cy="250" r="4" fill="#26303a"/>
+<polyline points="665,250 665,292" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="552,156 552,172 652,228" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<polyline points="652,228 652,290" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2f4a63" transform="translate(652 290) rotate(90)"/>
+<rect x="610" y="292" width="110" height="48" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="665" y="313" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Supply</text>
+<text x="665" y="331" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">minus</text>
+<text x="684" y="262" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">star point</text>
+<text x="480" y="262" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">The screen&#x27;s</text>
+<text x="480" y="281.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">current has</text>
+<text x="480" y="301" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">its own wire.</text>
+<polyline points="30,376 64,376" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="72" y="381" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">ground wire</text>
+<polyline points="190,376 224,376" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="232" y="381" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">current of the screen</text>
+<text x="870" y="381" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">illustration</text>
 </svg>

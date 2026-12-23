@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">Two recordings, two answers</title>
 <desc id="description">Two results of recording one tone at the headphone socket and at the output jack. The socket is clearly louder: the level is lost between the two, so check the transformer if there is one, the knob, the jack, the wires and the solder joints. Both are about the same: the part between them is fine, so check the sample, the volume in the code, the chip settings, the cable and the mixer.</desc>
-<rect width="900" height="320" rx="12" fill="#fbf7ec"/>
-<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">Two recordings, two answers</text>
-<text x="24" y="100" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">The socket is</text>
-<text x="24" y="119.5" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">clearly louder</text>
-<text x="240" y="98" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">socket</text>
-<rect x="250" y="82" width="300" height="22" rx="4" fill="#1c5d99"/>
-<text x="240" y="134" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">jack</text>
-<rect x="250" y="118" width="90" height="22" rx="4" fill="#b5450b"/>
-<text x="620" y="97" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Lost between the two</text>
-<text x="620" y="117" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">check the transformer if there is</text>
-<text x="620" y="135.2" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">one, the knob, the jack,</text>
-<text x="620" y="153.4" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">the wires and solder joints</text>
-<text x="24" y="210" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Both are about</text>
-<text x="24" y="229.5" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">the same</text>
-<text x="240" y="208" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">socket</text>
-<rect x="250" y="192" width="90" height="22" rx="4" fill="#1c5d99"/>
-<text x="240" y="244" font-size="14" font-weight="400" text-anchor="end" fill="#6d6558">jack</text>
-<rect x="250" y="228" width="90" height="22" rx="4" fill="#b5450b"/>
-<text x="620" y="207" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Not lost between them</text>
-<text x="620" y="227" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">check the sample, the volume</text>
-<text x="620" y="245.2" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">in the code, the chip settings,</text>
-<text x="620" y="263.4" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">the cable and the mixer</text>
-<text x="24" y="298" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">The length of a bar is the recorded level. The lengths are examples.</text>
+<rect width="900" height="320" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Two recordings, two answers</text>
+<text x="24" y="100" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">The socket is</text>
+<text x="24" y="119.5" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">clearly louder</text>
+<text x="240" y="98" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">socket</text>
+<rect x="250" y="82" width="300" height="22" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="240" y="134" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">jack</text>
+<rect x="250" y="118" width="90" height="22" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="620" y="97" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Lost between the two</text>
+<text x="620" y="117" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">check the transformer if there is</text>
+<text x="620" y="135.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">one, the knob, the jack,</text>
+<text x="620" y="153.4" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">the wires and solder joints</text>
+<text x="24" y="210" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Both are about</text>
+<text x="24" y="229.5" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">the same</text>
+<text x="240" y="208" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">socket</text>
+<rect x="250" y="192" width="90" height="22" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="240" y="244" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">jack</text>
+<rect x="250" y="228" width="90" height="22" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="620" y="207" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Not lost between them</text>
+<text x="620" y="227" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">check the sample, the volume</text>
+<text x="620" y="245.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">in the code, the chip settings,</text>
+<text x="620" y="263.4" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">the cable and the mixer</text>
+<text x="24" y="298" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The length of a bar is the recorded level. The lengths are examples.</text>
 </svg>

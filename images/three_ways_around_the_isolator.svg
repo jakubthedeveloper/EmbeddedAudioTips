@@ -1,53 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">Three ways to lose the isolation</title>
 <desc id="description">First, a wire joins the supply ground and the sampler ground. Second, both sockets touch the same metal box, which joins the two grounds. A meter finds these two. Third, a USB cable runs from the sampler to a computer that is also joined to the mixer, so the ring goes around the isolator. A meter does not show that one, so unplug USB when you play.</desc>
-<rect width="900" height="400" rx="12" fill="#fbf7ec"/>
-<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">Three ways to lose the isolation</text>
-<polyline points="308,66 308,376" fill="none" stroke="#2b2620" stroke-width="2"/>
-<polyline points="592,66 592,376" fill="none" stroke="#2b2620" stroke-width="2"/>
-<text x="24" y="76" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">1. A wire across</text>
-<polyline points="80,165 80,255 232,255 232,165" fill="none" stroke="#f0c59b" stroke-width="16" stroke-linejoin="round"/>
-<polyline points="80,165 80,255 232,255 232,165" fill="none" stroke="#2b2620" stroke-width="2"/>
-<rect x="40" y="137" width="80" height="56" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="80" y="162" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Supply</text>
-<text x="80" y="180" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">side</text>
-<rect x="192" y="137" width="80" height="56" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="232" y="162" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Sampler</text>
-<text x="232" y="180" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">side</text>
-<text x="156" y="127" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">isolator</text>
-<polyline points="156,137 156,193" fill="none" stroke="#1c5d99" stroke-width="2" stroke-dasharray="7 5"/>
-<text x="156" y="280" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">ground to ground</text>
-<text x="24" y="345" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">A meter finds it.</text>
-<text x="328" y="76" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">2. The metal box</text>
-<polyline points="374,165 374,255 526,255 526,165" fill="none" stroke="#f0c59b" stroke-width="16" stroke-linejoin="round"/>
-<polyline points="374,165 374,255 526,255 526,165" fill="none" stroke="#2b2620" stroke-width="2"/>
-<rect x="326" y="106" width="248" height="149" rx="6" fill="none" stroke="#6d6558" stroke-width="5"/>
-<circle cx="374" cy="255" r="4" fill="#2b2620"/>
-<circle cx="526" cy="255" r="4" fill="#2b2620"/>
-<rect x="334" y="137" width="80" height="56" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="374" y="162" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Supply</text>
-<text x="374" y="180" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">side</text>
-<rect x="486" y="137" width="80" height="56" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="526" y="162" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Sampler</text>
-<text x="526" y="180" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">side</text>
-<text x="450" y="127" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">isolator</text>
-<polyline points="450,137 450,193" fill="none" stroke="#1c5d99" stroke-width="2" stroke-dasharray="7 5"/>
-<text x="450" y="280" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">both sockets touch the metal</text>
-<text x="328" y="345" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">A meter finds it.</text>
-<text x="612" y="76" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">3. The USB cable</text>
-<polyline points="665,135 825,135 825,265 665,265 665,135" fill="none" stroke="#f0c59b" stroke-width="16" stroke-linejoin="round"/>
-<polyline points="665,135 825,135 825,265 665,265 665,135" fill="none" stroke="#2b2620" stroke-width="2"/>
-<rect x="617" y="110" width="96" height="50" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="665" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Sampler</text>
-<rect x="782" y="110" width="86" height="50" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="825" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Mixer</text>
-<rect x="617" y="240" width="96" height="50" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="665" y="270" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Computer</text>
-<rect x="782" y="240" width="86" height="50" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="825" y="262" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Mains</text>
-<text x="825" y="280" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">or USB</text>
-<text x="678" y="205" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">USB</text>
-<text x="747" y="116" font-size="14" font-weight="400" text-anchor="middle" fill="#2b2620">audio</text>
-<text x="612" y="345" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">A meter won&#x27;t show it.</text>
-<text x="612" y="364.5" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">Unplug USB when you play.</text>
+<rect width="900" height="400" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Three ways to lose the isolation</text>
+<polyline points="308,66 308,376" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="592,66 592,376" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="24" y="76" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">1. A wire across</text>
+<polyline points="80,165 80,255 232,255 232,165" fill="none" stroke="#b5daf0" stroke-width="16" stroke-linejoin="round"/>
+<polyline points="80,165 80,255 232,255 232,165" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="40" y="137" width="80" height="56" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="80" y="162" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Supply</text>
+<text x="80" y="180" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">side</text>
+<rect x="192" y="137" width="80" height="56" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="232" y="162" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Sampler</text>
+<text x="232" y="180" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">side</text>
+<text x="156" y="127" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">isolator</text>
+<polyline points="156,137 156,193" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="156" y="280" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">ground to ground</text>
+<text x="24" y="345" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">A meter finds it.</text>
+<text x="328" y="76" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">2. The metal box</text>
+<polyline points="374,165 374,255 526,255 526,165" fill="none" stroke="#b5daf0" stroke-width="16" stroke-linejoin="round"/>
+<polyline points="374,165 374,255 526,255 526,165" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="326" y="106" width="248" height="149" rx="6" fill="none" stroke="#5b6874" stroke-width="5"/>
+<circle cx="374" cy="255" r="4" fill="#26303a"/>
+<circle cx="526" cy="255" r="4" fill="#26303a"/>
+<rect x="334" y="137" width="80" height="56" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="374" y="162" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Supply</text>
+<text x="374" y="180" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">side</text>
+<rect x="486" y="137" width="80" height="56" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="526" y="162" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Sampler</text>
+<text x="526" y="180" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">side</text>
+<text x="450" y="127" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">isolator</text>
+<polyline points="450,137 450,193" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="450" y="280" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">both sockets touch the metal</text>
+<text x="328" y="345" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">A meter finds it.</text>
+<text x="612" y="76" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">3. The USB cable</text>
+<polyline points="665,135 825,135 825,265 665,265 665,135" fill="none" stroke="#b5daf0" stroke-width="16" stroke-linejoin="round"/>
+<polyline points="665,135 825,135 825,265 665,265 665,135" fill="none" stroke="#26303a" stroke-width="2"/>
+<rect x="617" y="110" width="96" height="50" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="665" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Sampler</text>
+<rect x="782" y="110" width="86" height="50" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="825" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Mixer</text>
+<rect x="617" y="240" width="96" height="50" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="665" y="270" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Computer</text>
+<rect x="782" y="240" width="86" height="50" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="825" y="262" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Mains</text>
+<text x="825" y="280" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">or USB</text>
+<text x="678" y="205" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">USB</text>
+<text x="747" y="116" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">audio</text>
+<text x="612" y="345" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">A meter won&#x27;t show it.</text>
+<text x="612" y="364.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">Unplug USB when you play.</text>
 </svg>

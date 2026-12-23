@@ -1,6 +1,6 @@
 """The power path of Samplotron and its two separate grounds, from its docs/documentation.md."""
 
-from sketch import PAPER, SOFT, Drawing
+from sketch import SILVER, Drawing
 
 ROW, RAIL = 150, 250
 
@@ -44,5 +44,5 @@ def draw():
 
 def _area(d, left, right):
     d.parts.append(
-        f'<rect x="{left}" y="64" width="{right - left}" height="230" rx="10" fill="#f1e9d6"/>'
+        f'<rect x="{left}" y="64" width="{right - left}" height="230" rx="10" fill="{SILVER}"/>'
     )

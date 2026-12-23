@@ -1,6 +1,6 @@
 """Samplotron's output and ground wiring, from docs/documentation.md in its repository."""
 
-from sketch import INK, PAPER, SOFT, Drawing
+from sketch import INK, KINDS, PANEL, PAPER, SOFT, Drawing
 
 STAR = (500, 400)
 
@@ -27,14 +27,14 @@ def draw():
     d.text(60, 98, "metal box", size=15, color=SOFT, bold=True)
 
     d.parts.append(
-        f'<rect x="80" y="122" width="190" height="210" rx="7" fill="#fffdf7" stroke="{INK}" stroke-width="2"/>'
+        f'<rect x="80" y="122" width="190" height="210" rx="7" fill="{PANEL}" stroke="{INK}" stroke-width="2"/>'
     )
     d.text(96, 148, "Audio board", size=15, bold=True)
     d.text(96, 167, "with the ESP32", size=14, color=SOFT)
     for y, name, kind in ((195, "headphone tip", "analog"), (245, "headphone ground", "plain"), (300, "ESP32 GND pin", "plain")):
         d.terminal(270, y, name, kind=kind)
     d.parts.append(
-        f'<rect x="80" y="368" width="190" height="84" rx="7" fill="#fffdf7" stroke="{INK}" stroke-width="2"/>'
+        f'<rect x="80" y="368" width="190" height="84" rx="7" fill="{PANEL}" stroke="{INK}" stroke-width="2"/>'
     )
     d.text(96, 393, "Isolator output, 5 V", size=15, bold=True)
     d.terminal(270, 430, "minus")
@@ -62,7 +62,7 @@ def draw():
     d.text(STAR[0] + 24, STAR[1] + 12, "star point", size=16, bold=True)
 
     d.wire((STAR[0], 410), (STAR[0], 483), kind="power")
-    d.parts.append('<path d="M488,436l24,24M512,436l-24,24" stroke="#8a1c3b" stroke-width="4"/>')
+    d.parts.append(f'<path d="M488,436l24,24M512,436l-24,24" stroke="{KINDS["power"][0]}" stroke-width="4"/>')
     d.text(524, 453, "an earlier version, now removed:\nit let the screen's noise into the output", size=14)
 
     d.wire((40, 530), (74, 530), kind="analog")

@@ -1,58 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" width="900" height="570" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">Five ground wires, one point, and the box apart</title>
 <desc id="description">The wiring inside Samplotron. One headphone channel of the audio board goes to one end of the volume potentiometer, and its middle contact goes to the tip of the output jack. Five ground wires meet at one star point: headphone ground, the ESP32 GND pin, the minus of the isolator&#x27;s 5 V output, the other end of the potentiometer and the sleeve of the output jack. The metal box is not connected, and the jack does not touch it. A crossed-out wire from the star point to the box shows an earlier version, where noise from the screen got into the output. The minus of the 9 V adapter does not go to the star point. The wiring of the screen is not shown. This is only for a low-voltage box with a separate adapter. With mains voltage inside, the metal case must go to protective earth.</desc>
-<rect width="900" height="570" rx="12" fill="#fbf7ec"/>
-<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">Five ground wires, one point, and the box apart</text>
-<rect x="40" y="66" width="760" height="420" rx="12" fill="none" stroke="#6d6558" stroke-width="7"/>
-<rect x="792" y="172" width="16" height="126" fill="#fbf7ec"/>
-<text x="60" y="98" font-size="15" font-weight="600" text-anchor="start" fill="#6d6558">metal box</text>
-<rect x="80" y="122" width="190" height="210" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="96" y="148" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Audio board</text>
-<text x="96" y="167" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">with the ESP32</text>
-<circle cx="270" cy="195" r="5" fill="#fbf7ec" stroke="#b5450b" stroke-width="2"/>
-<text x="257" y="200" font-size="14" font-weight="400" text-anchor="end" fill="#2b2620">headphone tip</text>
-<circle cx="270" cy="245" r="5" fill="#fbf7ec" stroke="#2b2620" stroke-width="2"/>
-<text x="257" y="250" font-size="14" font-weight="400" text-anchor="end" fill="#2b2620">headphone ground</text>
-<circle cx="270" cy="300" r="5" fill="#fbf7ec" stroke="#2b2620" stroke-width="2"/>
-<text x="257" y="305" font-size="14" font-weight="400" text-anchor="end" fill="#2b2620">ESP32 GND pin</text>
-<rect x="80" y="368" width="190" height="84" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="96" y="393" font-size="15" font-weight="600" text-anchor="start" fill="#2b2620">Isolator output, 5 V</text>
-<circle cx="270" cy="430" r="5" fill="#fbf7ec" stroke="#2b2620" stroke-width="2"/>
-<text x="257" y="435" font-size="14" font-weight="400" text-anchor="end" fill="#2b2620">minus</text>
-<text x="80" y="471" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">the 9 V adapter&#x27;s minus does not go here</text>
-<rect x="305" y="91" width="190" height="70" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="400" y="115" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">OLED screen</text>
-<text x="400" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">source of the noise,</text>
-<text x="400" y="151.2" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">wiring not shown</text>
-<polyline points="275,195 500,195" fill="none" stroke="#b5450b" stroke-width="2"/>
-<g transform="translate(500 250) rotate(90)"><path d="M-55,0H-22M22,0H55" stroke="#2b2620" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#fbf7ec" stroke="#2b2620" stroke-width="2"/></g>
-<text x="520" y="255" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620"></text>
-<polyline points="500,194 500,228" fill="none" stroke="#b5450b" stroke-width="2"/>
-<text x="482" y="255" font-size="14" font-weight="400" text-anchor="end" fill="#2b2620">volume</text>
-<polyline points="640,195 600,195 600,250 509,250" fill="none" stroke="#b5450b" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(509 250) rotate(180)"/>
-<polyline points="640,195 795,195" fill="none" stroke="#b5450b" stroke-width="2"/>
-<circle cx="800" cy="195" r="5" fill="#fbf7ec" stroke="#b5450b" stroke-width="2"/>
-<text x="813" y="200" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">tip</text>
-<circle cx="800" cy="275" r="5" fill="#fbf7ec" stroke="#2b2620" stroke-width="2"/>
-<text x="813" y="280" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">sleeve</text>
-<text x="780" y="140" font-size="15" font-weight="600" text-anchor="end" fill="#2b2620">output jack,</text>
-<text x="780" y="159" font-size="14" font-weight="400" text-anchor="end" fill="#2b2620">not touching the box</text>
-<polyline points="500,305 500,400" fill="none" stroke="#2b2620" stroke-width="2"/>
-<polyline points="275,245 370,245 500,400" fill="none" stroke="#2b2620" stroke-width="2"/>
-<polyline points="275,300 330,300 500,400" fill="none" stroke="#2b2620" stroke-width="2"/>
-<polyline points="275,430 380,430 500,400" fill="none" stroke="#2b2620" stroke-width="2"/>
-<polyline points="795,275 690,275 500,400" fill="none" stroke="#2b2620" stroke-width="2"/>
-<circle cx="500" cy="400" r="10" fill="#2b2620"/>
-<text x="524" y="412" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">star point</text>
-<polyline points="500,410 500,483" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<path d="M488,436l24,24M512,436l-24,24" stroke="#8a1c3b" stroke-width="4"/>
-<text x="524" y="453" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">an earlier version, now removed:</text>
-<text x="524" y="471.2" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">it let the screen&#x27;s noise into the output</text>
-<polyline points="40,530 74,530" fill="none" stroke="#b5450b" stroke-width="2"/>
-<text x="82" y="535" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">sound</text>
-<polyline points="160,530 194,530" fill="none" stroke="#2b2620" stroke-width="2"/>
-<text x="202" y="535" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">ground</text>
-<text x="300" y="525" font-size="14" font-weight="600" text-anchor="start" fill="#2b2620">Only for a low-voltage box with a separate adapter.</text>
-<text x="300" y="545" font-size="14" font-weight="400" text-anchor="start" fill="#2b2620">With mains voltage inside, the metal case must go to protective earth.</text>
+<rect width="900" height="570" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Five ground wires, one point, and the box apart</text>
+<rect x="40" y="66" width="760" height="420" rx="12" fill="none" stroke="#5b6874" stroke-width="7"/>
+<rect x="792" y="172" width="16" height="126" fill="#f3f6f9"/>
+<text x="60" y="98" font-size="15" font-weight="600" text-anchor="start" fill="#5b6874">metal box</text>
+<rect x="80" y="122" width="190" height="210" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="96" y="148" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Audio board</text>
+<text x="96" y="167" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">with the ESP32</text>
+<circle cx="270" cy="195" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="257" y="200" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">headphone tip</text>
+<circle cx="270" cy="245" r="5" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
+<text x="257" y="250" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">headphone ground</text>
+<circle cx="270" cy="300" r="5" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
+<text x="257" y="305" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">ESP32 GND pin</text>
+<rect x="80" y="368" width="190" height="84" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="96" y="393" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Isolator output, 5 V</text>
+<circle cx="270" cy="430" r="5" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
+<text x="257" y="435" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">minus</text>
+<text x="80" y="471" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">the 9 V adapter&#x27;s minus does not go here</text>
+<rect x="305" y="91" width="190" height="70" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="400" y="115" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">OLED screen</text>
+<text x="400" y="133" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">source of the noise,</text>
+<text x="400" y="151.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">wiring not shown</text>
+<polyline points="275,195 500,195" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(500 250) rotate(90)"><path d="M-55,0H-22M22,0H55" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="520" y="255" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<polyline points="500,194 500,228" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="482" y="255" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">volume</text>
+<polyline points="640,195 600,195 600,250 509,250" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(509 250) rotate(180)"/>
+<polyline points="640,195 795,195" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="800" cy="195" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="813" y="200" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">tip</text>
+<circle cx="800" cy="275" r="5" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
+<text x="813" y="280" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">sleeve</text>
+<text x="780" y="140" font-size="15" font-weight="600" text-anchor="end" fill="#26303a">output jack,</text>
+<text x="780" y="159" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">not touching the box</text>
+<polyline points="500,305 500,400" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="275,245 370,245 500,400" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="275,300 330,300 500,400" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="275,430 380,430 500,400" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="795,275 690,275 500,400" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="500" cy="400" r="10" fill="#26303a"/>
+<text x="524" y="412" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">star point</text>
+<polyline points="500,410 500,483" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M488,436l24,24M512,436l-24,24" stroke="#2f4a63" stroke-width="4"/>
+<text x="524" y="453" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">an earlier version, now removed:</text>
+<text x="524" y="471.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">it let the screen&#x27;s noise into the output</text>
+<polyline points="40,530 74,530" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="82" y="535" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">sound</text>
+<polyline points="160,530 194,530" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="202" y="535" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">ground</text>
+<text x="300" y="525" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">Only for a low-voltage box with a separate adapter.</text>
+<text x="300" y="545" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">With mains voltage inside, the metal case must go to protective earth.</text>
 </svg>

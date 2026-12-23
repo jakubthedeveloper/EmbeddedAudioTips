@@ -1,37 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">What a core does when it has no work</title>
 <desc id="description">Two flows. Without the fix: no work, the core sleeps, the current drops, until the next job. With the fix: no work, the callback counts to 1,000 and says call me again, and this repeats until the next job, so the core never sleeps.</desc>
-<rect width="900" height="330" rx="12" fill="#fbf7ec"/>
-<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">What a core does when it has no work</text>
-<text x="24" y="110" font-size="14" font-weight="600" text-anchor="start" fill="#2b2620">Without the fix</text>
-<rect x="160" y="80" width="110" height="50" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="215" y="110" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">no work</text>
-<polyline points="270,105 330,105" fill="none" stroke="#2b2620" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(330 105) rotate(0)"/>
-<rect x="750" y="80" width="120" height="50" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
-<text x="810" y="110" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">next job</text>
-<text x="24" y="235" font-size="14" font-weight="600" text-anchor="start" fill="#2b2620">With the fix</text>
-<rect x="160" y="205" width="110" height="50" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="215" y="235" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">no work</text>
-<polyline points="270,230 330,230" fill="none" stroke="#2b2620" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(330 230) rotate(0)"/>
-<rect x="750" y="205" width="120" height="50" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
-<text x="810" y="235" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">next job</text>
-<rect x="330" y="80" width="180" height="50" rx="7" fill="#fffdf7" stroke="#8a1c3b" stroke-width="2"/>
-<text x="420" y="102" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">the core sleeps</text>
-<text x="420" y="120" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">the current drops</text>
-<polyline points="510,105 750,105" fill="none" stroke="#2b2620" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(750 105) rotate(0)"/>
-<rect x="330" y="205" width="180" height="50" rx="7" fill="#fffdf7" stroke="#b5450b" stroke-width="2"/>
-<text x="420" y="227" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">count to 1,000</text>
-<text x="420" y="245" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">in fast memory (IRAM)</text>
-<polyline points="510,230 560,230" fill="none" stroke="#2b2620" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(560 230) rotate(0)"/>
-<rect x="560" y="205" width="150" height="50" rx="7" fill="#fffdf7" stroke="#b5450b" stroke-width="2"/>
-<text x="635" y="235" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">&quot;call me again&quot;</text>
-<polyline points="710,230 750,230" fill="none" stroke="#2b2620" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(750 230) rotate(0)"/>
-<polyline points="635,255 635,290 420,290 420,255" fill="none" stroke="#b5450b" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(420 255) rotate(-90)"/>
-<text x="527" y="308" font-size="14" font-weight="400" text-anchor="middle" fill="#6d6558">again and again, so the core stays awake</text>
+<rect width="900" height="330" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">What a core does when it has no work</text>
+<text x="24" y="110" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">Without the fix</text>
+<rect x="160" y="80" width="110" height="50" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="215" y="110" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">no work</text>
+<polyline points="270,105 330,105" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(330 105) rotate(0)"/>
+<rect x="750" y="80" width="120" height="50" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="810" y="110" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">next job</text>
+<text x="24" y="235" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">With the fix</text>
+<rect x="160" y="205" width="110" height="50" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="215" y="235" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">no work</text>
+<polyline points="270,230 330,230" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(330 230) rotate(0)"/>
+<rect x="750" y="205" width="120" height="50" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="810" y="235" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">next job</text>
+<rect x="330" y="80" width="180" height="50" rx="7" fill="#e3e9ef" stroke="#2f4a63" stroke-width="2"/>
+<text x="420" y="102" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">the core sleeps</text>
+<text x="420" y="120" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the current drops</text>
+<polyline points="510,105 750,105" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(750 105) rotate(0)"/>
+<rect x="330" y="205" width="180" height="50" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="420" y="227" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">count to 1,000</text>
+<text x="420" y="245" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">in fast memory (IRAM)</text>
+<polyline points="510,230 560,230" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(560 230) rotate(0)"/>
+<rect x="560" y="205" width="150" height="50" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="635" y="235" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">&quot;call me again&quot;</text>
+<polyline points="710,230 750,230" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(750 230) rotate(0)"/>
+<polyline points="635,255 635,290 420,290 420,255" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(420 255) rotate(-90)"/>
+<text x="527" y="308" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">again and again, so the core stays awake</text>
 </svg>

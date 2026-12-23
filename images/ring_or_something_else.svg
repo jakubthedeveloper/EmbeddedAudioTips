@@ -1,57 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">Is it the ring? Two tests</title>
 <desc id="description">The noise is there with the usual power supply and the mixer, also with USB and MIDI unplugged. Test 1 keeps the supply but uses headphones instead of the mixer. If there is noise, it comes from the supply or the box. Only if it is quiet, go to test 2, which uses a power bank and the mixer. If that is noisy, the power supply is not the cause. If it is quiet too, the ring is the likely cause.</desc>
-<rect width="900" height="440" rx="12" fill="#fbf7ec"/>
-<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#2b2620">Is it the ring? Two tests</text>
-<text x="24" y="75" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">As usual, but USB and MIDI unplugged</text>
-<polyline points="150,115 195,115" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#8a1c3b" transform="translate(195 115) rotate(0)"/>
-<polyline points="285,115 335,115" fill="none" stroke="#b5450b" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(335 115) rotate(0)"/>
-<rect x="24" y="91" width="126" height="48" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="87" y="120" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Power supply</text>
-<rect x="195" y="91" width="90" height="48" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="240" y="120" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Your box</text>
-<rect x="335" y="91" width="120" height="48" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="395" y="120" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Mixer</text>
-<text x="490" y="120" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">still noise</text>
-<text x="24" y="195" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">Test 1: no mixer</text>
-<polyline points="150,235 195,235" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#8a1c3b" transform="translate(195 235) rotate(0)"/>
-<polyline points="285,235 335,235" fill="none" stroke="#b5450b" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(335 235) rotate(0)"/>
-<rect x="24" y="211" width="126" height="48" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="87" y="240" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Power supply</text>
-<rect x="195" y="211" width="90" height="48" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="240" y="240" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Your box</text>
-<rect x="335" y="211" width="120" height="48" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
-<text x="395" y="240" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Headphones</text>
-<text x="490" y="219" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">noise</text>
-<polyline points="545,214 580,214" fill="none" stroke="#2b2620" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(580 214) rotate(0)"/>
-<text x="592" y="219" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">the supply or the box itself</text>
-<text x="490" y="259" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">quiet</text>
-<polyline points="545,254 580,254" fill="none" stroke="#2b2620" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(580 254) rotate(0)"/>
-<text x="592" y="259" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">go to test 2</text>
-<text x="24" y="315" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">Test 2, only if test 1 was quiet: no supply</text>
-<polyline points="150,355 195,355" fill="none" stroke="#8a1c3b" stroke-width="2" stroke-dasharray="2 4"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#8a1c3b" transform="translate(195 355) rotate(0)"/>
-<polyline points="285,355 335,355" fill="none" stroke="#b5450b" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#b5450b" transform="translate(335 355) rotate(0)"/>
-<rect x="24" y="331" width="126" height="48" rx="7" fill="#fffdf7" stroke="#1c5d99" stroke-width="2"/>
-<text x="87" y="360" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Power bank</text>
-<rect x="195" y="331" width="90" height="48" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="240" y="360" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Your box</text>
-<rect x="335" y="331" width="120" height="48" rx="7" fill="#fffdf7" stroke="#2b2620" stroke-width="2"/>
-<text x="395" y="360" font-size="15" font-weight="600" text-anchor="middle" fill="#2b2620">Mixer</text>
-<text x="490" y="339" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">noise</text>
-<polyline points="545,334 580,334" fill="none" stroke="#2b2620" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(580 334) rotate(0)"/>
-<text x="592" y="339" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">not the power supply</text>
-<text x="490" y="379" font-size="16" font-weight="600" text-anchor="start" fill="#2b2620">quiet</text>
-<polyline points="545,374 580,374" fill="none" stroke="#2b2620" stroke-width="2"/>
-<path d="M0,0L-11,-5.5V5.5Z" fill="#2b2620" transform="translate(580 374) rotate(0)"/>
-<text x="592" y="379" font-size="15" font-weight="400" text-anchor="start" fill="#2b2620">the ring is the likely cause</text>
-<text x="24" y="420" font-size="14" font-weight="400" text-anchor="start" fill="#6d6558">Blue frames show what changed. The power bank is not charging.</text>
+<rect width="900" height="440" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Is it the ring? Two tests</text>
+<text x="24" y="75" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">As usual, but USB and MIDI unplugged</text>
+<polyline points="150,115 195,115" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2f4a63" transform="translate(195 115) rotate(0)"/>
+<polyline points="285,115 335,115" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(335 115) rotate(0)"/>
+<rect x="24" y="91" width="126" height="48" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="87" y="120" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Power supply</text>
+<rect x="195" y="91" width="90" height="48" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="240" y="120" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Your box</text>
+<rect x="335" y="91" width="120" height="48" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="395" y="120" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Mixer</text>
+<text x="490" y="120" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">still noise</text>
+<text x="24" y="195" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Test 1: no mixer</text>
+<polyline points="150,235 195,235" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2f4a63" transform="translate(195 235) rotate(0)"/>
+<polyline points="285,235 335,235" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(335 235) rotate(0)"/>
+<rect x="24" y="211" width="126" height="48" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="87" y="240" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Power supply</text>
+<rect x="195" y="211" width="90" height="48" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="240" y="240" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Your box</text>
+<rect x="335" y="211" width="120" height="48" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="395" y="240" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Headphones</text>
+<text x="490" y="219" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">noise</text>
+<polyline points="545,214 580,214" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(580 214) rotate(0)"/>
+<text x="592" y="219" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">the supply or the box itself</text>
+<text x="490" y="259" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">quiet</text>
+<polyline points="545,254 580,254" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(580 254) rotate(0)"/>
+<text x="592" y="259" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">go to test 2</text>
+<text x="24" y="315" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Test 2, only if test 1 was quiet: no supply</text>
+<polyline points="150,355 195,355" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#2f4a63" transform="translate(195 355) rotate(0)"/>
+<polyline points="285,355 335,355" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(335 355) rotate(0)"/>
+<rect x="24" y="331" width="126" height="48" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="87" y="360" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Power bank</text>
+<rect x="195" y="331" width="90" height="48" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="240" y="360" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Your box</text>
+<rect x="335" y="331" width="120" height="48" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="395" y="360" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Mixer</text>
+<text x="490" y="339" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">noise</text>
+<polyline points="545,334 580,334" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(580 334) rotate(0)"/>
+<text x="592" y="339" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">not the power supply</text>
+<text x="490" y="379" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">quiet</text>
+<polyline points="545,374 580,374" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(580 374) rotate(0)"/>
+<text x="592" y="379" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">the ring is the likely cause</text>
+<text x="24" y="420" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The blue boxes show what changed. The power bank is not charging.</text>
 </svg>

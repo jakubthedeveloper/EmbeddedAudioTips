@@ -4,7 +4,7 @@ The firmware reports only the slowest block of each half second. "Usual" is the 
 those reports and "worst" is the highest one.
 """
 
-from sketch import INK, PAPER, SOFT, Drawing
+from sketch import INK, ON_FILL, SOFT, Drawing
 
 BARS = (
     (1, 80, "usual", "power"),
@@ -28,7 +28,7 @@ def draw():
     chart.y_axis({v: f"{v} %" for v in (0, 50, 100)}, "Part of the 1.45 ms that a block has")
     for x, value, _, kind in BARS:
         chart.bar(x, value, kind=kind, width=62)
-        d.text(chart.x(x), chart.y(40), f"{value} %", size=15, anchor="middle", bold=True, color=PAPER)
+        d.text(chart.x(x), chart.y(40), f"{value} %", size=15, anchor="middle", bold=True, color=ON_FILL[kind])
     chart.x_axis({x: label for x, _, label, _ in BARS})
     d.wire((chart.left, chart.y(100)), (chart.right, chart.y(100)), kind="power")
     d.text(chart.x(3), chart.y(100) - 24, "the next block\narrives here", size=14, anchor="middle", color=INK)

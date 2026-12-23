@@ -1,6 +1,6 @@
 """Hum lines of the DubVoxBox in two recordings, from docs/analog/README.md, Hum (2026-12-20)."""
 
-from sketch import KINDS, SOFT, Drawing
+from sketch import FILLS, KINDS, SOFT, Drawing
 
 FLOOR = -100
 # Line and suspect, level with the knob-reading chip powered (noise-lr.wav), and unpowered (noise-no-ads.wav), dBFS.
@@ -20,7 +20,7 @@ def draw():
         "unpowered: -71.3, -44.7 and -51.2 dBFS.",
     )
     for x, kind, label in ((24, "analog", "knob-reading chip powered"), (300, "plain", "knob-reading chip unpowered")):
-        d.parts.append(f'<rect x="{x}" y="55" width="16" height="16" rx="3" fill="{KINDS[kind][0]}"/>')
+        d.parts.append(f'<rect x="{x}" y="55" width="16" height="16" rx="3" fill="{FILLS[kind]}" stroke="{KINDS[kind][0]}" stroke-width="1.5"/>')
         d.text(x + 24, 68, label, size=14)
 
     c = d.chart(80, 130, 830, 360, (0.5, 3.5), (FLOOR, -30))

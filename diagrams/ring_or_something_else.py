@@ -21,9 +21,9 @@ def draw():
         d.text(24, y - 40, title, size=16, bold=True)
         d.wire((150, y), (195, y), kind="power", arrow=True)
         d.wire((285, y), (335, y), kind="analog", arrow=True)
-        d.box(87, y, 126, 48, source, kind="digital" if source == "Power bank" else "plain")
+        d.box(87, y, 126, 48, source, kind="analog" if source == "Power bank" else "plain")
         d.box(240, y, 90, 48, "Your box")
-        d.box(395, y, 120, 48, listener, kind="digital" if listener == "Headphones" else "plain")
+        d.box(395, y, 120, 48, listener, kind="analog" if listener == "Headphones" else "plain")
         if results is None:
             d.text(490, y + 5, "still noise", size=16, bold=True)
             continue
@@ -32,5 +32,5 @@ def draw():
             d.text(490, y + offset, heard, size=16, bold=True)
             d.wire((545, y + offset - 5), (580, y + offset - 5), arrow=True)
             d.text(592, y + offset, meaning, size=15)
-    d.text(24, 420, "Blue frames show what changed. The power bank is not charging.", color=SOFT)
+    d.text(24, 420, "The blue boxes show what changed. The power bank is not charging.", color=SOFT)
     return d
