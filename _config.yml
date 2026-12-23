@@ -12,6 +12,10 @@ repository: jakubthedeveloper/EmbeddedAudioTips
 
 theme: jekyll-theme-primer
 
+# Proves to Google Search Console who owns the website. Keep it.
+webmaster_verifications:
+  google: KTfOU2XyKKZH3egKtWKYbtCSqe-wH_YasYQygBQOFrA
+
 # The picture shown when somebody shares a link to any page.
 defaults:
   - scope:
