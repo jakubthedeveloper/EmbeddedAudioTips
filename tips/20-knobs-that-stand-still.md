@@ -6,13 +6,13 @@
 
 DubVoxBox is my delay and reverb box for voice and melodica. An ESP32 (a small processor board) reads its knobs a hundred times a second. In a one-minute test nobody touched the panel, and the readings still moved, by one step up or down at most.
 
-One step sounds like nothing, but on some knobs it is enough to move the pitch. The TIME knob goes from an echo of 50 ms to one of 1.5 seconds in 255 steps, so each step changes the time by 1.3 %. My echo works like a tape, where a change of time bends the pitch of the repeats, here by up to about 23 cents. That is almost a quarter of a semitone (calculated).
+One step sounds like nothing, but on some knobs it is enough to move the pitch. The TIME knob goes from an echo of 50 ms to one of 1.5 seconds in 255 steps, so each step changes the time by 1.3 %. My echo works like a tape, where a change of time bends the pitch of the repeats, here by up to about 23 cents. That is almost a quarter of a [semitone](glossary.md#semitone) (calculated).
 
 ## What was going on
 
-A knob is a *potentiometer*, a part that gives a voltage between zero and full, depending on where you turn it. A *converter* turns this voltage into a number. Mine is a separate chip, the ADS7830, and it has only 256 numbers, from 0 to 255. When the voltage lies close to the border between two numbers, a tiny bit of electrical noise is enough to flip the reading from one to the other.
+A knob is a *potentiometer*, a part that gives a voltage between zero and full, depending on where you turn it. A *converter* turns this voltage into a number. Mine is a separate chip, the ADS7830, on [two wires of its own](22-knobs-on-their-own-bus.md), and it has only 256 numbers, from 0 to 255. When the voltage lies close to the border between two numbers, a tiny bit of electrical noise is enough to flip the reading from one to the other.
 
-Each knob has a small filter made of two parts, a resistor and a capacitor, which stops fast noise before the converter. The rest is up to the program.
+Each knob has a small filter made of two parts, a resistor and a [capacitor](glossary.md#capacitor), which stops fast noise before the converter. The rest is up to the program.
 
 ## Three ways to calm it down
 
@@ -69,10 +69,10 @@ Turn the mixer down first, because a program that prints a lot can make gaps in 
    ```
 
 2. Set the knobs somewhere in the middle, wait a second, clear what the program remembered and don't touch anything for a minute.
-3. Look at the readings. In my box they stay within one step up or down. If one knob moves much more, unplug the box and check that knob's wires, ground and capacitor, then plug it in again and repeat. An input with nothing connected wanders by itself, so leave it out.
+3. Look at the readings. In my box they stay within one step up or down. If one knob moves much more, unplug the box and check that knob's wires, ground and capacitor, then plug it in again and repeat. An input with nothing connected wanders by itself, so leave it out. A socket for a pedal needs one resistor against that, see [How does my box know that no pedal is plugged in?](21-expression-pedal.md)
 4. Look at the finished values. The lowest and the highest should be the same, or one step apart if the value moved once. If they are further apart, but the readings are fine, make the dead zone one step wider and repeat.
 5. Do the same with the knobs close to each end, and then at the ends. There the value should be exactly 0 and exactly 1. With a dead zone like the one in RudeBox it can stop a little short.
-6. Take the printing out of the program and keep the mixer low. Play a long sound and turn a knob that changes pitch or time, from end to end in about ten seconds. **Don't use feedback, gain or volume for this**, because they can get very loud. If you hear stairs, the value jumps. Then turn the same knob fast. If the sound comes too late after your hand, make the filter faster.
+6. Take the printing out of the program and keep the mixer low. Play a long sound and turn a knob that changes pitch or time, from end to end in about ten seconds. **Don't use feedback, [gain](glossary.md#gain) or volume for this**, because they can get very loud. If you hear stairs, the value jumps. Then turn the same knob fast. If the sound comes too late after your hand, make the filter faster.
 
 ## Going deeper
 

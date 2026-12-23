@@ -1,6 +1,6 @@
 # The hum that was my own code
 
-> **In short:** My echo box hummed because its processor fell asleep between jobs, hundreds of times a second. Now a short counting loop in fast memory keeps it awake, and the main tone is about 40 dB quieter (measured). The price is processor time.
+> **In short:** My echo box hummed because its processor fell asleep between jobs, hundreds of times a second. Now a short counting loop in fast memory keeps it awake, and the main tone is about 40 [dB](glossary.md#db) quieter (measured). The price is processor time.
 
 ## What I heard
 
@@ -16,7 +16,7 @@ The whole hunt is in [Unplug it until it goes quiet](03-unplug-it-until-it-goes-
 
 Both tones match something that my program does over and over:
 
-- It handles sound in small packets (blocks) of 64 samples. At 44,100 samples a second that makes 689 blocks a second, exactly the higher tone.
+- It handles sound in small packets (blocks) of 64 [samples](glossary.md#sample). At 44,100 samples a second that makes 689 blocks a second, exactly the higher tone.
 - It reads the knobs every 10 milliseconds, so 100 times a second, which fits the lower tone.
 
 The ESP32 has two cores (two processors in one chip). When a core has nothing to do, the system stops it until the next job arrives, and a sleeping core needs less current than a working one. So the current goes down and up again with every block and every knob reading. Do that 689 times a second and you get a 689 Hz tone, only in the power supply instead of in the air.
@@ -45,7 +45,7 @@ The final version is that callback on both cores, with the counting, in IRAM.
 
 ![Bars of measured level for three firmwares. At 689 Hz: no fix -42.3, busy tasks -57.5, final callback -82.1 dBFS. At 100 Hz: -46.5, -87.8 and -57.3. All noise together: -37.9, -50.2 and -48.8.](../images/hum_levels_by_firmware.svg)
 
-The numbers are in dBFS (decibels below the loudest level a recording can hold), so −82 is much quieter than −42. All recordings were made with the same setup.
+The numbers are in [dBFS](glossary.md#dbfs) (decibels below the loudest level a recording can hold), so −82 is much quieter than −42. All recordings were made with the same setup.
 
 With the final version 689 Hz is 40 dB lower, which means a signal a hundred times smaller. 100 Hz is 11 dB lower, so it's weaker but not gone.
 
@@ -61,7 +61,7 @@ It costs processor time, because each block has to be ready before the next one 
 
 **Turn down the mixer or the headphones before you reset or reprogram the board**, because it may thump. Don't move the volume knob on the box, or the hum will change with it.
 
-1. Divide your sample rate by your block size, for example 44,100 / 64 = 689. If your hum has [that frequency](02-what-is-that-hum.md), suspect your own program. Do the same for anything else that repeats, but remember that 100 Hz can also be the 50 Hz mains, doubled.
+1. Divide your [sample rate](glossary.md#sample-rate) by your block size, for example 44,100 / 64 = 689. If your hum has [that frequency](02-what-is-that-hum.md), suspect your own program. Do the same for anything else that repeats, but remember that 100 Hz can also be the 50 Hz mains, doubled.
 2. Listen while the board is stopped. With the mixer down, hold the reset button and bring the level up slowly. If the hum is gone, it comes from the running board. Turn the level down again before you let go.
 3. Try the cheap fix first, which is the callback below without its counting loop. On my box it gave the first 17 dB and cost almost nothing: the slowest block took 94.6 % of its time instead of 94.1 %. Record with and without it, with the same cables and knob positions. If the tone drops, sleep is at least part of the cause.
 4. Add the loop only if you need more, then measure how long your blocks take and listen for gaps while you turn every knob.

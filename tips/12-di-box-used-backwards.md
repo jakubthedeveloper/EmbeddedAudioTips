@@ -4,7 +4,7 @@
 
 ## The question
 
-DubVoxBox is my delay and reverb box for voice and melodica, built on an ESP32 (a small processor board). One microphone, a Shure SM58, is there for both. Its signal is only a few hundredths of a volt, even with a loud voice close to it (calculated), and the line input of an audio board expects much more, up to about 1 V on mine.
+DubVoxBox is my delay and reverb box for voice and melodica, built on an ESP32 (a small processor board). One microphone, a Shure SM58, is there for both. Its signal is only a few hundredths of a volt, even with a loud voice close to it (calculated), and the [line input](glossary.md#line-level) of an audio board expects much more, up to about 1 V on mine.
 
 So the signal has to get bigger before it reaches the electronics. The first part that does this in my setup is a DI box, connected the wrong way round:
 
@@ -30,13 +30,13 @@ The adapter is easy to forget. The XLR on my DI boxes has pins, because it's mad
 
 A *dynamic* microphone, like the SM58, makes its signal without any power. Most condenser microphones need phantom power, and they would stay silent here.
 
-A DI box gives one fixed step and has no knob. In my box the GAIN stage comes right after it and adds up to 12 dB more, which is about four times (calculated). How it's built is in [The little board between a microphone and an ESP32](11-board-between-microphone-and-esp32.md).
+A DI box gives one fixed step and has no knob. In my box the GAIN stage comes right after it and adds up to 12 [dB](glossary.md#db) more, which is about four times (calculated). How it's built is in [The little board between a microphone and an ESP32](11-board-between-microphone-and-esp32.md).
 
 ## Where it can go wrong
 
 ### The input is too heavy a load
 
-An input takes a little current from whatever feeds it. How little depends on its *impedance*, given in ohms: the more ohms, the less it takes. Through a reversed DI box the microphone has to give ten times that current, at a tenth of the voltage, so to the microphone the input seems to have a hundred times fewer ohms and is much harder to drive.
+An input takes a little current from whatever feeds it. How little depends on its *[impedance](glossary.md#impedance)*, given in ohms: the more ohms, the less it takes. Through a reversed DI box the microphone has to give ten times that current, at a tenth of the voltage, so to the microphone the input seems to have a hundred times fewer ohms and is much harder to drive.
 
 ![A microphone feeds two different inputs through a reversed 1:10 DI box. LINE IN of the ESP32 board has 20,000 ohms and the microphone sees 200 ohms, a heavy load: it gets quieter and the tone may change. The GAIN input of my analog board has 470,000 ohms and the microphone sees 4,700 ohms, an easy load: almost all of the voltage stays. Calculated for a typical 1:10 box.](../images/di_box_load_on_the_mic.svg)
 
@@ -62,7 +62,7 @@ First find out how much your own DI box does. You need a meter that shows milliv
 
 1. Switch PAD off and leave the XLR socket empty.
 2. Connect the synth to the jack input, so forwards, and hold the note.
-3. Measure the AC voltage between tip and sleeve of the jack signal. If your DI box has a second jack (THRU or LINK), put a loose jack plug in it and measure there. If it has only one, unscrew the cover of the plug on the synth cable, plug it in again and measure on its two contacts.
+3. Measure the AC voltage between tip and [sleeve](glossary.md#tip-and-sleeve) of the jack signal. If your DI box has a second jack (THRU or LINK), put a loose jack plug in it and measure there. If it has only one, unscrew the cover of the plug on the synth cable, plug it in again and measure on its two contacts.
 4. Measure between pins 2 and 3 of the XLR and divide the first number by the second. A typical box gives about 10 to 12. If you get much more, check PAD again. Backwards, the box makes the microphone bigger by about the same number.
 5. Turn the synth down and unplug it.
 
@@ -87,7 +87,7 @@ If you test with a mixer instead of a microphone, find the channel where your bo
 
 **The numbers.** Ten times the voltage is +20 dB. Impedance changes with the square of the ratio, so 1:10 gives 470 kΩ / 100 = 4.7 kΩ. With 1:12 it's 470 kΩ / 144 = 3.3 kΩ, and a 20 kΩ line input becomes about 140 Ω.
 
-This is what comes out of the DI box and what the codec (the chip that turns sound into numbers) makes of it. It's calculated for the DI box straight into LINE IN, with +20 dB and no load, so the real levels are lower. dBu is a scale of voltage where 0 is 0.775 V, and 0 dBFS is the loudest level the codec can record.
+This is what comes out of the DI box and what the codec (the chip that turns sound into numbers) makes of it. It's calculated for the DI box straight into LINE IN, with +20 dB and no load, so the real levels are lower. dBu is a scale of voltage where 0 is 0.775 V, and 0 [dBFS](glossary.md#dbfs) is the loudest level the codec can record.
 
 | Into the DI box | Out of it | In the codec |
 |---|---|---|

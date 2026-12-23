@@ -4,7 +4,7 @@
 
 ## The question
 
-DubVoxBox is my delay and reverb box for voice and melodica, built on an ESP32 (a small processor board). Its GAIN knob sets how loud the voice goes in. If it's too low, the voice is close to the noise. If it's too high, the loudest notes get distorted.
+DubVoxBox is my delay and reverb box for voice and melodica, built on an ESP32 (a small processor board). Its [GAIN](glossary.md#gain) knob sets how loud the voice goes in. If it's too low, the voice is close to the noise. If it's too high, the loudest notes get distorted.
 
 A light marked CLIP helps to find the right place: raise GAIN until it comes on in the loudest parts only.
 
@@ -16,7 +16,7 @@ Every device has a ceiling, a level that it can't go above. When a wave is talle
 
 ![Three example hits, calculated for the codec alone, because a stage before it can clip earlier. Each has the codec's ceiling at 0 dBFS and a line for the light at -3 dBFS, above and below the middle. The first hit peaks at -9 dBFS and the light is dark. The second peaks at -1.5 dBFS: the light is on and the wave is still whole. The third is 5 dB too loud: the light is on and its tops are cut off flat at the codec's ceiling.](../images/clip_light_before_the_ceiling.svg)
 
-The ceiling here belongs to the *codec*, the chip that turns sound into numbers and back. Levels are in dBFS, which means decibels below the largest number the codec can give. My light comes on at −3 dBFS, about 71% of the way up, so the codec still has a little room when you see it. The level at which it comes on is its *threshold*.
+The ceiling here belongs to the *[codec](glossary.md#codec)*, the chip that turns sound into numbers and back. Levels are in [dBFS](glossary.md#dbfs), which means decibels below the largest number the codec can give. My light comes on at −3 dBFS, about 71% of the way up, so the codec still has a little room when you see it. The level at which it comes on is its *threshold*.
 
 In my box the op-amp before the codec (the chip that makes the voice louder) has a lower ceiling, so it clips before the codec does. What that means for the light is in [Why this way](#why-this-way).
 
@@ -30,7 +30,7 @@ The parts around GAIN and SUM are described in [The little board between a micro
 
 ## Why it stays on for 150 ms
 
-A peak can be over in a few samples, far too short to see. So the program keeps the light on for 150 ms after the last number above the threshold.
+A peak can be over in a few [samples](glossary.md#sample), far too short to see. So the program keeps the light on for 150 ms after the last number above the threshold.
 
 ![Left: one top of a 1 kHz tone at -2 dBFS, drawn as single samples. Only 7 samples, 0.15 ms, are above the line at -3 dBFS. Right: how long the light is on. Without a hold about 10 ms, one round of the program. With the 150 ms hold of my box at least 150 ms. With a second peak 100 ms after the first at least 250 ms, because each peak starts the 150 ms again. Calculated.](../images/short_peak_long_light.svg)
 
@@ -108,7 +108,7 @@ The project's tests run the real code on a computer. In 16-bit numbers, 23,198 l
 | After GAIN when it clips the bottom too | about 3.4 V |
 | Before GAIN, the highest peak that the op-amp's input is made for (TL074ACN) | about 0.9 V |
 
-**The pin.** The LED is on GPIO22. After a reset this pin floats until the program sets it, and on my board (ESP32 Audio Kit) the LED then glows dimly, because another LED sits on the same pin. So the program makes it an output and switches the light off at the very start.
+**The pin.** The LED is on [GPIO22](glossary.md#gpio). After a reset this pin floats until the program sets it, and on my board (ESP32 Audio Kit) the LED then glows dimly, because another LED sits on the same pin. So the program makes it an output and switches the light off at the very start.
 
 ## Where this comes from
 

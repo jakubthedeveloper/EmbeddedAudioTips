@@ -10,7 +10,7 @@ It had false triggers, which means drums that nobody played. RudeBox plays one s
 
 ## What was going on
 
-A pad gives a small voltage when you hit it. The *codec* (the chip that turns sound into numbers and back) measures it 44,100 times a second. The program gets these numbers and has to decide which of them are a hit. How the pad gets to the codec is in [How do I connect a drum pad to an audio board?](17-connecting-a-drum-pad.md).
+A pad gives a small voltage when you hit it. The *[codec](glossary.md#codec)* (the chip that turns sound into numbers and back) measures it 44,100 times a second. The program gets these numbers and has to decide which of them are a hit. How the pad gets to the codec is in [How do I connect a drum pad to an audio board?](17-connecting-a-drum-pad.md).
 
 Electrical noise comes through the same wire. It can be as high as a real hit, so the height alone doesn't tell them apart. What differs is what comes next. A pad keeps trembling for a moment after the stick, and a spike is over at once.
 
@@ -42,7 +42,7 @@ There is another way to get a drum too many: one real hit that counts twice.
 
 I found it with a push button that I used for testing instead of the pad. One press could play a drum and, about 40-50 ms later, a second one, almost silent. It was enough to restart the sound and cut the first drum short.
 
-The input has a capacitor, which lets only changes through. After a press the signal goes back through zero and then swings weakly to the other side. In the quiet moment around zero the program thought that the hit was over.
+The input has a [capacitor](glossary.md#capacitor), which lets only changes through. After a press the signal goes back through zero and then swings weakly to the other side. In the quiet moment around zero the program thought that the hit was over.
 
 ![An example wave of one press. It goes far above the drawing, is back at zero after about 20 ms and then swings weakly to the other side for more than 100 ms. A drum can start from 180, up or down, and quiet means below 120. Without a lock the program is ready again after about 24 ms, and in this example the weak swing plays a second drum at about 40 ms. With a 60 ms lock it stays locked until the swing is quiet, at about 112 ms, and there is only one drum. Example wave drawn after a measurement, the times are calculated for it.](../images/one_press_two_drums.svg)
 
@@ -52,7 +52,7 @@ Letting the button go played a drum too. It makes the same wave upside down, so 
 
 ## Why this way
 
-The price is time. The program has to wait 2.9 ms to see if the signal lasts, and the drum waits with it. A shorter wait would let more jumps through.
+The price is time. The program has to wait 2.9 ms to see if the signal lasts, and the drum waits with it. A shorter wait would let more jumps through. A key has the same problem, because its contact bounces, see [Sixteen keys on two wires](24-sixteen-keys-on-two-wires.md).
 
 The 60 ms lock has a price too. A second hit within that time is swallowed, so the version with the lock can play at most about 15 hits a second.
 
@@ -80,10 +80,10 @@ Turn the mixer down first. You don't need the sound here, because the log shows 
 One signal can be printed twice, first when it starts and again when the decision is made. If a group with `triggerCandidate` 1 is followed at once by one with 0, read the second.
 
 - **Soft hits are refused:** lower `TRIGGER_FOLLOW_THRESHOLD` (100) in small steps and repeat step 2 after each one, because every step also lets more noise in. If a soft hit isn't printed at all, lower `TRIGGER_PRE_THRESHOLD` (180) the same way, but not below 120.
-- **Drums that nobody played are accepted:** the signal lasts like a hit, so look for the cause outside the program. Check the cable, the ground and the microphone on the board.
+- **Drums that nobody played are accepted:** the signal lasts like a hit, so look for the cause outside the program. Check the cable, the [ground](glossary.md#ground) and the microphone on the board.
 - **One hit gives two drums:** make the lock longer (`RETRIGGER_HOLDOFF_MS`), in small steps, because hits closer together than the lock are swallowed.
 
-These limits are from my box. With another pad or another input gain, expect other numbers.
+These limits are from my box. With another pad or another input [gain](glossary.md#gain), expect other numbers.
 
 **If you want to test with a button, connect it where the pad goes, never straight to LINE IN.** The parts in between [protect the input](13-protecting-an-input.md).
 
@@ -99,7 +99,7 @@ hit = activeSamples >= 48          // numbers of 100 or more, out of 128
    && tailMaximum >= maximum * 0.20f;
 ```
 
-**When the drum really starts.** The program gets the numbers in blocks of 256, which is 5.8 ms. If the 128 numbers end in the same block in which they started, the check adds no delay. If not, the drum starts one block later. On average that gives the same 2.9 ms (calculated).
+**When the drum really starts.** The program gets the numbers in [blocks](glossary.md#block) of 256, which is 5.8 ms. If the 128 numbers end in the same block in which they started, the check adds no delay. If not, the drum starts one block later. On average that gives the same 2.9 ms (calculated).
 
 **When it is ready again.** In the version with the lock, it is ready after the first whole block below 120 that ends when the 60 ms are over. Without the lock, the first such block after the hit is enough. A pad that rings for longer keeps the program locked for longer.
 

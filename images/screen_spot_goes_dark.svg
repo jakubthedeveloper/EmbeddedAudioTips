@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 452" width="900" height="452" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">One spot of the wave: when is it dark?</title>
+<desc id="description">Three time strips of 240 ms for the same spot of a wave that stands still. Clear the whole screen, then draw: dark for 89 ms in every picture, a new picture each 113 ms. Erase the whole wave, then draw: dark for 11 ms in every picture, a new picture each 40 ms. Erase and draw column by column: dark for 0.03 ms, drawn as thin lines that are wider than the real gap, a new picture each 40 ms. Calculated for a loud 110 Hz tone, counting only the data. The second and the third order send the same data.</desc>
+<rect width="900" height="452" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">One spot of the wave: when is it dark?</text>
+<text x="30" y="74" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Clear the whole screen, then draw</text>
+<text x="850" y="74" font-size="15" font-weight="400" text-anchor="end" fill="#26303a">dark for 89 ms, every 113 ms</text>
+<rect x="30" y="86" width="820" height="44" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="92.6" y="86" width="303.8" height="44" fill="#26303a"/>
+<rect x="479.1" y="86" width="303.8" height="44" fill="#26303a"/>
+<text x="30" y="178" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Erase the whole wave, then draw</text>
+<text x="850" y="178" font-size="15" font-weight="400" text-anchor="end" fill="#26303a">dark for 11 ms, every 40 ms</text>
+<rect x="30" y="190" width="820" height="44" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="40.6" y="190" width="38.6" height="44" fill="#26303a"/>
+<rect x="177.2" y="190" width="38.6" height="44" fill="#26303a"/>
+<rect x="313.9" y="190" width="38.6" height="44" fill="#26303a"/>
+<rect x="450.6" y="190" width="38.6" height="44" fill="#26303a"/>
+<rect x="587.2" y="190" width="38.6" height="44" fill="#26303a"/>
+<rect x="723.9" y="190" width="38.6" height="44" fill="#26303a"/>
+<text x="30" y="282" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Erase and draw column by column</text>
+<text x="850" y="282" font-size="15" font-weight="400" text-anchor="end" fill="#26303a">dark for 0.03 ms, every 40 ms</text>
+<rect x="30" y="294" width="820" height="44" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<rect x="72.6" y="294" width="1.5" height="44" fill="#26303a"/>
+<rect x="209.2" y="294" width="1.5" height="44" fill="#26303a"/>
+<rect x="345.9" y="294" width="1.5" height="44" fill="#26303a"/>
+<rect x="482.6" y="294" width="1.5" height="44" fill="#26303a"/>
+<rect x="619.2" y="294" width="1.5" height="44" fill="#26303a"/>
+<rect x="755.9" y="294" width="1.5" height="44" fill="#26303a"/>
+<path d="M30,366L850,366" stroke="#5b6874" stroke-width="1"/>
+<text x="30" y="385" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<text x="166.667" y="385" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">40 ms</text>
+<text x="303.333" y="385" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">80 ms</text>
+<text x="440" y="385" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">120 ms</text>
+<text x="576.667" y="385" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">160 ms</text>
+<text x="713.333" y="385" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">200 ms</text>
+<text x="850" y="385" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">240 ms</text>
+<text x="30" y="414" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Blue: the spot is lit. Black: it is dark. Calculated for a loud 110 Hz tone, only the data.</text>
+<text x="30" y="436" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">In the last strip the thin lines are wider than the real gap.</text>
+</svg>

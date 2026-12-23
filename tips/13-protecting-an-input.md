@@ -1,12 +1,12 @@
 # How do I protect an input without spoiling the sound?
 
-> **In short:** Two clamp diodes to ground protect the input of my drum synth, where the program only needs to know that I hit the pad and how hard. They would flatten every loud part of a voice (calculated), so in my echo box two resistors make the whole signal smaller instead. That protects the codec only if you know the highest voltage that can arrive and choose the resistors for it.
+> **In short:** Two clamp [diodes](glossary.md#diode) to ground protect the input of my drum synth, where the program only needs to know that I hit the pad and how hard. They would flatten every loud part of a voice (calculated), so in my echo box two resistors make the whole signal smaller instead. That protects the [codec](glossary.md#codec) only if you know the highest voltage that can arrive and choose the resistors for it.
 
 ## The question
 
 RudeBox is my drum synthesizer, played from a pad. DubVoxBox is my delay and reverb box for voice and melodica, and I built it from a RudeBox. The board stayed the same, with an ESP32 (a small processor) and a *codec* (the chip that turns sound into numbers and back).
 
-A codec input can be damaged by too much voltage. In both boxes something stronger stands in front of it. A drum pad gives more voltage the harder you hit it, and the microphone goes through an op-amp (an amplifier chip) powered from 9 V, while the codec runs on 3.3 V. How that chip makes the voice bigger is in [The little board between a microphone and an ESP32](11-board-between-microphone-and-esp32.md).
+A codec input can be damaged by too much voltage. In both boxes something stronger stands in front of it. A drum pad gives more voltage the harder you hit it, and the microphone goes through an [op-amp](glossary.md#op-amp) (an amplifier chip) powered from 9 V, while the codec runs on 3.3 V. How that chip makes the voice bigger is in [The little board between a microphone and an ESP32](11-board-between-microphone-and-esp32.md).
 
 The input already had its protection from the drum synth. Could the voice use it too?
 
@@ -51,8 +51,8 @@ My chip is a TL074ACN, and TI makes it in two versions under the same name. An o
 So the divider protects only when:
 
 - **It fits the source.** If you raise the supply of the op-amp, change the chip or connect something stronger, calculate it again.
-- **Both resistors are in place.** With a bad joint at the 15 kΩ one, the box would still play. Only the echo and the reverb would get louder, by about 3.5 dB (calculated), and the codec could get more than its limit.
-- **There is a capacitor between the divider and the codec pin.** On my board, the ESP32 Audio Kit V2.2, it's already there behind the LINE IN jack, so connect the divider on the jack side. Straight on the pin, the resistor to ground would pull down the voltage at which the input rests, and the lower half of the wave could go below ground.
+- **Both resistors are in place.** With a bad joint at the 15 kΩ one, the box would still play. Only the echo and the reverb would get louder, by about 3.5 [dB](glossary.md#db) (calculated), and the codec could get more than its limit.
+- **There is a [capacitor](glossary.md#capacitor) between the divider and the codec pin.** On my board, the ESP32 Audio Kit V2.2, it's already there behind the LINE IN jack, so connect the divider on the jack side. Straight on the pin, the resistor to ground would pull down the voltage at which the input rests, and the lower half of the wave could go below ground.
 - **The codec has power.** Its upper limit is its own supply plus 0.3 V, so with the supply off almost nothing is allowed. Don't send a signal into a codec that is switched off.
 
 The price is level. The divider takes away about 7.6 dB (calculated), so the echo comes back quieter than the voice.

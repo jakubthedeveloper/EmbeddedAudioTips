@@ -1,8 +1,8 @@
 # One ground point, but not the metal box
 
-> **In short:** In my sampler all ground wires meet at one point, and in an earlier version I also connected that point to the metal box. Noise from the screen got into the audio output, so I separated the box from ground, including at the jacks and knobs. This is only for a low-voltage box with a separate adapter.
+> **In short:** In my sampler all [ground](glossary.md#ground) wires meet at one point, and in an earlier version I also connected that point to the metal box. Noise from the screen got into the audio output, so I separated the box from ground, including at the jacks and knobs. This is only for a low-voltage box with a separate adapter.
 
-**If your device has mains voltage inside, stop here.** Its metal case must stay connected to protective earth, the safety wire of the mains plug. That wire can save your life when something breaks inside, so never remove it to cure a noise. My sampler gets 9 V from a separate adapter and has no mains voltage in the box, and everything below is about devices like that.
+**If your device has [mains](glossary.md#mains) voltage inside, stop here.** Its metal case must stay connected to protective earth, the safety wire of the mains plug. That wire can save your life when something breaks inside, so never remove it to cure a noise. My sampler gets 9 V from a separate adapter and has no mains voltage in the box, and everything below is about devices like that.
 
 ## What I heard
 
@@ -12,7 +12,7 @@ This page is about ground inside one device. If the noise comes only when you co
 
 ## What was going on
 
-Current that flows into a part has to flow back to the supply, and the common way back is called *ground*. The audio output uses ground too. A cable carries the sound on its tip, and the mixer compares it with the *sleeve*, the ground contact of the plug. If the voltage on the sleeve changes a little, the mixer takes that for sound.
+Current that flows into a part has to flow back to the supply, and the common way back is called *ground*. The audio output uses ground too. A cable carries the sound on its tip, and the mixer compares it with the *[sleeve](glossary.md#tip-and-sleeve)*, the ground contact of the plug. If the voltage on the sleeve changes a little, the mixer takes that for sound.
 
 No wire is perfect, so a current makes a tiny voltage along it. When a screen and an output share one ground wire, the screen's current can change the voltage on the ground of the output. With a *star*, each part has its own wire to one common point.
 
@@ -55,7 +55,7 @@ A star doesn't cure every noise. In DubVoxBox, my echo box, I moved the ground w
 These steps are for a low-voltage device with a separate adapter. Don't open anything that has mains voltage inside.
 
 1. Turn the mixer down, switch the power off and unplug every cable, the adapter too. If there is a battery, take it out.
-2. Set a multimeter to continuity, the setting that beeps when its two probes are connected. Touch the probes together to hear it.
+2. Set a [multimeter](glossary.md#multimeter) to continuity, the setting that beeps when its two probes are connected. Touch the probes together to hear it.
 3. Look first for a wire that joins ground to the box on purpose. Then do the four checks. Paint doesn't conduct, so find bare metal on the box, for example inside a screw hole.
 
    ![Four checks, only for a low-voltage box with a separate adapter. Never remove the earth wire of a mains device. With one probe on the star point, the sleeve of the output jack should beep, and so should the ground contact of the volume knob. If not, a ground wire is missing. Bare metal of the box should stay silent. If it beeps, something joins ground to the box, so take off jacks, knobs and screws one at a time until the beep stops. With one probe on bare metal of the box, each contact of the power socket should stay silent. If one beeps, keep the socket off the box and do not connect the box to the star point.](../images/meter_star_and_box.svg)

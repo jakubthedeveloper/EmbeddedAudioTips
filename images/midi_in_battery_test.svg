@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 790" width="900" height="790" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Test the MIDI IN with a battery first</title>
+<desc id="description">Top: where the pins of a five-pin DIN socket are, with the notch on top. From the front, from left to right: 3, 5, 2, 4, 1, so pin 5 is on the left of pin 2 and pin 4 on the right. From the solder side it is a mirror image: 1, 4, 2, 5, 3. A plug seen from its pins looks like the solder side of the socket. Middle: the test circuit. The box is on, the keyboard is not connected, and the wire to the RX pin is disconnected. Three AA batteries, 4.5 volts, go through an extra 220 ohm resistor to DIN pins 4 and 5. Never leave out the extra resistor. Meter A is between chip pin 6 and box ground, black on ground, meter B across the LED, red on chip pin 2 and black on chip pin 3. Bottom: three readings. 1, no battery: A 3.3 volts, B 0 volts. 2, plus to pin 4: A under 0.6 volts, B 1.1 to 1.7 volts, the light gets across. 3, plus to pin 5: A 3.3 volts, B about minus 0.7 volts, the 1N4148 protects the LED. If A shows 5 volts, stop and do not connect the RX pin. If B shows about 0.7 volts in 2, the 1N4148 is turned round. If B shows about minus 0.7 volts in 2, pins 4 and 5 are swapped. If B shows about minus 4.5 volts in 3, the 1N4148 is missing. Datasheet limits and calculated values.</desc>
+<rect width="900" height="790" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Test the MIDI IN with a battery first</text>
+<circle cx="110" cy="150" r="68" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<path d="M100,83v14h20v-14" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="66" cy="150" r="5.5" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="85" y="155" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">3</text>
+<circle cx="78.8873" cy="181.113" r="5.5" fill="#3b8fc6" stroke="#26303a" stroke-width="1.5"/>
+<text x="92.3" y="172.7" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">5</text>
+<circle cx="110" cy="194" r="5.5" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="110" y="180" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">2</text>
+<circle cx="141.113" cy="181.113" r="5.5" fill="#3b8fc6" stroke="#26303a" stroke-width="1.5"/>
+<text x="127.7" y="172.7" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">4</text>
+<circle cx="154" cy="150" r="5.5" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="135" y="155" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">1</text>
+<text x="196" y="122" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Socket from the front</text>
+<text x="196" y="146" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">pin 5 on the left,</text>
+<text x="196" y="164.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">pin 4 on the right</text>
+<circle cx="480" cy="150" r="68" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<path d="M470,83v14h20v-14" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="436" cy="150" r="5.5" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="455" y="155" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">1</text>
+<circle cx="448.887" cy="181.113" r="5.5" fill="#3b8fc6" stroke="#26303a" stroke-width="1.5"/>
+<text x="462.3" y="172.7" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">4</text>
+<circle cx="480" cy="194" r="5.5" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="480" y="180" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">2</text>
+<circle cx="511.113" cy="181.113" r="5.5" fill="#3b8fc6" stroke="#26303a" stroke-width="1.5"/>
+<text x="497.7" y="172.7" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">5</text>
+<circle cx="524" cy="150" r="5.5" fill="#ffffff" stroke="#26303a" stroke-width="1.5"/>
+<text x="505" y="155" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">3</text>
+<text x="566" y="122" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Socket from the solder side</text>
+<text x="566" y="146" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">pin 4 on the left, pin 5 on the right.</text>
+<text x="566" y="164.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">A plug seen from its pins looks</text>
+<text x="566" y="182.4" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">the same.</text>
+<text x="24" y="262" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">The box is on, the keyboard is not connected, and the wire to the RX pin is disconnected.</text>
+<rect x="28" y="350" width="104" height="50" rx="7" fill="#e3e9ef" stroke="#2f4a63" stroke-width="2"/>
+<text x="80" y="372" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">4.5 V</text>
+<text x="80" y="390" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">3 × AA</text>
+<polyline points="80,350 80,325 163,325" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="80,400 80,425 265,425" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(185 325) rotate(0)"><path d="M-22,0H-22M22,0H22" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="185" y="303" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">extra 220 Ω</text>
+<text x="208" y="355" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">never leave it out</text>
+<polyline points="207,325 265,325" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="265" y="309" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">DIN 4</text>
+<text x="265" y="451" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">DIN 5</text>
+<rect x="540" y="292" width="130" height="164" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="605" y="313" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">6N137</text>
+<g transform="translate(330 325) rotate(0)"><path d="M-22,0H-22M22,0H22" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="330" y="303" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">220 Ω</text>
+<polyline points="265,325 308,325" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="352,325 570,325 570,350" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="265,425 570,425 570,400" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="265" cy="325" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="252" y="330" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<circle cx="265" cy="425" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="252" y="430" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<g transform="translate(400 375) rotate(-90)"><path d="M-10,0H-10M10,0H10" stroke="#26303a" stroke-width="2"/><path d="M-10,-10V10L10,0ZM10,-11V11" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="420" y="380" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<polyline points="400,425 400,386" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="400,364 400,325" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="386" y="380" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">1N4148</text>
+<g transform="translate(570 375) rotate(90)"><path d="M-10,0H-10M10,0H10" stroke="#26303a" stroke-width="2"/><path d="M-10,-10V10L10,0ZM10,-11V11" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="590" y="380" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<polyline points="570,350 570,364" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="570,386 570,400" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="480,325 480,352" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="480,398 480,425" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<rect x="438" y="352" width="84" height="46" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="480" y="380" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">meter B</text>
+<circle cx="400" cy="325" r="4" fill="#3b8fc6"/>
+<circle cx="400" cy="425" r="4" fill="#3b8fc6"/>
+<circle cx="480" cy="325" r="4" fill="#3b8fc6"/>
+<circle cx="480" cy="425" r="4" fill="#3b8fc6"/>
+<text x="555" y="317" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">2</text>
+<text x="555" y="445" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">3</text>
+<polyline points="590,367 626,367" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(626 367) rotate(0)"/>
+<polyline points="590,383 626,383" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(626 383) rotate(0)"/>
+<polyline points="670,350 780,350" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="684" y="342" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">6</text>
+<text x="684" y="418" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">5</text>
+<polyline points="670,425 740,425" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="740,350 740,366" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="740,412 740,425" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="740" cy="350" r="4" fill="#738292"/>
+<rect x="698" y="366" width="84" height="46" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="740" y="394" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">meter A</text>
+<path d="M740,425v10M726,435h28M731,440h18M736,445h8" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="768" y="446" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">box ground</text>
+<circle cx="780" cy="350" r="5" fill="#f3f6f9" stroke="#738292" stroke-width="2"/>
+<text x="767" y="355" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<circle cx="824" cy="350" r="5" fill="#f3f6f9" stroke="#738292" stroke-width="2"/>
+<text x="811" y="355" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<text x="842" y="355" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">RX</text>
+<text x="806" y="330" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">disconnected</text>
+<text x="160" y="502" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">1. No battery</text>
+<text x="160" y="524" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a"></text>
+<rect x="60" y="535" width="200" height="54" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="160" y="557" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">A: 3.3 V</text>
+<text x="160" y="578" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">B: 0 V</text>
+<text x="160" y="610" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">at rest the pin is high</text>
+<text x="450" y="502" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">2. Battery on</text>
+<text x="450" y="524" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">+ to pin 4, − to pin 5</text>
+<rect x="350" y="535" width="200" height="54" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="450" y="557" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">A: under 0.6 V</text>
+<text x="450" y="578" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">B: 1.1 to 1.7 V</text>
+<text x="450" y="610" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">the light gets across</text>
+<text x="740" y="502" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">3. Battery turned round</text>
+<text x="740" y="524" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">+ to pin 5, − to pin 4</text>
+<rect x="640" y="535" width="200" height="54" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="740" y="557" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">A: 3.3 V</text>
+<text x="740" y="578" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">B: about −0.7 V</text>
+<text x="740" y="610" font-size="15" font-weight="400" text-anchor="middle" fill="#26303a">the 1N4148 protects the LED</text>
+<text x="24" y="650" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">A shows 5 V: stop, and don&#x27;t connect the RX pin.</text>
+<text x="24" y="674" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">B shows about 0.7 V in 2: the 1N4148 is turned round.</text>
+<text x="24" y="698" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">B shows about −0.7 V in 2: pins 4 and 5 are swapped.</text>
+<text x="24" y="722" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">B shows about −4.5 V in 3: the 1N4148 is missing.</text>
+<text x="24" y="756" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Datasheet limits and calculated values, for the 6N137 with 1 kΩ to 3.3 V.</text>
+<text x="24" y="774.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The 1 kΩ and the supply of the chip aren&#x27;t drawn. Meter B has its red probe on chip pin 2, meter A its black one on ground.</text>
+</svg>

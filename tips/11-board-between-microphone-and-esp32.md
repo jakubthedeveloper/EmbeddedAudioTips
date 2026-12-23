@@ -13,23 +13,23 @@ So something between the microphone and the ESP32 has to do this:
 - add the echo to the voice
 - set the volume of both and drive the cable to the mixer
 
-All of this is on one small board with a TL074, a chip that holds four *op-amps*. An op-amp is a ready-made amplifier, and a few resistors around it decide what it does.
+All of this is on one small board with a TL074, a chip that holds four *[op-amps](glossary.md#op-amp)*. An op-amp is a ready-made amplifier, and a few resistors around it decide what it does.
 
 ![One chip with four amplifiers. Amplifier 1, REFERENCE, gives a steady 4.9 V to the other three. The signal goes from the microphone and DI box to amplifier 2, GAIN, and splits there. One way leads through the DRY switch to amplifier 3, SUM. The other goes to the codec and the ESP32, which make echo and reverb, and comes back to SUM. After SUM comes the VOLUME knob, then amplifier 4, OUTPUT, and the mixer through a DI box.](../images/one_chip_four_jobs.svg)
 
-The codec is the chip that turns sound into numbers and back. The first DI box makes the signal of the microphone about ten times bigger before it gets here, and [A DI box used backwards](12-di-box-used-backwards.md) is about that.
+The [codec](glossary.md#codec) is the chip that turns sound into numbers and back. The first DI box makes the signal of the microphone about ten times bigger before it gets here, and [A DI box used backwards](12-di-box-used-backwards.md) is about that.
 
 ## 1. REFERENCE: a floor for the sound
 
 This is the part that is easy to miss, because it carries no sound at all.
 
-Sound in a wire is a voltage that swings above zero and below zero. My board runs from 9 V, so the chip has only ground (0 V) and about 9 V. It can't make a voltage below ground, or even very close to it, so almost all of a wave that swings around 0 V would be lost.
+Sound in a wire is a voltage that swings above zero and below zero. My board runs from 9 V, so the chip has only [ground](glossary.md#ground) (0 V) and about 9 V. It can't make a voltage below ground, or even very close to it, so almost all of a wave that swings around 0 V would be lost.
 
 The solution is to lift the sound. If it swings around a voltage near the middle of the supply, it has room in both directions.
 
 ![Two charts of the same tone, 2 V up and 2 V down, and a chip that runs between ground and 8.85 V. Around ground, almost all of the tone is outside the room of the chip's output and is lost. Around the reference of 4.9 V, the whole wave fits into that room, from 1.5 V to 7.35 V. The supply and the reference were measured, the room is calculated with a typical 1.5 V from each end, and the tone is an illustration.](../images/lift_the_voice.svg)
 
-That middle voltage is called VREF, or *virtual ground*. For the sound it works like ground, because it stands still while the sound moves around it. A few resistors divide the supply, a capacitor keeps the result quiet, and the first op-amp copies it, so that the other three can use it without pulling it down.
+That middle voltage is called VREF, or *virtual ground*. For the sound it works like ground, because it stands still while the sound moves around it. A few resistors divide the supply, a [capacitor](glossary.md#capacitor) keeps the result quiet, and the first op-amp copies it, so that the other three can use it without pulling it down.
 
 Virtual ground is not real ground. Don't connect it to the sleeve of a jack, to the metal box or to the ground of the ESP32 board.
 
@@ -65,7 +65,7 @@ Connect them to the right LINE IN, on the jack side of the capacitor C13 of the 
 
 **On the way back the echo meets the voice.** The op-amp holds pin 6 still at the reference voltage, so the two signals add up there without disturbing each other. Each one comes in through its own resistor, and that resistor sets how loud it is. The DRY switch cuts only the voice, and the effects still get it and play on.
 
-The echo was once much too quiet. A smaller resistor, 3.6 k, made it loud enough, but it also raised the noise of the codec by about 16 dB (calculated). The real faults were elsewhere, and [The microphone hiding on my line input](14-microphone-on-my-line-input.md) tells how I found them. Now the resistor is 20 k. So if a signal is much quieter than you calculated, look for the place where it gets lost before you change the resistor.
+The echo was once much too quiet. A smaller resistor, 3.6 k, made it loud enough, but it also raised the noise of the codec by about 16 [dB](glossary.md#db) (calculated). The real faults were elsewhere, and [The microphone hiding on my line input](14-microphone-on-my-line-input.md) tells how I found them. Now the resistor is 20 k. So if a signal is much quieter than you calculated, look for the place where it gets lost before you change the resistor.
 
 ## 4. OUTPUT: volume and the cable
 

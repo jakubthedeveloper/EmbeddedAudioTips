@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The pull-up decides how much of the scale the pedal uses</title>
+<desc id="description">Four bars on the converter&#x27;s scale from 0 to 255 show the readings from heel to toe with different pull-up resistors. 390 Ω: 206 to 248, 42 steps. 3.9 kΩ, mine: 75 to 196, 121 steps. 10 kΩ: 36 to 144, 108 steps. 39 kΩ: 10 to 64, 54 steps. An empty jack reads 255 with every one of them. Without a pull-up the pedal reads about 0 all the way and an empty jack wanders. The 3.9 kilohm bar is measured with an M-Audio EX-P, sensitivity knob at minimum, and the rest is calculated from it.</desc>
+<rect width="900" height="440" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The pull-up decides how much of the scale the pedal uses</text>
+<path d="M180,90L180,280" stroke="#cfd8e0" stroke-width="1"/>
+<text x="180" y="350" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<path d="M333.098,90L333.098,280" stroke="#cfd8e0" stroke-width="1"/>
+<text x="333.098" y="350" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">64</text>
+<path d="M486.196,90L486.196,280" stroke="#cfd8e0" stroke-width="1"/>
+<text x="486.196" y="350" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">128</text>
+<path d="M639.294,90L639.294,280" stroke="#cfd8e0" stroke-width="1"/>
+<text x="639.294" y="350" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">192</text>
+<path d="M790,90L790,280" stroke="#cfd8e0" stroke-width="1"/>
+<text x="790" y="350" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">255</text>
+<text x="24" y="117" font-size="16" font-weight="400" text-anchor="start" fill="#26303a">390 Ω</text>
+<rect x="672.784" y="98" width="100.471" height="28" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="723.02" y="117" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">42 steps</text>
+<rect x="590.784" y="100" width="78" height="24" fill="#f3f6f9"/>
+<text x="662.784" y="117" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">206 to 248</text>
+<circle cx="790" cy="112" r="6" fill="#26303a"/>
+<text x="24" y="165" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">3.9 kΩ, mine</text>
+<rect x="359.412" y="146" width="289.451" height="28" rx="4" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="504.137" y="165" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">121 steps</text>
+<rect x="277.412" y="148" width="78" height="24" fill="#f3f6f9"/>
+<text x="349.412" y="165" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">75 to 196</text>
+<circle cx="790" cy="160" r="6" fill="#26303a"/>
+<text x="24" y="213" font-size="16" font-weight="400" text-anchor="start" fill="#26303a">10 kΩ</text>
+<rect x="266.118" y="194" width="258.353" height="28" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="395.294" y="213" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">108 steps</text>
+<rect x="184.118" y="196" width="78" height="24" fill="#f3f6f9"/>
+<text x="256.118" y="213" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">36 to 144</text>
+<circle cx="790" cy="208" r="6" fill="#26303a"/>
+<text x="24" y="261" font-size="16" font-weight="400" text-anchor="start" fill="#26303a">39 kΩ</text>
+<rect x="203.922" y="242" width="129.176" height="28" rx="4" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="268.51" y="261" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">54 steps</text>
+<rect x="121.922" y="244" width="78" height="24" fill="#f3f6f9"/>
+<text x="193.922" y="261" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">10 to 64</text>
+<circle cx="790" cy="256" r="6" fill="#26303a"/>
+<text x="24" y="309" font-size="16" font-weight="400" text-anchor="start" fill="#26303a">none</text>
+<text x="188" y="309" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">the pedal reads about 0 all the way, an empty jack wanders</text>
+<text x="790" y="76" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">empty jack</text>
+<text x="24" y="392" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Bars: from heel down to toe down. 3.9 kΩ: measured with an M-Audio EX-P, sensitivity knob at</text>
+<text x="24" y="410.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">minimum. The rest: calculated from it.</text>
+</svg>

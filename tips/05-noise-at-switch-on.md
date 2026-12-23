@@ -12,7 +12,7 @@ If your box clicks while it plays, see [Clicks at the edges of a sound](04-click
 
 Think of a stage with a door to the audience. You don't open the door while the band is still plugging in.
 
-In Samplotron the door is the codec, the chip that turns numbers into sound and back. The numbers come from the ESP32 as a steady stream. Silence is a stream too, a long row of zeros, and that's not the same as no stream at all.
+In Samplotron the door is the [codec](glossary.md#codec), the chip that turns numbers into sound and back. The numbers come from the ESP32 as a steady stream. Silence is a stream too, a long row of zeros, and that's not the same as no stream at all.
 
 Samplotron opened the door too early. It set up the codec, opened the output and switched on the speaker amplifier straight away, but the audio stream started only when the first sample was played. In between, the codec was open with no data to play.
 
@@ -39,7 +39,7 @@ unmuteCodec();
 
 Some codecs need the stream's clock before they accept settings. Then start the stream first and set up the codec second, still muted. RudeBox, my drum synthesizer, does it that way.
 
-To find the mute on your chip, search its datasheet for "mute" or "shutdown". It may be a setting (a register) or a pin.
+To find the mute on your chip, search its datasheet for "mute" or "shutdown". It may be a setting (a [register](glossary.md#register)) or a pin.
 
 Samplotron used to mute its codec only during the setup, but a mute helps only if it lasts until there is silence to play. Now the codec stays muted until the stream runs and the samples are loaded, and the hum is gone, confirmed on the device.
 
@@ -77,13 +77,13 @@ Later I moved the Samplotron output to [the headphone socket](08-speaker-termina
 
 ### The order in three projects
 
-All three use the ES8388 codec on an ESP32 audio board. I2S is the connection that carries the audio stream.
+All three use the ES8388 codec on an ESP32 audio board. [I2S](glossary.md#i2s) is the connection that carries the audio stream.
 
 | Step | Samplotron | RudeBox | DubVoxBox |
 |---|---|---|---|
 | 1 | amplifier off | I2S on | amplifier off |
 | 2 | codec muted and set up | amplifier off | self-check, effects rebuilt |
-| 3 | I2S on, buffer filled with zeros | codec muted and set up | I2S on |
+| 3 | I2S on, [buffer](glossary.md#buffer) filled with zeros | codec muted and set up | I2S on |
 | 4 | samples loaded | codec unmuted | codec muted, set up, unmuted |
 | 5 | codec unmuted | amplifier **on** | send buffers filled with zeros, then audio |
 

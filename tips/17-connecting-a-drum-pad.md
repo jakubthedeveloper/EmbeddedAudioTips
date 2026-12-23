@@ -1,10 +1,10 @@
 # How do I connect a drum pad to an audio board?
 
-> **In short:** Don't plug a drum pad straight into a line input, because a hard hit can give more voltage than the input can take. In my drum synth two resistors make the hit smaller, two diodes cut off what is still too much, and two capacitors take the shortest spikes and any steady voltage. You can test it all with a 9 V battery and a meter before you connect it.
+> **In short:** Don't plug a drum pad straight into a [line input](glossary.md#line-level), because a hard hit can give more voltage than the input can take. In my drum synth two resistors make the hit smaller, two [diodes](glossary.md#diode) cut off what is still too much, and two capacitors take the shortest spikes and any steady voltage. You can test it all with a 9 V battery and a meter before you connect it.
 
 ## The question
 
-RudeBox is my drum synthesizer. I hit an electronic drum pad, and the box plays a sound that it calculates itself. It runs on an ESP32 Audio Kit V2.2, a ready-made board with a small processor and a *codec* (the chip that turns sound into numbers and back).
+RudeBox is my drum synthesizer. I hit an electronic drum pad, and the box plays a sound that it calculates itself. It runs on an ESP32 Audio Kit V2.2, a ready-made board with a small processor and a *[codec](glossary.md#codec)* (the chip that turns sound into numbers and back).
 
 The pad goes to LINE IN, the input made for a phone or a music player. For the program the hit is then a very short sound, 44,100 numbers a second, so it sees the whole shape of the hit and not only that something happened.
 
@@ -32,7 +32,7 @@ The diodes need the 100 kΩ in front of them, because it limits the current when
 
 ### Spikes: the 1 nF
 
-A capacitor to ground takes fast changes and leaves slow ones alone. This one is small, so it takes only the very fast ones.
+A [capacitor](glossary.md#capacitor) to ground takes fast changes and leaves slow ones alone. This one is small, so it takes only the very fast ones.
 
 ![Calculated bars of how much height is left after the 1 nanofarad capacitor. A spike of 1 microsecond: 15 percent. 5 microseconds: 55 percent. 20 microseconds: 96 percent. A pulse of 1 millisecond: 100 percent, and a drum hit lasts even longer. The program has to sort out the longer spikes. Calculated for square pulses too small to open the diodes, with 100 kilohms, 10 kilohms and the codec's 20 kilohms.](../images/what_the_1_nf_takes.svg)
 

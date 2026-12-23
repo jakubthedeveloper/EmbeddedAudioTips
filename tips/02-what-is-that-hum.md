@@ -1,6 +1,6 @@
 # What is that hum? Read its pitch
 
-> **In short:** A steady hum repeats at a fixed rate, and so does the thing that makes it. Record the hum, find its frequency and compare it with everything in your device that repeats. It gives you suspects, not proof: I first blamed the mains for a 100 Hz hum that most likely came from my own code reading the knobs.
+> **In short:** A steady hum repeats at a fixed rate, and so does the thing that makes it. Record the hum, find its frequency and compare it with everything in your device that repeats. It gives you suspects, not proof: I first blamed the [mains](glossary.md#mains) for a 100 Hz hum that most likely came from my own code reading the knobs.
 
 ## What I heard
 
@@ -8,11 +8,11 @@ DubVoxBox, my delay and reverb box for voice, hummed at its output. It could be 
 
 ## What was going on
 
-Hertz (Hz) means "times per second", so something that happens 100 times a second can leave a 100 Hz tone in the sound. An audio device is full of jobs like that. Mine handles sound in small packets (blocks) of 64 samples and reads the knobs every 10 ms, and the mains has its own rhythm too.
+Hertz (Hz) means "times per second", so something that happens 100 times a second can leave a 100 Hz tone in the sound. An audio device is full of jobs like that. Mine handles sound in small packets (blocks) of 64 [samples](glossary.md#sample) and reads the knobs every 10 ms, and the mains has its own rhythm too.
 
 ![Three lanes over 40 milliseconds. An audio block every 1.45 ms gives 689 Hz. A knob reading every 10 ms gives 100 Hz. The 50 Hz mains wave has two peaks in each wave, so it gives 50 and 100 Hz. The pitch alone can't tell the knobs from the mains.](../images/jobs_that_repeat.svg)
 
-In North America the mains gives 60 and 120 Hz. If you have a display, it is one more job that repeats.
+In North America the mains gives 60 and 120 Hz. If you have a display, it is one more job that repeats, and [redrawing less of it](23-screen-without-flicker.md) also makes that job shorter.
 
 Two small sums turn these into frequencies:
 
@@ -27,7 +27,7 @@ A tone often brings harmonics, which are tones at 2, 3 and 4 times its frequency
 
 *A later recording of the same hum.*
 
-If you play an instrument, your ear can help (calculated, with A = 440 Hz). 689 Hz is F5, the top line of the treble clef, a quarter of a semitone flat. 100 Hz is G2, the bottom line of the bass clef, a third of a semitone sharp, and 50 Hz is the G below it.
+If you play an instrument, your ear can help (calculated, with A = 440 Hz). 689 Hz is F5, the top line of the treble clef, a quarter of a [semitone](glossary.md#semitone) flat. 100 Hz is G2, the bottom line of the bass clef, a third of a semitone sharp, and 50 Hz is the G below it.
 
 ## What I tried
 
@@ -35,11 +35,11 @@ The first recording had two strong groups: 689 Hz with 1378 Hz, and 100 Hz with 
 
 Then I started to check it. The hum was still there on a power bank instead of the adapter. When I cut the power to the chip that reads the knobs, the recording had almost no 100 Hz. When I held the processor in reset (stopped, but still powered), the hum was gone completely, so the mains alone did not make it.
 
-Only then I noticed that my code reads the knobs every 10 ms, and that is also 100 Hz. With the chip powered again, 100 Hz was back and 27 dB stronger, which is more than 20 times. The firmware was not the same in these two recordings, so it was a strong hint and not proof.
+Only then I noticed that my code reads the knobs every 10 ms, and that is also 100 Hz. With the chip powered again, 100 Hz was back and 27 [dB](glossary.md#db) stronger, which is more than 20 times. The firmware was not the same in these two recordings, so it was a strong hint and not proof.
 
 ![Bars of three hum tones in dBFS, with the knob-reading chip powered and unpowered. 100 Hz: -44.1 and -71.3. 689 Hz: -40.0 and -44.7. 1378 Hz: -48.8 and -51.2. Volume at maximum in both, but the firmware was not the same.](../images/hum_lines_and_suspects.svg)
 
-*The chip is an ADS7830. dBFS is the level in the recording: 0 is the loudest it can hold, and every 20 lower is ten times smaller.*
+*The chip is an ADS7830. [dBFS](glossary.md#dbfs) is the level in the recording: 0 is the loudest it can hold, and every 20 lower is ten times smaller.*
 
 For the last recording I changed only the firmware, to one that keeps the processor busy, and 100 Hz fell from −44.1 to −87.3 dBFS. New code can't make the mains quieter, so this tone came from the box, most likely from the knob reading.
 

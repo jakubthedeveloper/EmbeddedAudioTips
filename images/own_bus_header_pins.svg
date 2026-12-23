@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Six pins on header P2, and none is quite empty</title>
+<desc id="description">The six pins of header P2 on the ESP32 Audio Kit V2.2, in the order of its schematic. Pin 1, GPIO21, switches the speaker amplifiers; my boxes keep them off, except RudeBox, which turns them on. Pin 2, GPIO22, has a small LED on the board; my boxes use it for the panel light or MIDI in. Pin 3, GPIO19, has a small LED and the button KEY3; not used. Pin 4, GPIO23, has the button KEY4 and is SDA of the panel. Pin 5, GPIO18, has the button KEY5 and is SCL of the panel. Pin 6, GPIO5, has the button KEY6 and is read by the ESP32 at start; in the sampler it takes a signal from the expander, the chip that reads the keys. Don&#x27;t press KEY4 and KEY5 while the panel is in use, because they pull its wires toward ground.</desc>
+<rect width="900" height="440" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Six pins on header P2, and none is quite empty</text>
+<text x="40" y="74" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">P2</text>
+<text x="122" y="74" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Pin</text>
+<text x="200" y="74" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">On the board already</text>
+<text x="560" y="74" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">In my boxes</text>
+<text x="40" y="113" font-size="15" font-weight="400" text-anchor="middle" fill="#5b6874">1</text>
+<rect x="67" y="90" width="110" height="36" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="122" y="113" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">GPIO21</text>
+<text x="200" y="113" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">switch of the speaker amplifiers</text>
+<text x="560" y="113" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">kept off (on in RudeBox)</text>
+<text x="40" y="163" font-size="15" font-weight="400" text-anchor="middle" fill="#5b6874">2</text>
+<rect x="67" y="140" width="110" height="36" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="122" y="163" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">GPIO22</text>
+<text x="200" y="163" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">a small LED</text>
+<text x="560" y="163" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">panel light, or MIDI in</text>
+<text x="40" y="213" font-size="15" font-weight="400" text-anchor="middle" fill="#5b6874">3</text>
+<rect x="67" y="190" width="110" height="36" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="122" y="213" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">GPIO19</text>
+<text x="200" y="213" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">a small LED and KEY3</text>
+<text x="560" y="213" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">not used</text>
+<text x="40" y="263" font-size="15" font-weight="400" text-anchor="middle" fill="#5b6874">4</text>
+<rect x="67" y="240" width="110" height="36" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="122" y="263" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">GPIO23</text>
+<text x="200" y="263" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">KEY4</text>
+<text x="560" y="263" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">SDA of the panel</text>
+<text x="40" y="313" font-size="15" font-weight="400" text-anchor="middle" fill="#5b6874">5</text>
+<rect x="67" y="290" width="110" height="36" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="122" y="313" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">GPIO18</text>
+<text x="200" y="313" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">KEY5</text>
+<text x="560" y="313" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">SCL of the panel</text>
+<text x="40" y="363" font-size="15" font-weight="400" text-anchor="middle" fill="#5b6874">6</text>
+<rect x="67" y="340" width="110" height="36" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="122" y="363" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">GPIO5</text>
+<text x="200" y="363" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">KEY6, and read by the ESP32 at start</text>
+<text x="560" y="363" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">signal from the expander (sampler)</text>
+<text x="24" y="404" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">KEY4 and KEY5 pull the panel&#x27;s wires toward ground. Don&#x27;t press them while you play.</text>
+<text x="24" y="426" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Pins and numbers from the schematic of the Audio Kit V2.2. Other boards can differ.</text>
+</svg>

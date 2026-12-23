@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 556" width="900" height="556" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">One press of a key, one note or two</title>
+<desc id="description">An example of a bouncing contact over 60 milliseconds. It closes at 3 ms, opens and closes three more times and is steady from 11.2 ms. The program looks every 5 ms: at 5 ms the key is pressed, at 10 ms it is not, from 15 ms it is. If every change counted, there would be two notes, at 5 and 15 ms. With the 35 ms wait, which starts again at each change, there is one note, at 50 ms. With another rule, play first and wait later, there is one note at 5 ms, and the key can play again only after it has read open for 35 ms. That rule is not in my box. The contact is an example, not a recording. The notes are calculated.</desc>
+<rect width="900" height="556" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">One press of a key, one note or two</text>
+<text x="24" y="100" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">The contact</text>
+<polyline points="190,120 224,120 224,84 262.533,84 262.533,120 271.6,120 271.6,84 281.8,84 281.8,120 290.867,120 290.867,84 296.533,84 296.533,120 316.933,120 316.933,84 870,84" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="190" y="139" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">open</text>
+<text x="530" y="106" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">closed and steady</text>
+<text x="24" y="173" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">The program looks</text>
+<circle cx="190" cy="168" r="8" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="246.667" cy="168" r="8" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="303.333" cy="168" r="8" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="360" cy="168" r="8" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="416.667" cy="168" r="8" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="473.333" cy="168" r="8" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="530" cy="168" r="8" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="586.667" cy="168" r="8" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="643.333" cy="168" r="8" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="700" cy="168" r="8" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="756.667" cy="168" r="8" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="813.333" cy="168" r="8" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<circle cx="870" cy="168" r="8" fill="#3b8fc6" stroke="#3b8fc6" stroke-width="2"/>
+<text x="182" y="202" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">every 5 ms: full circle = key pressed, empty = not pressed</text>
+<text x="24" y="250" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Every change</text>
+<text x="24" y="269" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">counts</text>
+<rect x="190" y="232" width="680" height="44" fill="#ffffff" stroke="#738292" stroke-width="1.5"/>
+<rect x="241.667" y="227" width="10" height="54" fill="#3b8fc6" stroke="none" stroke-width="1.5"/>
+<text x="258.667" y="260" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">note</text>
+<rect x="355" y="227" width="10" height="54" fill="#3b8fc6" stroke="none" stroke-width="1.5"/>
+<text x="372" y="260" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">second note, wrong</text>
+<text x="24" y="328" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">A 35 ms wait,</text>
+<text x="24" y="347" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">as in my box</text>
+<rect x="190" y="310" width="680" height="44" fill="#ffffff" stroke="#738292" stroke-width="1.5"/>
+<rect x="246.667" y="310" width="56.6667" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<rect x="303.333" y="310" width="56.6667" height="44" fill="#dde4eb" stroke="#738292" stroke-width="1.5"/>
+<rect x="360" y="310" width="396.667" height="44" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="558.333" y="338" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">nothing changes for 35 ms</text>
+<rect x="751.667" y="305" width="10" height="54" fill="#3b8fc6" stroke="none" stroke-width="1.5"/>
+<text x="768.667" y="338" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">note</text>
+<text x="24" y="406" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Play first, wait</text>
+<text x="24" y="425" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">later, not in my box</text>
+<rect x="190" y="388" width="680" height="44" fill="#ffffff" stroke="#738292" stroke-width="1.5"/>
+<rect x="246.667" y="388" width="623.333" height="44" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="394" y="416" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">can play again only after it has read open for 35 ms</text>
+<rect x="241.667" y="383" width="10" height="54" fill="#3b8fc6" stroke="none" stroke-width="1.5"/>
+<text x="258.667" y="416" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">note</text>
+<text x="190" y="462" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<text x="303.333" y="462" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">10</text>
+<text x="416.667" y="462" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">20</text>
+<text x="530" y="462" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">30</text>
+<text x="643.333" y="462" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">40</text>
+<text x="756.667" y="462" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">50</text>
+<text x="870" y="462" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">60 ms</text>
+<text x="24" y="504" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">In my box the wait starts again at every change that the program sees.</text>
+<text x="24" y="530" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The contact is an example, not a recording. The notes in all three rows are calculated.</text>
+</svg>

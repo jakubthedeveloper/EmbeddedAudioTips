@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">No pedal plugged in: what should the box do?</title>
+<desc id="description">Two rows. In both, the voice goes through the SEND knob and is then multiplied by the pedal value before the echo. First row, my box: the pull-up lifts the empty jack to 255, the pedal value is 1, and the echo gets as much as SEND allows, never more. Second row, not built, worked out from the circuit: the jack&#x27;s extra contact joins the empty tip to ground, the reading is 0, the pedal value is 0, and the echo gets nothing, wherever SEND stands. In both rows the direct voice and the reverb don&#x27;t depend on the pedal.</desc>
+<rect width="900" height="420" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">No pedal plugged in: what should the box do?</text>
+<text x="24" y="76" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">My box: the pull-up lifts the empty tip</text>
+<rect x="24" y="99" width="160" height="70" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="104" y="131" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Empty jack</text>
+<text x="104" y="149" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">no pedal</text>
+<polyline points="184,134 228,134" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(228 134) rotate(0)"/>
+<rect x="230" y="99" width="160" height="70" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="310" y="131" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Reads 255</text>
+<text x="310" y="149" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">pedal value 1</text>
+<polyline points="390,134 434,134" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(434 134) rotate(0)"/>
+<rect x="436" y="95" width="176" height="78" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="524" y="123" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">SEND × 1</text>
+<text x="524" y="141" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">never more than</text>
+<text x="524" y="159.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the knob allows</text>
+<polyline points="612,134 656,134" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(656 134) rotate(0)"/>
+<rect x="658" y="99" width="208" height="70" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="762" y="131" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Echo works</text>
+<text x="762" y="149" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">SEND sets how much</text>
+<text x="24" y="220" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Not like this: the jack&#x27;s extra contact joins the empty tip to ground</text>
+<rect x="24" y="243" width="160" height="70" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="104" y="275" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Empty jack</text>
+<text x="104" y="293" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">no pedal</text>
+<polyline points="184,278 228,278" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(228 278) rotate(0)"/>
+<rect x="230" y="243" width="160" height="70" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="310" y="275" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Reads 0</text>
+<text x="310" y="293" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">pedal value 0</text>
+<polyline points="390,278 434,278" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(434 278) rotate(0)"/>
+<rect x="436" y="239" width="176" height="78" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="524" y="267" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">SEND × 0</text>
+<text x="524" y="285" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">nothing gets</text>
+<text x="524" y="303.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">through</text>
+<polyline points="612,278 656,278" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(656 278) rotate(0)"/>
+<rect x="658" y="243" width="208" height="70" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="762" y="275" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">No echo</text>
+<text x="762" y="293" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">SEND does nothing</text>
+<text x="24" y="366" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">SEND: the knob that sets how much of the voice goes into the echo.</text>
+<text x="24" y="384.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The direct voice and the reverb don&#x27;t depend on the pedal. The second row was not built.</text>
+</svg>

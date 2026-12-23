@@ -1,6 +1,6 @@
 # Where did my volume go?
 
-> **In short:** My sampler was much too quiet at the mixer, even with its volume at maximum. I recorded the same test tone at its output jack and straight from the headphone socket of the audio board inside, and the socket was about 23 dB louder. So the level was probably lost in the parts between them, and I repaired those instead of turning up the gain in the code.
+> **In short:** My sampler was much too quiet at the mixer, even with its volume at maximum. I recorded the same test tone at its output jack and straight from the headphone socket of the audio board inside, and the socket was about 23 [dB](glossary.md#db) louder. So the level was probably lost in the parts between them, and I repaired those instead of turning up the [gain](glossary.md#gain) in the code.
 
 ## What I heard
 
@@ -20,7 +20,7 @@ So one recording says that something is wrong, but not where. For that you need 
 
 The code really did turn the sound down, so I repaired that first. My old mixing code played every sound at about 0.22 of its level, even a single one, to leave room for others. I replaced it, and now a single sound at full volume goes out exactly as loud as it is in the file. I also took away a small boost in the codec that was no longer needed. Together that made a single sound 8.7 dB louder (calculated).
 
-The output was still too quiet. In a recording from the mixer the loudest hit of the loop reached only −28.4 dBFS (decibels below the loudest level a recording can hold, so −28 is quieter than −13).
+The output was still too quiet. In a recording from the mixer the loudest hit of the loop reached only −28.4 [dBFS](glossary.md#dbfs) (decibels below the loudest level a recording can hold, so −28 is quieter than −13).
 
 Next I checked the codec. The program reads its volume settings back at every start, and they were at 0 dB, so those settings were not the reason.
 
@@ -36,7 +36,7 @@ The hint was enough to know where to work: after the headphone socket. The recor
 
 headphone socket -> volume knob -> output jack
 
-The knob is wired as a voltage divider. One outer leg gets the signal, the other outer leg goes to ground, and the middle leg feeds the jack. The page about [speaker terminals](08-speaker-terminals-are-not-a-line-output.md) has a drawing of it.
+The knob is wired as a [voltage divider](glossary.md#voltage-divider). One outer leg gets the signal, the other outer leg goes to ground, and the middle leg feeds the jack. The page about [speaker terminals](08-speaker-terminals-are-not-a-line-output.md) has a drawing of it.
 
 The level was fine after that, with no extra gain in the code. How the grounds are connected is a separate story, in [One ground point, but not the metal box](07-one-ground-point-not-the-box.md).
 
@@ -56,7 +56,7 @@ Removing the 0.22 was different. There the code itself was the place where the l
 
 You need a cable with a stereo plug for the headphone socket, with only the tip and the sleeve going to the mixer. A mono plug doesn't belong there, because it joins the right channel to ground.
 
-1. Put a test tone on your device as an ordinary sample. Mine was 1 kHz with its peak at −12 dBFS, 4 seconds long. Play it alone, with the volume in the program and the volume knob on the device both at maximum. Otherwise a healthy device looks faulty.
+1. Put a test tone on your device as an ordinary sample. Mine was 1 kHz with its [peak](glossary.md#peak-and-rms) at −12 dBFS, 4 seconds long. Play it alone, with the volume in the program and the volume knob on the device both at maximum. Otherwise a healthy device looks faulty.
 2. Start at the headphone socket, which should be the louder place. Bring the mixer's gain up slowly from the bottom, stay well below the top, and record. Write down the gain, the mixer input and both volumes.
 3. Move to the output jack with its usual cable and record again. Use the same mixer input and don't touch the gain or the volumes.
 4. Compare the two levels.

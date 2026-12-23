@@ -4,13 +4,13 @@
 
 ## What I heard
 
-Samplotron is my sampler, played from pads and MIDI. It clicked when I hit the same pad again before its sound had ended (a *retrigger*), and there was a small pop when a sound played to its end.
+Samplotron is my sampler, played from pads and [MIDI](glossary.md#midi). It clicked when I hit the same pad again before its sound had ended (a *retrigger*), and there was a small pop when a sound played to its end.
 
 If you hear a noise at power-on, see [My box makes a noise when I switch it on](05-noise-at-switch-on.md).
 
 ## What was going on
 
-Digital sound is a long row of numbers, 44,100 for each second. Each number is a *sample* and says where the loudspeaker should be at that moment. Usually neighboring samples are close to each other and the wave is a smooth line.
+Digital sound is a long row of numbers, 44,100 for each second. Each number is a *[sample](glossary.md#sample)* and says where the loudspeaker should be at that moment. Usually neighboring samples are close to each other and the wave is a smooth line.
 
 If you cut the wave at its highest point, one sample says "far out" and the next one says "zero". A sudden step like that holds a little of every pitch at once, and we hear a click.
 
@@ -52,7 +52,7 @@ Now every sound rises over its first 35 samples and falls over its last 35, abou
 
 ### When the edge is smooth and it still pops
 
-Not every pop at the end of a sound comes from a cut wave. RudeBox, my drum synthesizer, popped too, but its sounds die away to almost nothing, so there was no edge to smooth. The pop came from the *codec* (the chip that turns numbers into voltage) after a stretch of silence. When my code switched off the chip's mute, it also cleared the settings stored next to it. I kept their factory values and the pop was gone.
+Not every pop at the end of a sound comes from a cut wave. RudeBox, my drum synthesizer, popped too, but its sounds die away to almost nothing, so there was no edge to smooth. The pop came from the *[codec](glossary.md#codec)* (the chip that turns numbers into voltage) after a stretch of silence. When my code switched off the chip's mute, it also cleared the settings stored next to it. I kept their factory values and the pop was gone.
 
 ## Why this way
 
@@ -89,7 +89,7 @@ The curve is flat at both ends, so the fade itself has no corners. The tests all
 
 **Other fade times.** 12 ms when every sound is stopped at once, 9 ms when a loop is stopped.
 
-**The codec setting.** Both devices use an ES8388. Its register `0x19` (DAC Control 3) holds the mute bit together with other control bits.
+**The codec setting.** Both devices use an ES8388. Its [register](glossary.md#register) `0x19` (DAC Control 3) holds the mute bit together with other control bits.
 
 | Value | Meaning |
 |---|---|

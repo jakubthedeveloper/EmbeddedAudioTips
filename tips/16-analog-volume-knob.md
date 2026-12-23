@@ -4,14 +4,14 @@
 
 ## The question
 
-A volume can be one line of code: multiply every sample by a number between 0 and 1. It costs almost nothing, and the program can save it and change it by itself. So why add a *potentiometer* (a knob that passes on a part of the voltage) and wires for it?
+A volume can be one line of code: multiply every [sample](glossary.md#sample) by a number between 0 and 1. It costs almost nothing, and the program can save it and change it by itself. So why add a *potentiometer* (a knob that passes on a part of the voltage) and wires for it?
 
 My three boxes all have both kinds:
 
 | Box | Volumes in the program | The last knob, analog |
 |---|---|---|
 | DubVoxBox, echo and reverb for voice | how much voice goes into the echo, how loud the echo is, how loud the reverb is | VOLUME, after the voice and the effects are added |
-| RudeBox, drum synthesizer | how loud each hit is, from the strength of the strike | VOLUME, after the codec |
+| RudeBox, drum synthesizer | how loud each hit is, from the strength of the strike | VOLUME, after the [codec](glossary.md#codec) |
 | Samplotron, sampler | the volume of each sample | VOLUME, between the headphone socket and the output jack |
 
 The *codec* is the chip that turns sound into numbers and back. The program sets the balance between the sounds, and the potentiometer sets how loud everything is together.
@@ -24,7 +24,7 @@ The codec adds a little noise of its own, about the same whether the music is lo
 
 The knob doesn't clean the sound, because the distance between the music and the noise stays as it was. But a volume in the code makes that distance smaller. You notice it when you play quietly, because the noise in the pauses is as loud as ever.
 
-I saw this in DubVoxBox when it still had [a hum that came from my own code](01-hum-from-my-own-code.md). With the echo and the reverb at zero the program was sending pure silence, and the hum was still there, because it came in at the output of the codec. No volume in the code could have turned it down. The VOLUME knob could: in a recording made while I turned it, the two main tones of the hum rose and fell together by about 40 dB.
+I saw this in DubVoxBox when it still had [a hum that came from my own code](01-hum-from-my-own-code.md). With the echo and the reverb at zero the program was sending pure silence, and the hum was still there, because it came in at the output of the codec. No volume in the code could have turned it down. The VOLUME knob could: in a recording made while I turned it, the two main tones of the hum rose and fell together by about 40 [dB](glossary.md#db).
 
 That was not a cure, because with the knob up the hum was back too. I still had to repair the cause.
 
@@ -67,7 +67,7 @@ In RudeBox the program makes the whole sound, so a volume in the code would work
 
 And these are the points against it:
 
-- The program doesn't know where the knob is. It can't save the volume, show it, fade it or change it over MIDI. In Samplotron the volume of each sample is saved with the settings, and the position of the last knob isn't.
+- The program doesn't know where the knob is. It can't save the volume, show it, fade it or change it over [MIDI](glossary.md#midi). In Samplotron the volume of each sample is saved with the settings, and the position of the last knob isn't.
 - How the volume grows along the turn is decided when you buy the potentiometer. In code it's one number that you can change.
 - A worn potentiometer crackles.
 - What comes after the knob can load it. In DubVoxBox an op-amp stands between the knob and the cable, and [the page about the board](11-board-between-microphone-and-esp32.md#4-output-volume-and-the-cable) shows this circuit.

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">A panel wire touches ground, and you switch the box on</title>
+<desc id="description">What follows from the design, not a test. Left, one pair of I2C wires for the panel and the codec: the panel blocks the wires, the codec gets no settings, and there is no sound. Right, two pairs: the panel blocks only its own wires, so the knobs don&#x27;t work, but the codec gets its settings and the box can play, if the program does not wait for the panel.</desc>
+<rect width="900" height="420" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">A panel wire touches ground, and you switch the box on</text>
+<text x="30" y="74" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">One pair for both</text>
+<rect x="35" y="165" width="110" height="70" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="90" y="205" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">ESP32</text>
+<polyline points="145,200 215,200 215,130 270,130" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="215,200 215,270 270,270" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="215" cy="200" r="4" fill="#26303a"/>
+<rect x="270" y="95" width="150" height="70" rx="7" fill="#e3e9ef" stroke="#2f4a63" stroke-width="2"/>
+<text x="345" y="127" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Panel</text>
+<text x="345" y="145" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">holds a wire down</text>
+<rect x="270" y="235" width="150" height="70" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="345" y="267" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Codec</text>
+<text x="345" y="285" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">gets no settings</text>
+<rect x="166" y="186" width="28" height="28" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="180" y="205" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<polyline points="172,192 188,208" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="172,208 188,192" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="30" y="344" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">Knobs: don&#x27;t work</text>
+<text x="30" y="370" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Sound: none</text>
+<polyline points="450,60 450,384" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="480" y="74" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">A pair for each</text>
+<rect x="485" y="95" width="110" height="210" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="540" y="205" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">ESP32</text>
+<polyline points="595,130 720,130" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="595,270 720,270" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(720 270) rotate(0)"/>
+<rect x="720" y="95" width="150" height="70" rx="7" fill="#e3e9ef" stroke="#2f4a63" stroke-width="2"/>
+<text x="795" y="127" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Panel</text>
+<text x="795" y="145" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">holds a wire down</text>
+<rect x="720" y="235" width="150" height="70" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="795" y="267" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Codec</text>
+<text x="795" y="285" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">gets its settings</text>
+<rect x="644" y="116" width="28" height="28" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="658" y="135" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<polyline points="650,122 666,138" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="650,138 666,122" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="480" y="344" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">Knobs: don&#x27;t work</text>
+<text x="480" y="370" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Sound: plays, if the program doesn&#x27;t wait for the panel</text>
+<text x="30" y="404" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Follows from the design, not a test.</text>
+</svg>

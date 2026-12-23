@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Where to measure, and what a two-contact plug does to the ring</title>
+<desc id="description">Two plugs, one above the other. The upper one has three contacts: the tip at the end, a short ring, and the long sleeve next to the cable. The probes of the meter, set to resistance, go on the tip and the sleeve. The lower one has two contacts, tip and sleeve, and its sleeve also covers the place of the ring. In a jack with three contacts it joins the ring to the sleeve, which is ground. Measure the pedal while it is not connected to anything.</desc>
+<rect width="900" height="440" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Where to measure, and what a two-contact plug does to the ring</text>
+<rect x="486" y="126" width="72" height="210" fill="#b5daf0" opacity="0.6"/>
+<rect x="150" y="138" width="120" height="64" rx="8" fill="#dde4eb" stroke="#26303a" stroke-width="2"/>
+<text x="210" y="175" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">cable</text>
+<rect x="272" y="153" width="300" height="34" fill="#26303a"/>
+<rect x="270" y="150" width="210" height="40" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<rect x="492" y="150" width="60" height="40" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<path d="M564,150H650L690,163V177L650,190H564Z" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="375" y="175" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">sleeve</text>
+<text x="612" y="175" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">tip</text>
+<rect x="150" y="268" width="120" height="64" rx="8" fill="#dde4eb" stroke="#26303a" stroke-width="2"/>
+<text x="210" y="305" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">cable</text>
+<rect x="272" y="283" width="300" height="34" fill="#26303a"/>
+<rect x="270" y="280" width="282" height="40" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<path d="M564,280H650L690,293V307L650,320H564Z" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="411" y="305" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">sleeve</text>
+<text x="612" y="305" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">tip</text>
+<text x="522" y="175" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">ring</text>
+<polyline points="375,104 375,148" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(375 148) rotate(90)"/>
+<text x="375" y="92" font-size="16" font-weight="400" text-anchor="middle" fill="#26303a">probe</text>
+<polyline points="612,104 612,148" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(612 148) rotate(90)"/>
+<text x="612" y="92" font-size="16" font-weight="400" text-anchor="middle" fill="#26303a">probe</text>
+<text x="24" y="122" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Three contacts</text>
+<text x="24" y="252" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">Two contacts</text>
+<text x="522" y="358" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the ring&#x27;s place</text>
+<text x="24" y="392" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">In a jack with three contacts, a two-contact plug joins the ring to the sleeve, which is ground.</text>
+<text x="24" y="418" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Set the meter to resistance and measure the pedal while it is not connected to anything.</text>
+</svg>

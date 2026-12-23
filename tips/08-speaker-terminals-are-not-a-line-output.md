@@ -1,6 +1,6 @@
 # Can I connect the speaker terminals to a mixer?
 
-> **In short:** No. On my audio board both contacts of a speaker connector are driven by an amplifier, so neither of them is ground, and the signal is made for a speaker. I take one channel of the headphone socket instead and send it through a potentiometer to the output jack.
+> **In short:** No. On my audio board both contacts of a speaker connector are driven by an amplifier, so neither of them is ground, and the signal is made for a speaker. I take one channel of the headphone socket instead and send it through a [potentiometer](glossary.md#potentiometer) to the output jack.
 
 ## The question
 
@@ -50,7 +50,7 @@ Why all the grounds meet in one place, the *star point*, and why it's not on the
 
 **Could the speaker terminals be adapted?** It would take a filter for the switching, a way to lower the level and something to deal with the missing ground. The headphone socket takes the sound before the amplifiers, so there is nothing to repair.
 
-**Why use all three lugs of the potentiometer?** With the third lug on ground it works as a *voltage divider*, and the knob chooses a point between the full signal and ground. At the lowest position the output is connected to ground, so it's silent. With only two lugs it would be just a resistor in the way, and the sound would not go all the way down.
+**Why use all three lugs of the potentiometer?** With the third lug on ground it works as a *[voltage divider](glossary.md#voltage-divider)*, and the knob chooses a point between the full signal and ground. At the lowest position the output is connected to ground, so it's silent. With only two lugs it would be just a resistor in the way, and the sound would not go all the way down.
 
 **What does it cost?** The output is mono, which is fine for my sampler. If your program plays in stereo, mix both sides into one before you use a single channel, or everything that is only on the other side will be missing.
 
@@ -58,13 +58,13 @@ Why all the grounds meet in one place, the *star point*, and why it's not on the
 
 **Before you connect anything to a mixer, turn its channel down.** Then bring the level up slowly.
 
-1. Find out which contacts are ground. Switch the board off, disconnect everything from it, USB too, and set a multimeter to the continuity test (the one that beeps). Put a loose stereo plug into the headphone socket, because you can't reach the contacts inside. Hold one probe on a GND pin, then touch the sleeve of that plug and each speaker terminal with the other. Going by the schematic of my board, the sleeve should beep and the speaker terminals should not. If a contact doesn't beep, don't use it as the sleeve of a cable.
+1. Find out which contacts are ground. Switch the board off, disconnect everything from it, USB too, and set a [multimeter](glossary.md#multimeter) to the continuity test (the one that beeps). Put a loose stereo plug into the headphone socket, because you can't reach the contacts inside. Hold one probe on a GND pin, then touch the sleeve of that plug and each speaker terminal with the other. Going by the schematic of my board, the sleeve should beep and the speaker terminals should not. If a contact doesn't beep, don't use it as the sleeve of a cable.
 2. Check the potentiometer before you plug it into the board, with nothing in the output jack. Measure the resistance between the tip and the sleeve of the output jack and turn the knob. It should go from almost zero at the quiet end to the full value of the potentiometer at the loud end. If it's almost zero at the loud end, swap the two outer wires.
 3. With the box still switched off, connect the headphone plug and the mixer. Then switch on and play something. If it's much quieter than the headphone socket alone, read [Where did my volume go?](09-where-did-my-volume-go.md)
 
 ## Going deeper
 
-**Switch the amplifiers off.** On this board GPIO21 controls both, and low means off. Nothing is connected to them in my box, so the program holds the pin low from the start:
+**Switch the amplifiers off.** On this board [GPIO21](glossary.md#gpio) controls both, and low means off. Nothing is connected to them in my box, so the program holds the pin low from the start:
 
 ```cpp
 constexpr int PA_EN = 21;
@@ -79,7 +79,7 @@ If you start from somebody else's code for this board, check what it does with t
 
 **No steady voltage.** The headphone outputs of the module leave through 22 µF capacitors, which let the sound through and block steady voltage. This is why the tip in the picture moves around zero. On the way to the speaker connectors there is no capacitor in series after the amplifiers.
 
-**Level and load.** The data sheet of the codec (ES8388) gives a full-scale output of 1 V RMS with a 3.3 V supply. Its user guide says that the output can drive 16 Ω headphones, so a potentiometer of 10 kΩ or more is an easy load.
+**Level and load.** The data sheet of the [codec](glossary.md#codec) (ES8388) gives a full-scale output of 1 V RMS with a 3.3 V supply. Its user guide says that the output can drive 16 Ω headphones, so a potentiometer of 10 kΩ or more is an easy load.
 
 ## Where this comes from
 

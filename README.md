@@ -4,7 +4,7 @@ Problems I ran into while building instruments and effects on the ESP32 and othe
 
 It sits where three things meet: **code**, **electronics** and **music**. A hum can come from a `while` loop. A drum hit can be lost in a resistor. A good delay time is chosen by ear.
 
-You don't need to know all three. Every page starts with what you hear or see, explains the idea in plain words, and leaves the details for the end.
+You don't need to know all three. Every page starts with what you hear or see, explains the idea in plain words, and leaves the details for the end. Words that come back on many pages are in the [glossary](tips/glossary.md).
 
 ## Contents
 
@@ -36,6 +36,11 @@ You don't need to know all three. Every page starts with what you hear or see, e
 - 18 [A hit or just a spike?](tips/18-hit-or-spike.md): how the program refuses drums that nobody played, by asking if the signal lasts.
 - 19 [From a hard hit to an expressive sound](tips/19-from-a-hard-hit-to-an-expressive-sound.md): how the strength of a hit becomes loudness and pitch, and why it's easy to measure it too early.
 - 20 [Knobs that stand still](tips/20-knobs-that-stand-still.md): why a value trembles when nobody touches the knob, and how a filter and a dead zone hold it.
+- 21 [How does my box know that no pedal is plugged in?](tips/21-expression-pedal.md): one resistor that reads an expression pedal and keeps the echo working without it.
+- 22 [Can my knobs share I2C wires with the audio chip?](tips/22-knobs-on-their-own-bus.md): why one stuck wire can silence the box, and which pins to take for a panel.
+- 23 [A screen that does not flicker](tips/23-screen-without-flicker.md): how the order of drawing keeps a wave on the screen without black gaps.
+- 24 [Sixteen keys on two wires](tips/24-sixteen-keys-on-two-wires.md): how to read a keypad, why one press can look like several, and where ghost keys come from.
+- 25 [How does a MIDI input work without a shared ground?](tips/25-midi-in-without-a-shared-ground.md): how notes cross on light, and how to test the input with a battery first.
 
 More pages are planned.
 

@@ -1,12 +1,12 @@
 # The microphone hiding on my line input
 
-> **In short:** The echo in my box had lost most of its high tones. They got lost at the line input, because the audio board has its own microphone on the same pin. I had taken that microphone off long before, but its small parts were still there and let the high tones leak to ground. Removing one capacitor brought back about 14 dB at 4 kHz (measured).
+> **In short:** The echo in my box had lost most of its high tones. They got lost at the [line input](glossary.md#line-level), because the audio board has its own microphone on the same pin. I had taken that microphone off long before, but its small parts were still there and let the high tones leak to ground. Removing one [capacitor](glossary.md#capacitor) brought back about 14 dB at 4 kHz (measured).
 
 ## What I heard
 
 DubVoxBox is my echo box for voice and melodica. The direct voice stays analog, and a copy goes to an ESP32 Audio Kit V2.2. This is a ready-made board with the processor and the *codec* (the chip that turns sound into numbers and back).
 
-The echo was much too quiet. To measure it, I loaded a test program that only delays the sound by a quarter of a second, so I could record the echo apart from the direct sound and compare them. At 1 kHz the echo was 35 dB below the direct sound, and by my calculation it should have been about 7 dB below.
+The echo was much too quiet. To measure it, I loaded a test program that only delays the sound by a quarter of a second, so I could record the echo apart from the direct sound and compare them. At 1 kHz the echo was 35 [dB](glossary.md#db) below the direct sound, and by my calculation it should have been about 7 dB below.
 
 It was also uneven. Low tones were about 27 dB down and high tones about 38 dB, and the high tones are where you hear the consonants of a voice.
 
@@ -74,7 +74,7 @@ Drums that nobody played can have other causes too, and [A hit or just a spike?]
 
 Do these checks before you think about soldering. Take your headphones off and turn the mixer down first.
 
-**1. Are the two pins joined on your board?** Unplug everything, USB too, and the battery if one is connected. Set a multimeter to continuity (the beep) and touch the module pins LINEINR and MIC2N, which are 21 and 14 in the V2.2 schematic. A beep means that the microphone shares your right line input. For the left one it's LINEINL and MIC2P, 22 and 15. There are several versions of this board, so don't skip this step.
+**1. Are the two pins joined on your board?** Unplug everything, USB too, and the battery if one is connected. Set a [multimeter](glossary.md#multimeter) to continuity (the beep) and touch the module pins LINEINR and MIC2N, which are 21 and 14 in the V2.2 schematic. A beep means that the microphone shares your right line input. For the left one it's LINEINL and MIC2P, 22 and 15. There are several versions of this board, so don't skip this step.
 
 For the next two checks you need a program that prints the input level. DubVoxBox has [one for the ES8388 codec](https://github.com/jakubthedeveloper/DubVoxBox/blob/main/tools/codec_check/main.cpp). Plug the board in again, run `pio run -e codec_check -t upload` in the project's folder and open the serial monitor at 115200. It prints `in_rms` and `in_peak` in dB for the right channel. It replaces the program on your board, so load yours again afterwards. It also plays the input on the output, so keep the headphones off.
 
@@ -103,7 +103,7 @@ On my board it was the top capacitor in the middle column of the group left of M
 
 **Where the slope is.** I also read the level at the codec input itself, with single tones. It fell by 11.9 dB from 63 Hz to 4 kHz, almost as much as the whole echo path (12.6 dB). So everything after the codec was flat, and the fault had to be in front of it. After the repair the 1 kHz tone was 10.7 dB louder there.
 
-**The parts.** My signal leaves the 12k and 15k divider with a resistance of about 6.7k. A capacitor of 60 to 90 nF in series with 1.6k to 2.2k to ground fits the measured slope. In the schematic that is the path C20, R44, R45, but it gives no values, and I didn't confirm the number of the removed part. The chart of sources uses 90 nF and 1.7k.
+**The parts.** My signal leaves the 12k and 15k [divider](glossary.md#voltage-divider) with a resistance of about 6.7k. A capacitor of 60 to 90 nF in series with 1.6k to 2.2k to ground fits the measured slope. In the schematic that is the path C20, R44, R45, but it gives no values, and I didn't confirm the number of the removed part. The chart of sources uses 90 nF and 1.7k.
 
 **What the program can't do.** This is how RudeBox powers only the right line input (ES8388 codec):
 

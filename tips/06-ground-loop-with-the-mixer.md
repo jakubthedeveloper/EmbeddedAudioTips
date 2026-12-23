@@ -10,7 +10,7 @@ Samplotron is my sampler, built on an ESP32 audio board. When it was connected t
 
 *Ground* is the common wire of a device, the zero from which all its voltages are measured. An audio cable has at least two wires, one for the sound and one that joins the grounds, because the mixer has to know what "zero" means for the sampler.
 
-The trouble starts when the grounds are joined a second time. For example, the power supply has a ground wire too, and it can reach the mixer by another way: through the mains earth, through a computer, or through a supply that feeds both devices. The two ways together make a ring.
+The trouble starts when the grounds are joined a second time. For example, the power supply has a [ground](glossary.md#ground) wire too, and it can reach the mixer by another way: through the [mains](glossary.md#mains) earth, through a computer, or through a supply that feeds both devices. The two ways together make a ring.
 
 ![The sampler and the mixer drawn twice. On the left their grounds are joined by the ground wire of the audio cable and again through the power supply and a meeting point, which is one of these: mains earth, a computer or a shared supply. This makes a closed ring where current can flow. On the right an isolator sits between the supply and the sampler, with a gap between its input and its output, so the ring is open.](../images/ground_ring_closed_and_open.svg)
 
@@ -44,7 +44,7 @@ How I join the grounds on the sampler side, and why they don't touch the metal b
 
 Turn the mixer down and take the headphones off your ears each time you plug something in or out, then bring the level up slowly.
 
-1. Unplug USB, MIDI and everything else that the box doesn't need to make a sound, and listen again. If the noise stopped, plug the cables back one at a time to see which one brings it back. If a computer powers your box over USB, that cable is its power supply, so leave it in for now.
+1. Unplug USB, [MIDI](glossary.md#midi) and everything else that the box doesn't need to make a sound, and listen again. If the noise stopped, plug the cables back one at a time to see which one brings it back. A MIDI input should not join the grounds at all, and [How does a MIDI input work without a shared ground?](25-midi-in-without-a-shared-ground.md) shows how to check yours. If a computer powers your box over USB, that cable is its power supply, so leave it in for now.
 2. If the noise is still there, do test 1 from the drawing. Play a sample first, to check that the box is loud enough in the headphones, then stop it and listen to the silence.
 3. If test 1 was quiet, do test 2. Take the usual supply out before you connect the power bank (or a battery of the right voltage), and don't charge the power bank during the test, because the charger can close the ring again.
 
@@ -57,8 +57,8 @@ I did test 2 with another device, my echo box. It hummed on a power bank just as
 This check is for a low-voltage device with a separate adapter. Don't open anything that has mains voltage inside.
 
 1. Turn the mixer down, switch the power off and unplug every cable, the adapter too. If there is a battery, take it out.
-2. Set a multimeter to continuity, the setting that beeps when its two probes are connected. Touch the probes together to hear it.
-3. Hold one probe on the *sleeve* of the output jack, the contact that carries the ground of the audio cable. Touch each of the two contacts of the power socket with the other probe. Both should stay silent. Check both, because guitar pedal supplies usually have the minus on the center pin, the opposite of many other adapters.
+2. Set a [multimeter](glossary.md#multimeter) to continuity, the setting that beeps when its two probes are connected. Touch the probes together to hear it.
+3. Hold one probe on the *[sleeve](glossary.md#tip-and-sleeve)* of the output jack, the contact that carries the ground of the audio cable. Touch each of the two contacts of the power socket with the other probe. Both should stay silent. Check both, because guitar pedal supplies usually have the minus on the center pin, the opposite of many other adapters.
 4. Keep the first probe on the sleeve and touch a GND pin of the board. It should beep, because the sound needs this ground.
 
 If a contact of the power socket beeps, look for a wire between the two sides, then for sockets that touch the same metal.

@@ -10,7 +10,7 @@ A real drum gets louder when you hit it harder, and its pitch can start higher a
 
 ![Block diagram of the RudeBox program. The wave from the pad goes to a block that finds how high it gets. The SENSITIVITY knob turns this height into one number, the strength, from 0 to 1. The strength goes to four places: the loudness, where the AMP VEL knob sets how much it changes; the pitch at the start, with the PITCH DROP and PITCH VEL knobs; the click at the beginning, which gets 50 to 100 percent of the level set with CLICK; and a light on the panel that is brighter for a harder hit. The check that throws out false hits is left out.](../images/one_hit_four_results.svg)
 
-The number in the middle is called *velocity*, in my code and in MIDI. I call it strength here. Before it is calculated, the program checks if there was a hit at all. [A hit or just a spike?](18-hit-or-spike.md) is the page about that check.
+The number in the middle is called *velocity*, in my code and in [MIDI](glossary.md#midi). I call it strength here. Before it is calculated, the program checks if there was a hit at all. [A hit or just a spike?](18-hit-or-spike.md) is the page about that check.
 
 ## What I tried
 
@@ -20,7 +20,7 @@ The strength is the highest point of the wave, but the wave needs time to get th
 
 ![Chart of an example hit, 0.16 volts high at the codec input, which reaches its top about 2.8 milliseconds after it begins. Four bars below show which part each version of the program looked at. In this example a block of sound ends 0.3 milliseconds after the hit begins. The first version looked until the end of the block and reads 0.04 volts. The second version looked at 8 samples, 0.18 milliseconds, and reads 0.03 volts. The third version looked at 8 samples and the rest of the block, and reads 0.04 volts. The current version looks at 128 samples, 2.9 milliseconds, and reads the full 0.16 volts. The hit is an example and the readings are calculated for the RudeBox pad input, with BAT85S diodes as the example.](../images/when_to_measure_the_hit.svg)
 
-The program gets the sound in blocks of 5.8 ms. My first version took the highest number from the block in which the hit began. When a hit began near the end of a block, the program saw only its first moment, so two equal hits could give two different drums.
+The program gets the sound in [blocks](glossary.md#block) of 5.8 ms. My first version took the highest number from the block in which the hit began. When a hit began near the end of a block, the program saw only its first moment, so two equal hits could give two different drums.
 
 Then I added a check that looked at 8 samples (single measurements, 44,100 of them in a second), and took the strength from the same 8. This didn't depend on the block anymore, but for a wave like this one it was much too early. The program measured how the wave starts, not how high it gets.
 
@@ -30,7 +30,7 @@ My example wave fits in that time. Yours can be slower, and [the first test belo
 
 ### A scale that ended too low
 
-At first the hardest hit on my scale was 3,000, when the codec (the chip that turns sound into numbers) can give up to 32,768. That is about 0.06 V, and everything above it counted as equally hard. The example hit, at 0.16 V, would already be far over it.
+At first the hardest hit on my scale was 3,000, when the [codec](glossary.md#codec) (the chip that turns sound into numbers) can give up to 32,768. That is about 0.06 V, and everything above it counted as equally hard. The example hit, at 0.16 V, would already be far over it.
 
 When I let the program look at the rest of the block, I also raised this value to 10,000. With SENSITIVITY in the middle, the hardest hit is now at 0.21 V. That is close to the voltage at which [the diodes that protect the input](13-protecting-an-input.md#why-the-drum-doesnt-mind) cut the wave (calculated with an example type of diode), so a higher scale would not give me much more.
 
@@ -121,7 +121,7 @@ strength = pow(clamp01((peak - 120) / (top - 120)), bend);
 
 | SENSITIVITY | Hardest hit | At the codec input | `bend` | A hit half as high |
 |---|---|---|---|---|
-| minimum | 11,500 | 0.25 V | 2.2 | about 13 dB quieter |
+| minimum | 11,500 | 0.25 V | 2.2 | about 13 [dB](glossary.md#db) quieter |
 | middle | 9,850 | 0.21 V | 1.375 | about 8 dB quieter |
 | maximum | 8,200 | 0.18 V | 0.55 | about 3 dB quieter |
 
@@ -135,7 +135,7 @@ level = lerp(0.55, clamp01(strength / 0.9), ampVel);
 
 For the hardest hits, the way from 55% to 100% is about 5 dB.
 
-**From strength to pitch.** The result says how many semitones above PITCH the drum starts:
+**From strength to pitch.** The result says how many [semitones](glossary.md#semitone) above PITCH the drum starts:
 
 ```cpp
 semitones = pitchDropOctaves * lerp(0.65, 1.0, strength) * 12

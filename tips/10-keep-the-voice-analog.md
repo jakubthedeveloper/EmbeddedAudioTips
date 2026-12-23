@@ -12,11 +12,11 @@ In my box it doesn't. The voice splits in two after the GAIN knob, and only the 
 
 ![Signal path of the box. Microphone, GAIN, then a split. The upper path is analog: DRY switch, SUM, VOLUME, output. The lower path goes through the ADC of the codec, the ESP32 with delay and reverb, and the DAC of the codec, and brings only echo and reverb to SUM.](../images/dry_and_wet_paths.svg)
 
-The codec is the chip that turns sound into numbers (ADC) and back (DAC). SUM is the place where both paths are added together.
+The [codec](glossary.md#codec) is the chip that turns sound into numbers (ADC) and back (DAC). SUM is the place where both paths are added together.
 
 ## What was going on
 
-The analog voice reaches SUM practically at once. The way through the codec and the processor takes 7.74 ms (measured with a program that only passes the voice through, with the same buffers), because the program collects sound in small packets and keeps a few of them waiting.
+The analog voice reaches SUM practically at once. The way through the codec and the processor takes 7.74 ms (measured with a program that only passes the voice through, with the same [buffers](glossary.md#buffer)), because the program collects sound in small packets and keeps a few of them waiting.
 
 For an echo that doesn't matter, because it is supposed to be late. A plain copy of the voice is different, because it meets the same voice a moment later. If the two waves go up and down together, the tone gets louder. If one goes up while the other goes down, they cancel.
 
@@ -30,7 +30,7 @@ If you draw this for all frequencies, you get a row of evenly spaced dips that l
 
 ![Calculated change of loudness from 0 to 1000 Hz with a copy 7.74 ms late and not inverted. If the copy is as loud as the voice, there are very deep dips at 65, 194, 323, 452, 581, 711, 840 and 969 Hz, 129 Hz apart, with peaks of +6 dB between them. G3 is next to a dip and middle C is on a peak. If the copy is 8 dB quieter, the dips are 4.4 dB deep and the peaks are +2.9 dB.](../images/late_copy_comb.svg)
 
-The dashed line shows what would happen in my box if the program sent the voice too. The path through the processor is 8 dB quieter than the voice (measured with a test program), so the comb would be shallower, but some tones would still lose 4.4 dB.
+The dashed line shows what would happen in my box if the program sent the voice too. The path through the processor is 8 [dB](glossary.md#db) quieter than the voice (measured with a test program), so the comb would be shallower, but some tones would still lose 4.4 dB.
 
 ## Why this way
 
@@ -90,9 +90,9 @@ The project's tests run this code on a computer, feed it loud noise with SEND an
 
 The delays come from measurements and the dips are calculated. The last row shows why a faster program would not cure it: the codec alone is late enough to put dips in the voice. All the numbers and pictures here assume that the copy is not inverted. If it is, the dips and the peaks change places.
 
-**Where 7.74 ms comes from.** 320 samples wait in the audio buffers, which is 7.26 ms at 44,100 samples a second, and the rest is the codec. I don't subtract it from the delay time, because it doesn't matter for an echo or a reverb.
+**Where 7.74 ms comes from.** 320 [samples](glossary.md#sample) wait in the audio buffers, which is 7.26 ms at 44,100 samples a second, and the rest is the codec. I don't subtract it from the delay time, because it doesn't matter for an echo or a reverb.
 
-**The codec's own shortcut.** The ES8388 can pass its input straight to its output without the processor. Bit 6 of register 39 (`0x27`) does this for the left channel, and bit 6 of register 42 (`0x2A`) for the right one. In my box both are 0.
+**The codec's own shortcut.** The ES8388 can pass its input straight to its output without the processor. Bit 6 of [register](glossary.md#register) 39 (`0x27`) does this for the left channel, and bit 6 of register 42 (`0x2A`) for the right one. In my box both are 0.
 
 ## Where this comes from
 

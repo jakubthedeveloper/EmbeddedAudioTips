@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">From the cable through the light to the RX pin</title>
+<desc id="description">Circuit in two halves. Left, the keyboard&#x27;s MIDI OUT with a 5 volt supply: 5 volts through 220 ohms to DIN pin 4, DIN pin 5 through 220 ohms to a switch that goes to the keyboard&#x27;s ground, and DIN pin 2 on the keyboard&#x27;s ground. The MIDI cable joins 4 to 4, 5 to 5 and 2 to 2. Right, the box: DIN pin 4 through 220 ohms to chip pin 2, the plus side of the LED in a 6N137 optocoupler. The other side of the LED, chip pin 3, goes to DIN pin 5. A 1N4148 diode lies across the LED the other way round, with its bar on the side of the 220 ohms. DIN pin 2 is connected to nothing. Light goes from the LED to a switch between chip pin 6 and chip pin 5, the box ground. Chip pin 6 goes to the RX pin, and 1 kilohm goes from there to 3.3 volts, never to 5 volts. Chip pin 8 gets 5 volts from the box, 100 nanofarads go from pin 8 to pin 5, pin 7 stays free. 1: For a 0 the keyboard closes its switch, and current runs out of pin 4 and back into pin 5. 2: The current lights the LED inside the chip. 3: The light closes the switch on the other side. No wire goes across, only light. 4: The closed switch pulls the RX pin down to about 0 V. 5: No current, no light: the switch opens and the 1 kΩ holds the RX pin at 3.3 V. The 1 kilohm is an example, the datasheet allows 330 ohms to 4 kilohms.</desc>
+<rect width="900" height="690" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">From the cable through the light to the RX pin</text>
+<rect x="24" y="66" width="216" height="372" rx="10" fill="#dde4eb" fill-opacity="0.55"/>
+<text x="40" y="92" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Keyboard, MIDI OUT</text>
+<text x="44" y="156" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">5 V</text>
+<g transform="translate(132 170) rotate(0)"><path d="M-88,0H-22M22,0H88" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="132" y="148" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">220 Ω</text>
+<polyline points="44,170 110,170" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="154,170 240,170" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(145 300) rotate(0)"><path d="M-75,0H-22M22,0H75" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="145" y="278" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">220 Ω</text>
+<polyline points="167,300 240,300" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="123,300 70,300 70,318" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M70,362L87,322" stroke="#26303a" stroke-width="2.5"/>
+<circle cx="70" cy="318" r="3.5" fill="#26303a"/><circle cx="70" cy="362" r="3.5" fill="#26303a"/>
+<polyline points="70,362 70,385 240,385" fill="none" stroke="#26303a" stroke-width="2"/>
+<circle cx="70" cy="385" r="4" fill="#26303a"/>
+<path d="M70,385v10M56,395h28M61,400h18M66,405h8" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="98" y="424" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">keyboard&#x27;s ground</text>
+<circle cx="48" cy="336" r="11" fill="#26303a"/>
+<text x="48" y="341" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">1</text>
+<polyline points="240,170 385,170" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="300,170 324,170" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(324 170) rotate(0)"/>
+<polyline points="385,300 240,300" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="324,300 300,300" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(300 300) rotate(180)"/>
+<polyline points="240,385 385,385" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="312" y="92" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">MIDI cable</text>
+<circle cx="240" cy="170" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="227" y="175" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<text x="256" y="158" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">DIN 4</text>
+<circle cx="240" cy="300" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="227" y="305" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<text x="256" y="288" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">DIN 5</text>
+<circle cx="240" cy="385" r="5" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
+<text x="227" y="390" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<text x="256" y="373" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">DIN 2</text>
+<rect x="385" y="66" width="491" height="372" rx="10" fill="#dde4eb" fill-opacity="0.55"/>
+<text x="401" y="92" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">The box, MIDI IN</text>
+<circle cx="385" cy="170" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="372" y="175" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<text x="371" y="158" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">4</text>
+<circle cx="385" cy="300" r="5" fill="#f3f6f9" stroke="#3b8fc6" stroke-width="2"/>
+<text x="372" y="305" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<text x="371" y="288" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">5</text>
+<circle cx="385" cy="385" r="5" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/>
+<text x="372" y="390" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<text x="371" y="373" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">2</text>
+<text x="401" y="390" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">connected to nothing,</text>
+<text x="401" y="409" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">never to the box ground</text>
+<rect x="572" y="112" width="170" height="226" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="657" y="134" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">6N137</text>
+<polyline points="722,112 722,84" fill="none" stroke="#2f4a63" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="714" y="100" font-size="14" font-weight="600" text-anchor="end" fill="#26303a">5 V</text>
+<text x="722" y="130" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">8</text>
+<g transform="translate(445 170) rotate(0)"><path d="M-55,0H-22M22,0H55" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="445" y="148" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">220 Ω</text>
+<polyline points="390,170 423,170" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="467,170 610,170 610,205" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="390,300 610,300 610,262" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<g transform="translate(520 235) rotate(-90)"><path d="M-10,0H-10M10,0H10" stroke="#26303a" stroke-width="2"/><path d="M-10,-10V10L10,0ZM10,-11V11" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="540" y="240" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<polyline points="520,300 520,246" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<polyline points="520,224 520,170" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="506" y="240" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">1N4148</text>
+<circle cx="520" cy="170" r="4" fill="#3b8fc6"/>
+<circle cx="520" cy="300" r="4" fill="#3b8fc6"/>
+<g transform="translate(610 233.5) rotate(90)"><path d="M-28.5,0H-10M10,0H28.5" stroke="#26303a" stroke-width="2"/><path d="M-10,-10V10L10,0ZM10,-11V11" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="630" y="238.5" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<text x="588" y="162" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">2</text>
+<text x="588" y="320" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">3</text>
+<circle cx="588" cy="234" r="11" fill="#26303a"/>
+<text x="588" y="239" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">2</text>
+<polyline points="632,226 672,226" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(672 226) rotate(0)"/>
+<polyline points="632,244 672,244" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(672 244) rotate(0)"/>
+<circle cx="652" cy="204" r="11" fill="#26303a"/>
+<text x="652" y="209" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">3</text>
+<polyline points="742,190 700,190 700,212" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M700,256L717,216" stroke="#26303a" stroke-width="2.5"/>
+<circle cx="700" cy="212" r="3.5" fill="#26303a"/><circle cx="700" cy="256" r="3.5" fill="#26303a"/>
+<polyline points="700,256 700,350" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M700,350v10M686,360h28M691,365h18M696,370h8" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="728" y="372" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">box ground</text>
+<text x="754" y="182" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">6</text>
+<text x="714" y="354" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">5</text>
+<polyline points="742,190 850,190" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="800" cy="190" r="4" fill="#738292"/>
+<g transform="translate(800 154) rotate(90)"><path d="M-36,0H-22M22,0H36" stroke="#26303a" stroke-width="2"/><rect x="-22" y="-8" width="44" height="16" fill="#f3f6f9" stroke="#26303a" stroke-width="2"/></g>
+<text x="820" y="159" font-size="14" font-weight="400" text-anchor="start" fill="#26303a"></text>
+<text x="788" y="160" font-size="14" font-weight="400" text-anchor="end" fill="#26303a">1 kΩ</text>
+<text x="800" y="106" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">3.3 V, never 5 V</text>
+<circle cx="850" cy="190" r="5" fill="#f3f6f9" stroke="#738292" stroke-width="2"/>
+<text x="837" y="195" font-size="14" font-weight="400" text-anchor="end" fill="#26303a"></text>
+<text x="850" y="218" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">RX pin</text>
+<circle cx="780" cy="214" r="11" fill="#26303a"/>
+<text x="780" y="219" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">4</text>
+<circle cx="828" cy="156" r="11" fill="#26303a"/>
+<text x="828" y="161" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">5</text>
+<text x="24" y="466" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Small gray numbers are the pins of the chip. 100 nF goes from pin 8 to pin 5. Pin 7 stays free.</text>
+<circle cx="36" cy="500" r="11" fill="#26303a"/>
+<text x="36" y="505" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">1</text>
+<text x="58" y="505" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">For a 0 the keyboard closes its switch, and current runs out of pin 4 and back into pin 5.</text>
+<circle cx="36" cy="528" r="11" fill="#26303a"/>
+<text x="36" y="533" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">2</text>
+<text x="58" y="533" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">The current lights the LED inside the chip.</text>
+<circle cx="36" cy="556" r="11" fill="#26303a"/>
+<text x="36" y="561" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">3</text>
+<text x="58" y="561" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">The light closes the switch on the other side. No wire goes across, only light.</text>
+<circle cx="36" cy="584" r="11" fill="#26303a"/>
+<text x="36" y="589" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">4</text>
+<text x="58" y="589" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">The closed switch pulls the RX pin down to about 0 V.</text>
+<circle cx="36" cy="612" r="11" fill="#26303a"/>
+<text x="36" y="617" font-size="14" font-weight="600" text-anchor="middle" fill="#f3f6f9">5</text>
+<text x="58" y="617" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">No current, no light: the switch opens and the 1 kΩ holds the RX pin at 3.3 V.</text>
+<text x="24" y="652" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Drawn for a keyboard with a 5 V output. The loop is from the MIDI specification, the chip from its datasheet.</text>
+<text x="24" y="670.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">1 kΩ is an example: the datasheet allows 330 Ω to 4 kΩ.</text>
+</svg>

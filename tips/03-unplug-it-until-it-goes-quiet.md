@@ -6,7 +6,7 @@
 
 DubVoxBox is my echo box for voice and melodica. It used to be quiet, and then I recorded a hum at the output.
 
-The first question is always the same: what did I change since it was last quiet? I had fitted a smaller resistor where the echo joins the voice, which makes everything on that wire 15.7 dB louder (calculated), noise included. Why the echo was too quiet in the first place is in [The microphone hiding on my line input](14-microphone-on-my-line-input.md).
+The first question is always the same: what did I change since it was last quiet? I had fitted a smaller resistor where the echo joins the voice, which makes everything on that wire 15.7 [dB](glossary.md#db) louder (calculated), noise included. Why the echo was too quiet in the first place is in [The microphone hiding on my line input](14-microphone-on-my-line-input.md).
 
 Here I look for the source by removing parts. The pitch of a hum is a good hint too, and that is described in [What is that hum?](02-what-is-that-hum.md).
 
@@ -16,7 +16,7 @@ Think of the box as a chain from the input to the mixer:
 
 input -> GAIN -> SUM -> VOLUME -> mixer
 
-The direct voice stays on this analog path the whole way. After GAIN a copy goes to the Audio Kit, a ready-made board with the ESP32 (the processor that makes the echo) and the codec (the chip that turns sound into numbers and back), and the echo joins the voice again at SUM. How the analog part works is in [The little board between a microphone and an ESP32](11-board-between-microphone-and-esp32.md).
+The direct voice stays on this analog path the whole way. After GAIN a copy goes to the Audio Kit, a ready-made board with the ESP32 (the processor that makes the echo) and the [codec](glossary.md#codec) (the chip that turns sound into numbers and back), and the echo joins the voice again at SUM. How the analog part works is in [The little board between a microphone and an ESP32](11-board-between-microphone-and-esp32.md).
 
 Each test cuts or silences one place. If the hum stops, it needed that part. If it stays, it can live without it.
 
@@ -33,7 +33,7 @@ The numbers match the diagram. I judged the results by ear, and test 3 from a re
 | 3 | No power to the chip that reads the knobs | stayed | that chip is not the only source |
 | 4 | ESP32 held in reset (RST or EN button, not BOOT) | **stopped** | it needs the running program |
 | 5 | No power to the analog board, and the Audio Kit on a power bank | still heard | the powered analog board is not the only way out |
-| 6 | Wire from the codec output removed | **stopped** | it needs this wire, so the ground is not the way out |
+| 6 | Wire from the codec output removed | **stopped** | it needs this wire, so the [ground](glossary.md#ground) is not the way out |
 | 7 | Echo and reverb knobs at zero | stayed | most likely it is not in the digital sound |
 | 8 | Codec output straight to the mixer, with the wire to SUM and the box output unplugged | there | it is not the analog board or its wiring |
 
@@ -80,7 +80,7 @@ Then the hunt. After each step put everything back and check that the hum return
 - [ ] Hold the processor in reset with RST or EN, not BOOT. The power stays on, so turn the mixer down before you press and before you let go. If the hum is gone, it needs the running program.
 - [ ] Disconnect the signal wires between boards, one at a time.
 - [ ] Let the program send silence: turn every effect level to zero, or make the code send zeros. If the hum is still there, it is probably electrical, not in your sound code.
-- [ ] Listen straight at the suspect, with its usual wires to the rest unplugged, from a line or headphone output, never a speaker output. Use a line input on the mixer, with phantom power (48 V) off and the fader down at first.
+- [ ] Listen straight at the suspect, with its usual wires to the rest unplugged, from a line or headphone output, never a speaker output. Use a line input on the mixer, with [phantom power](glossary.md#phantom-power) (48 V) off and the fader down at first.
 - [ ] Repeat the tests your answer stands on.
 
 ## Going deeper
