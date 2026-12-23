@@ -1,6 +1,6 @@
 # Letting AI hear the device
 
-> **In short:** AI writes the code for my echo box, but it can't hear what comes out. So I connected the box to a mixer with USB, and now a script plays a test sound into the box, records the result and turns it into numbers that the AI can read. The numbers are only as good as the setup, so check the setup first, and keep the speakers off while it plays.
+> **In short:** AI writes most of the code for my echo box, but it can't hear what comes out. So I connected the box to a mixer with USB, and now a script plays a test sound into the box, records the result and turns it into numbers that the AI can read. The numbers are only as good as the setup, so check the setup first, and keep the speakers off while it plays.
 
 ## The question
 

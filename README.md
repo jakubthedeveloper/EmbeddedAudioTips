@@ -81,7 +81,7 @@ You don't need to know all three. Every page starts with what you hear or see, e
 
 ## What AI did here
 
-AI wrote the code for these devices, and I tested it on the real devices, not only with unit tests. I built the hardware, judged the sound by ear and made the decisions. So when a page says "my code", it means the code in my device, not code that I typed myself. [Do you type your code?](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions)
+AI wrote most of the code for these devices. I changed some of it from time to time, kept checking it, and tested it on the real devices, not only with unit tests. I built the hardware, judged the sound by ear and made the decisions. So when a page says "my code", it means the code in my device, even though I did not type most of it.
 
 AI also ran some of the measurements, [through a mixer connected to the device and the computer](tips/41-letting-ai-hear-the-device.md), and wrote the scripts that draw the diagrams.
 
@@ -98,6 +98,10 @@ All diagrams are drawn by the Python scripts in [diagrams/](https://github.com/j
 ```bash
 python3 diagrams/build.py
 ```
+
+## License
+
+The texts and diagrams are under [CC BY 4.0](https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/LICENSE): you can share and change them if you credit me and link to the original. The Python scripts in `diagrams/` are under the [MIT license](https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/diagrams/LICENSE).
 
 ## Did it help?
 

@@ -4,7 +4,7 @@
 
 ## The question
 
-DubVoxBox is my echo and reverb box for voice and melodica. I built the box, made the decisions and tested it. AI wrote the code and the notes and ran many of the measurements.
+DubVoxBox is my echo and reverb box for voice and melodica. I built the box, made the decisions and tested it. AI wrote most of the code and the notes and ran many of the measurements.
 
 A project like this collects numbers quickly: which pin is free, how much memory there is, what a pedal reads. An AI assistant usually starts a new conversation without knowing what came out of the last one, so it needs them in writing. I need them too when I come back to the box with a soldering iron.
 

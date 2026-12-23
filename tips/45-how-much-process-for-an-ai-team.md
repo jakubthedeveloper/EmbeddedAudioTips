@@ -1,10 +1,10 @@
 # How much process does an AI team need?
 
-> **In short:** AI writes the code of my echo box, and other AIs can review it before I hear it. The reviews found real mistakes, in the code and in the tasks. The box itself showed others that no review had seen. So choose each step by what can go wrong: a test, a reader or the real device.
+> **In short:** AI writes most of the code of my echo box, and other AIs can review it before I hear it. The reviews found real mistakes, in the code and in the tasks. The box itself showed others that no review had seen. So choose each step by what can go wrong: a test, a reader or the real device.
 
 ## The question
 
-DubVoxBox is my delay and reverb box for voice and melodica. AI wrote the code. I built the box, made the decisions and tested it on the real device.
+DubVoxBox is my delay and reverb box for voice and melodica. AI wrote most of the code. I built the box, made the decisions and tested it on the real device.
 
 An AI can also play different roles. You open a separate session, give it one job and a page of instructions, and it works only on that. Such a helper is called an agent. One can write the code and another can look for mistakes in it.
 

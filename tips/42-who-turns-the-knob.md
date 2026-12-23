@@ -1,10 +1,10 @@
 # Who turns the knob when AI writes the code?
 
-> **In short:** AI wrote the code for my echo box and ran many of the measurements, but it can't solder, turn a knob or say if the echo sounds good. So the work goes best in turns: AI asks for one thing, you do it and say what you did and heard, and AI measures. Say exactly what you did, because one mixed-up jack was enough to point the search for a hum at the mixer, when the fault was inside the box.
+> **In short:** AI wrote most of the code for my echo box and ran many of the measurements, but it can't solder, turn a knob or say if the echo sounds good. So the work goes best in turns: AI asks for one thing, you do it and say what you did and heard, and AI measures. Say exactly what you did, because one mixed-up jack was enough to point the search for a hum at the mixer, when the fault was inside the box.
 
 ## The question
 
-DubVoxBox is my delay and reverb box for voice and melodica. I built it, I decide how it should sound and I test it by playing. AI wrote the program. It could also load a new version into the box, play a test tone through a mixer, record what came out, and read the messages that the box sends over its [serial port](glossary.md#serial-port). How to connect a box for that is in [Letting AI hear the device](41-letting-ai-hear-the-device.md).
+DubVoxBox is my delay and reverb box for voice and melodica. I built it, I decide how it should sound and I test it by playing. AI wrote most of the program. It could also load a new version into the box, play a test tone through a mixer, record what came out, and read the messages that the box sends over its [serial port](glossary.md#serial-port). How to connect a box for that is in [Letting AI hear the device](41-letting-ai-hear-the-device.md).
 
 That is a lot, and it's tempting to let it do everything. But a test of a real box always reaches a point where somebody has to move a wire or listen. Who does what then, and how do we not confuse each other?
 
