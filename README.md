@@ -80,7 +80,7 @@ These are notes from real builds, not laboratory reports. The pages say what was
 
 ## Diagrams
 
-All diagrams are drawn by the Python scripts in [diagrams/](diagrams/). They need Python 3 and nothing else:
+All diagrams are drawn by the Python scripts in [diagrams/](https://github.com/jakubthedeveloper/EmbeddedAudioTips/tree/main/diagrams). They need Python 3 and nothing else:
 
 ```bash
 python3 diagrams/build.py

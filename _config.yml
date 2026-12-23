@@ -1,0 +1,26 @@
+# The website: https://jakubthedeveloper.github.io/EmbeddedAudioTips/
+# GitHub Pages builds it from README.md, tips/ and images/ on the main branch.
+
+title: Embedded Audio Tips
+description: Problems met while building audio devices on the ESP32 and other microcontrollers, and what finally worked.
+lang: en
+
+url: https://jakubthedeveloper.github.io
+baseurl: /EmbeddedAudioTips
+repository: jakubthedeveloper/EmbeddedAudioTips
+
+theme: jekyll-theme-primer
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Publish each page once, without a second copy of its Markdown file.
+optional_front_matter:
+  remove_originals: true
+readme_index:
+  remove_originals: true
+
+# The scripts that draw the diagrams are read on GitHub, not on the website.
+exclude:
+  - diagrams/
