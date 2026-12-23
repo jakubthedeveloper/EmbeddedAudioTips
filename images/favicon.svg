@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Embedded Audio Tips</title>
+<desc id="description">A white wave with a click on a blue square.</desc>
+<rect width="64" height="64" rx="12" fill="#f3f6f9"/>
+<rect width="64" height="64" rx="12" fill="#3b8fc6"/>
+<path d="M6,32C10,17 17,17 21,32S27,44 29,36L32,9L36,55L39,32C43,19 53,19 58,32" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
