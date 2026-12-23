@@ -1,6 +1,7 @@
-// Google Tag Manager, and with it Analytics, loads only after the visitor says yes.
+// Google Analytics loads only after the visitor says yes.
 (function () {
   var KEY = "eat-consent";
+  var ID = "G-5N9F2ZMLE8";
   var banner = document.getElementById("consent");
   var settings = document.getElementById("consent-settings");
   var loaded = false;
@@ -13,10 +14,13 @@
     if (loaded) return;
     loaded = true;
     window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+    // gtag.js reads the arguments object itself, an array would be ignored.
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", ID);
     var script = document.createElement("script");
     script.async = true;
-    script.src = "https://www.googletagmanager.com/gtm.js?id=GTM-NLSC9RMQ";
+    script.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
     document.head.appendChild(script);
   }
 
