@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Three numbers before and after the measurement</title>
+<desc id="description">Three scales, each with the expected number in gray above the line and the measured one in blue below it. How much of its time the processor needs for the sound: estimated 80 to 100 percent, measured 126 to 137. Above 100 the sound has holes. The pedal with the heel down and its knob at minimum, on a scale from 0 to 255: calculated 52, measured 75. The echo against the direct voice at 1 kHz: calculated about minus 7 dB, measured minus 35, and minus 8 after the faults were repaired. All measured on DubVoxBox. The load is the average in each test, before the program was built for speed and with only the effects running.</desc>
+<rect width="900" height="520" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Three numbers before and after the measurement</text>
+<rect x="330" y="56" width="26" height="14" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="364" y="68" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">expected</text>
+<rect x="460" y="56" width="26" height="14" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="494" y="68" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">measured</text>
+<text x="24" y="144" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Time needed for the sound</text>
+<text x="24" y="165" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">part of the time it has;</text>
+<text x="24" y="183.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">above 100 % there are holes</text>
+<polyline points="330,150 860,150" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="330,144 330,156" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="330" y="174" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<polyline points="661.25,144 661.25,156" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="661.25" y="174" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">100 %</text>
+<rect x="595" y="128" width="66.25" height="18" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="628.125" y="118" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">estimated 80 to 100</text>
+<rect x="747.375" y="154" width="36.4375" height="18" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="765.594" y="192" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">126 to 137</text>
+<text x="24" y="270" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Pedal with the heel down</text>
+<text x="24" y="291" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">reading, 0 to 255;</text>
+<text x="24" y="309.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">its knob at minimum</text>
+<polyline points="330,276 860,276" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="330,270 330,282" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="330" y="300" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<polyline points="860,270 860,282" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="860" y="300" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">255</text>
+<rect x="433.078" y="254" width="10" height="18" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="438.078" y="244" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">calculated 52</text>
+<rect x="480.882" y="280" width="10" height="18" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="485.882" y="318" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">75</text>
+<text x="24" y="386" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Echo against the direct voice</text>
+<text x="24" y="407" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">at 1 kHz</text>
+<polyline points="330,392 860,392" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="330,386 330,398" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="330" y="416" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">−40 dB</text>
+<polyline points="860,386 860,398" fill="none" stroke="#26303a" stroke-width="2"/>
+<text x="860" y="416" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0 dB</text>
+<rect x="760.625" y="370" width="10.6" height="18" rx="3" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="765.925" y="360" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">calculated, about −7</text>
+<rect x="388.6" y="396" width="10" height="18" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="393.6" y="434" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">−35, with faults</text>
+<rect x="750.325" y="396" width="10" height="18" rx="3" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="755.325" y="434" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">−8, repaired</text>
+<text x="24" y="482" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Measured on DubVoxBox. The first row: the average in each test, with only the effects running,</text>
+<text x="24" y="500.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">before the program was built for speed.</text>
+</svg>

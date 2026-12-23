@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">One wrong line, and what became of it</title>
+<desc id="description">Before: one line in the file. Fact: the swap never needs a lock. Source: output of the compiler. What the line didn&#x27;t say: the compiler was asked on its own, without the settings of my program. Then the real program gave a different answer. After: the old line, kept with its condition, and two new ones, put together here. The old line: with the compiler alone, without my program&#x27;s settings, the swap never needs a lock, for the real program see the next line. The new lines: in my program the swap needs no lock in the memory inside the ESP32, but in the memory outside it takes one. Source: the real program and the library it uses. The swap is how one core hands the knob positions to the other. The lines are in simpler words than in the file.</desc>
+<rect width="900" height="520" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">One wrong line, and what became of it</text>
+<rect x="24" y="56" width="410" height="122" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="229" y="122" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="42" y="84" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The old line</text>
+<text x="42" y="112" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">The swap never needs a lock.</text>
+<text x="42" y="162" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Source: output of the compiler</text>
+<text x="462" y="92" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">What it didn&#x27;t say:</text>
+<text x="462" y="114" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">the compiler was asked on its own,</text>
+<text x="462" y="133.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">without the settings of my program.</text>
+<polyline points="229,180 229,268" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(229 268) rotate(90)"/>
+<text x="250" y="230" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">The real program gave a different answer.</text>
+<rect x="24" y="272" width="410" height="190" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="229" y="372" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="42" y="300" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The old line, now with its condition</text>
+<text x="42" y="328" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">With the compiler alone, without</text>
+<text x="42" y="348.8" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">my program&#x27;s settings, the swap</text>
+<text x="42" y="369.6" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">never needs a lock.</text>
+<text x="42" y="428" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">For the real program see the next line.</text>
+<text x="42" y="446.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Source: output of the compiler</text>
+<rect x="466" y="272" width="410" height="190" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="671" y="372" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="484" y="300" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Two new lines, put together</text>
+<text x="484" y="328" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">In my program it needs no lock in</text>
+<text x="484" y="348.8" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">the memory inside the ESP32.</text>
+<text x="484" y="369.6" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">In the memory outside it takes one.</text>
+<text x="484" y="428" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Source: the real program</text>
+<text x="484" y="446.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">and the library it uses</text>
+<text x="24" y="498" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">The swap is how one core hands the knob positions to the other. In simpler words than in the file.</text>
+</svg>

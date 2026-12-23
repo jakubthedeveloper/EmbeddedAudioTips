@@ -2,6 +2,10 @@
 
 Words that come back on many pages, in alphabetical order. Each entry says what the word means in a box that makes sound, and most of them link to a page that shows it at work.
 
+### Aux send
+
+An extra output of a mixer, with its own level knob on every channel. It sends as much of each channel as you like to an effect, and the sound of the effect comes back on another channel. If that channel sends to the same aux again, the sound goes round in a circle and can get very loud. See [Can a DI box used backwards be a microphone input?](12-di-box-used-backwards.md)
+
 ### Block
 
 A small packet of sound. The program doesn't handle samples one at a time, it collects a block, works on it and passes it on. My echo box uses blocks of 64 samples, about 1.5 milliseconds, and my drum synth 256, about 6 milliseconds. Each one has to be ready in time: [A millisecond and a half to make the next sound](27-audio-deadline.md). A job that repeats with every block can become a tone: [The hum that was my own code](01-hum-from-my-own-code.md).
@@ -26,9 +30,17 @@ What happens when a signal wants to go higher than a circuit or a number allows.
 
 The chip between the analog and the digital side. It turns sound into numbers (ADC, analog to digital converter) and numbers into sound (DAC, digital to analog converter). The codec on my audio boards is the ES8388.
 
+### Compiler
+
+The tool that turns the code a person can read into a program for the chip. It has settings, and one of them decides if the program should be small or fast. This can be the difference between a clean sound and gaps: [A millisecond and a half to make the next sound](27-audio-deadline.md).
+
 ### Core
 
 One of the processors inside a chip. The ESP32 has two, so it can make the sound on one and read the knobs on the other at the same time: [Can reading the knobs make gaps in the sound?](29-two-cores.md)
+
+### Datasheet
+
+The document in which the maker of a part says what it does and what it can stand: the pins, the voltages, the limits. It describes the part alone and not your board, where the same pin can be connected to something else. See [This pin is already taken](26-pin-already-taken.md).
 
 ### dB
 
@@ -181,6 +193,10 @@ The contacts of an audio plug. The tip is its end and carries the sound. The sle
 ### Voltage divider
 
 Two resistors in a row that pass on a fixed part of a voltage. A potentiometer does the same, and the knob chooses the part. How to calculate and check one is in [How do I protect an input without spoiling the sound?](13-protecting-an-input.md#check-a-divider-before-you-trust-it)
+
+### WAV file
+
+A sound file without compression: a short description at the start, then the samples one after another. It is large, but a program can read it and write it with little work. That's why samplers and test programs use it. You can make one yourself in [Listen before you flash](43-listen-before-you-flash.md).
 
 ## Sharing this page
 

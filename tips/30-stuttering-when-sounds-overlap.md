@@ -120,7 +120,7 @@ The counter works with a program that writes one sample at a time too, so you ca
 
 **An old block or silence.** The driver repeats old sound because its `auto_clear` setting is off by default. If you switch it on, a late block gives you silence instead. It's still a gap.
 
-**Why my tests missed it.** The tests of the sampler ran on a computer, and their clock stopped whenever the output couldn't take more. In such a world nobody is ever late. A new test lets the clock run on while the program works. With the example times from the diagram above, one call for each sample runs dry and blocks don't.
+**Why my tests missed it.** The tests of the sampler ran on a computer, and their clock stopped whenever the output couldn't take more. In such a world nobody is ever late, and time is one of the things that [a test on a computer can't show](43-listen-before-you-flash.md) on its own. A new test lets the clock run on while the program works. With the example times from the diagram above, one call for each sample runs dry and blocks don't.
 
 **Other work in each sample.** The mixer also looked through its list of up to 32 inputs for every sample of every sound. Now it looks once per round. When you search for wasted time, look for things that happen for each sample but could happen once for a block.
 

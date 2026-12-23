@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 448" width="900" height="448" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Four marks for a number</title>
+<desc id="description">A table with four rows: the mark and what stands behind it, a line from my notes, and how it can still be wrong. Measured, a meter, a recording or a test: an empty pedal jack reads 255. It can be wrong if the setup was different or the test was wrong. Calculated, a formula and its inputs: the pedal reads about 52 with the heel down, and measured later it was 75. It can be wrong if one of the inputs is not what you think. Datasheet, a document and its page: GPIO34 to 39 can only listen, ESP32 datasheet, page 61. It can be wrong if it describes another version of the part or the board. Assumed, nobody has checked it: my DI box, used in reverse, adds about 20 dB without load, like a typical one. Anything can be wrong, so check it before you build on it.</desc>
+<rect width="900" height="448" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Four marks for a number</text>
+<text x="36" y="76" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">The mark</text>
+<text x="320" y="76" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">A line from my notes</text>
+<text x="634" y="76" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">How it can still be wrong</text>
+<rect x="30" y="96" width="256" height="60" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="158" y="123" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">measured</text>
+<text x="158" y="141" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a meter, a recording, a test</text>
+<text x="320" y="133" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">An empty pedal jack reads 255.</text>
+<text x="634" y="123" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">The setup was different,</text>
+<text x="634" y="142.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">or the test was wrong.</text>
+<rect x="30" y="176" width="256" height="60" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="158" y="203" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">calculated</text>
+<text x="158" y="221" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a formula and its inputs</text>
+<text x="320" y="193" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">The pedal reads about 52</text>
+<text x="320" y="212.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">with the heel down.</text>
+<text x="320" y="232" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">Measured later: 75.</text>
+<text x="634" y="203" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">One of the inputs is not</text>
+<text x="634" y="222.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">what you think.</text>
+<rect x="30" y="256" width="256" height="60" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="158" y="283" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">datasheet</text>
+<text x="158" y="301" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a document and its page</text>
+<text x="320" y="283" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">GPIO34 to 39 can only listen.</text>
+<text x="320" y="302.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">ESP32 datasheet, page 61.</text>
+<text x="634" y="283" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">It describes another version</text>
+<text x="634" y="302.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">of the part or the board.</text>
+<rect x="30" y="336" width="256" height="60" rx="7" fill="#e3e9ef" stroke="#2f4a63" stroke-width="2"/>
+<text x="158" y="363" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">assumed</text>
+<text x="158" y="381" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">nobody has checked it</text>
+<text x="320" y="353" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">My DI box, used in reverse, adds</text>
+<text x="320" y="372.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">about 20 dB without load,</text>
+<text x="320" y="392" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">like a typical one.</text>
+<text x="634" y="363" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">Anything. Check it before</text>
+<text x="634" y="382.5" font-size="15" font-weight="400" text-anchor="start" fill="#26303a">you build on it.</text>
+<text x="24" y="430" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Lines from the notes of DubVoxBox, my echo box, in simpler words.</text>
+</svg>

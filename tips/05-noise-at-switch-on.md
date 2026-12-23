@@ -39,7 +39,7 @@ unmuteCodec();
 
 Some codecs need the stream's clock before they accept settings. Then start the stream first and set up the codec second, still muted. RudeBox, my drum synthesizer, does it that way.
 
-To find the mute on your chip, search its datasheet for "mute" or "shutdown". It may be a setting (a [register](glossary.md#register)) or a pin.
+To find the mute on your chip, search its [datasheet](glossary.md#datasheet) for "mute" or "shutdown". It may be a setting (a [register](glossary.md#register)) or a pin.
 
 Samplotron used to mute its codec only during the setup, but a mute helps only if it lasts until there is silence to play. Now the codec stays muted until the stream runs and the samples are loaded, and the hum is gone, confirmed on the device.
 

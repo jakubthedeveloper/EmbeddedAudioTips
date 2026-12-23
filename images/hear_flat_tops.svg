@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 482" width="900" height="482" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Every check passed, and the wave was flat</title>
+<desc id="description">Two measured waves of the same 1 kHz tone at the output of my echo box. Before, with GAIN higher: the tops are cut off flat at about half of what the recording can hold, with the highest point at -5.2 dBFS. The codec counted 0 samples cut off. The 3rd harmonic of this wave is at -12 dB. After, with GAIN lower and the mixer set differently: the wave is round, although it is higher, with the highest point at -1.9 dBFS. The codec counted 0 again, and the 3rd harmonic is at -71 dB. The codec got a round wave. It was cut off later, on the analog way out, where no counter looks.</desc>
+<rect width="900" height="482" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Every check passed, and the wave was flat</text>
+<text x="24" y="74" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Before: GAIN higher</text>
+<path d="M70,118L424,118" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="122" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">1</text>
+<path d="M70,209L424,209" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="213" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<path d="M70,300L424,300" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="304" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">−1</text>
+<text x="70" y="104" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">−1 and 1: the most a recording can hold</text>
+<path d="M70,300L424,300" stroke="#5b6874" stroke-width="1"/>
+<text x="70" y="319" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<text x="211.6" y="319" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">1</text>
+<text x="353.2" y="319" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">2</text>
+<text x="424" y="340" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">milliseconds</text>
+<polyline points="70,212.6 73,197.2 75.9,181.7 78.8,169 81.8,164.4 84.8,164.4 87.7,163.5 90.7,162.6 93.6,162.6 96.5,161.7 99.5,161.7 102.4,161.7 105.4,161.7 108.3,161.7 111.3,161.7 114.2,161.7 117.2,161.7 120.2,161.7 123.1,161.7 126,161.7 129,162.6 131.9,166.2 134.9,176.2 137.9,189 140.8,203.5 143.8,219 146.7,233.6 149.7,248.1 152.6,254.5 155.6,254.5 158.5,254.5 161.4,255.4 164.4,255.4 167.4,256.3 170.3,256.3 173.2,256.3 176.2,256.3 179.2,256.3 182.1,256.3 185.1,256.3 188,257.2 190.9,257.2 193.9,258.1 196.8,258.1 199.8,258.1 202.8,252.7 205.7,240.8 208.7,227.2 211.6,212.6 214.6,197.2 217.5,181.7 220.4,169 223.4,164.4 226.4,164.4 229.3,163.5 232.2,162.6 235.2,162.6 238.2,161.7 241.1,161.7 244.1,161.7 247,161.7 249.9,161.7 252.9,161.7 255.8,161.7 258.8,161.7 261.8,161.7 264.7,161.7 267.6,161.7 270.6,162.6 273.5,166.2 276.5,176.2 279.4,189 282.4,203.5 285.4,219 288.3,233.6 291.2,248.1 294.2,254.5 297.1,254.5 300.1,254.5 303.1,255.4 306,255.4 309,256.3 311.9,256.3 314.9,256.3 317.8,256.3 320.8,256.3 323.7,256.3 326.6,256.3 329.6,257.2 332.6,257.2 335.5,258.1 338.4,258.1 341.4,258.1 344.4,252.7 347.3,240.8 350.2,227.2 353.2,212.6 356.1,197.2 359.1,181.7 362.1,169 365,164.4 367.9,164.4 370.9,163.5 373.9,162.6 376.8,162.6 379.8,161.7 382.7,161.7 385.6,161.7 388.6,161.7 391.6,161.7 394.5,161.7 397.4,161.7 400.4,161.7 403.4,161.7 406.3,161.7 409.2,161.7 412.2,162.6 415.1,166.2 418.1,176.2 421,189 424,203.5" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="24" y="368" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Highest point in the recording: −5.2 dBFS</text>
+<text x="24" y="386.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Cut off, counted at the codec: 0 samples</text>
+<text x="24" y="404.4" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">3rd harmonic of this wave: −12 dB</text>
+<text x="474" y="74" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">After: GAIN lower, mixer set differently</text>
+<path d="M520,118L874,118" stroke="#cfd8e0" stroke-width="1"/>
+<text x="511" y="122" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">1</text>
+<path d="M520,209L874,209" stroke="#cfd8e0" stroke-width="1"/>
+<text x="511" y="213" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">0</text>
+<path d="M520,300L874,300" stroke="#cfd8e0" stroke-width="1"/>
+<text x="511" y="304" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">−1</text>
+<text x="520" y="104" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">−1 and 1: the most a recording can hold</text>
+<path d="M520,300L874,300" stroke="#5b6874" stroke-width="1"/>
+<text x="520" y="319" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">0</text>
+<text x="661.6" y="319" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">1</text>
+<text x="803.2" y="319" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">2</text>
+<text x="874" y="340" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">milliseconds</text>
+<polyline points="520,211.7 523,202.6 525.9,193.5 528.9,184.4 531.8,175.3 534.8,167.1 537.7,159.9 540.6,153.5 543.6,148 546.5,143.5 549.5,139.8 552.5,138 555.4,137.1 558.4,137.1 561.3,138 564.2,140.8 567.2,144.4 570.1,149.8 573.1,155.3 576,162.6 579,169.9 582,178.1 584.9,187.2 587.9,196.3 590.8,205.4 593.8,215.4 596.7,224.5 599.6,233.6 602.6,241.8 605.5,249.9 608.5,258.1 611.5,264.5 614.4,270 617.4,274.5 620.3,278.2 623.2,280 626.2,281.8 629.1,280.9 632.1,280 635,277.2 638,273.6 641,268.1 643.9,262.7 646.9,255.4 649.8,248.1 652.8,239.9 655.7,230.8 658.6,221.7 661.6,211.7 664.5,202.6 667.5,193.5 670.5,184.4 673.4,175.3 676.4,167.1 679.3,159.9 682.2,153.5 685.2,148 688.1,143.5 691.1,139.8 694,138 697,137.1 700,137.1 702.9,138 705.9,140.8 708.8,144.4 711.8,149.8 714.7,155.3 717.6,162.6 720.6,169.9 723.5,178.1 726.5,187.2 729.5,196.3 732.4,205.4 735.4,215.4 738.3,224.5 741.2,233.6 744.2,241.8 747.1,249.9 750.1,258.1 753,264.5 756,270 759,274.5 761.9,278.2 764.9,280 767.8,281.8 770.8,280.9 773.7,280 776.6,277.2 779.6,273.6 782.5,268.1 785.5,262.7 788.5,255.4 791.4,248.1 794.4,239.9 797.3,230.8 800.2,221.7 803.2,211.7 806.1,202.6 809.1,193.5 812,184.4 815,175.3 818,167.1 820.9,159.9 823.9,153.5 826.8,148 829.8,143.5 832.7,139.8 835.6,138 838.6,137.1 841.5,137.1 844.5,138 847.5,140.8 850.4,144.4 853.4,149.8 856.3,155.3 859.2,162.6 862.2,169.9 865.1,178.1 868.1,187.2 871,196.3 874,205.4" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<text x="474" y="368" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Highest point in the recording: −1.9 dBFS</text>
+<text x="474" y="386.2" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">Cut off, counted at the codec: 0 samples</text>
+<text x="474" y="404.4" font-size="14" font-weight="400" text-anchor="start" fill="#26303a">3rd harmonic of this wave: −71 dB</text>
+<text x="24" y="440" font-size="14" font-weight="600" text-anchor="start" fill="#26303a">The codec got a round wave. It was cut off later, on the analog way out, where no counter looks.</text>
+<text x="24" y="463" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Measured: 1 kHz at −20 dBFS, recorded at the output of the box, through the mixer.</text>
+</svg>

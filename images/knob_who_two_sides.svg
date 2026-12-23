@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Who does what</title>
+<desc id="description">Two lists with the box between them. AI, at the computer: write the program, load it into the box, play a test tone and record, read levels, times and errors, keep the notes. Me, at the bench: solder and move wires, turn knobs and press the pedal, listen and play music, say what I did and heard, decide how it should sound. AI sends to the box and reads from it over USB, directly and through a mixer. I work on the box with my hands and hear it with my ears. From AI to me goes one request, and from me to AI goes what I did and what I heard.</desc>
+<rect width="900" height="420" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Who does what</text>
+<rect x="24" y="60" width="262" height="60" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="155" y="87" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">AI</text>
+<text x="155" y="105" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">at the computer</text>
+<rect x="24" y="133" width="262" height="30" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="155" y="153" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="155" y="153" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">write the program</text>
+<rect x="24" y="171" width="262" height="30" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="155" y="191" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="155" y="191" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">load it into the box</text>
+<rect x="24" y="209" width="262" height="30" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="155" y="229" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="155" y="229" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">play a test tone and record</text>
+<rect x="24" y="247" width="262" height="30" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="155" y="267" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="155" y="267" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">read levels, times and errors</text>
+<rect x="24" y="285" width="262" height="30" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="155" y="305" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="155" y="305" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">keep the notes</text>
+<rect x="614" y="60" width="262" height="60" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="745" y="87" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Me</text>
+<text x="745" y="105" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">at the bench</text>
+<rect x="614" y="133" width="262" height="30" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="745" y="153" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="745" y="153" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">solder and move wires</text>
+<rect x="614" y="171" width="262" height="30" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="745" y="191" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="745" y="191" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">turn knobs, press the pedal</text>
+<rect x="614" y="209" width="262" height="30" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="745" y="229" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="745" y="229" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">listen and play music</text>
+<rect x="614" y="247" width="262" height="30" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="745" y="267" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="745" y="267" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">say what I did and heard</text>
+<rect x="614" y="285" width="262" height="30" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="745" y="305" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="745" y="305" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">decide how it should sound</text>
+<rect x="400" y="148" width="100" height="76" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="450" y="191" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">The box</text>
+<polyline points="343,186 288,186" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(288 186) rotate(180)"/>
+<polyline points="343,186 398,186" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(398 186) rotate(0)"/>
+<text x="343" y="154" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">USB, also</text>
+<text x="343" y="172.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">through a mixer</text>
+<polyline points="557,186 502,186" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(502 186) rotate(180)"/>
+<polyline points="557,186 612,186" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(612 186) rotate(0)"/>
+<text x="557" y="154" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">hands,</text>
+<text x="557" y="172.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">ears</text>
+<polyline points="165,316 165,350 735,350 735,321" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(735 321) rotate(-90)"/>
+<polyline points="775,316 775,388 125,388 125,321" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(125 321) rotate(-90)"/>
+<rect x="335" y="336" width="230" height="28" rx="14" fill="#ffffff"/>
+<text x="450" y="355" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">one request</text>
+<rect x="335" y="374" width="230" height="28" rx="14" fill="#ffffff"/>
+<text x="450" y="393" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">what I did, and what I heard</text>
+</svg>

@@ -51,7 +51,7 @@ With the final version 689 Hz is 40 dB lower, which means a signal a hundred tim
 
 ## Why this way
 
-The busy tasks were much better at 100 Hz and the final version is much better at 689 Hz. All the noise together is almost the same, only 1.4 dB apart. I listened to the recordings and chose the version that removes 689 Hz best, because that tone annoyed me most. It also keeps the watchdog.
+The busy tasks were much better at 100 Hz and the final version is much better at 689 Hz. All the noise together is almost the same, only 1.4 dB apart. I listened to the recordings and chose the version that removes 689 Hz best, because that tone annoyed me most. It also keeps the watchdog. How the numbers and my ears shared this choice is in [Who turns the knob when AI writes the code?](42-who-turns-the-knob.md)
 
 It costs processor time, because [each block has to be ready before the next one arrives](27-audio-deadline.md). There were no gaps in the sound, because finished blocks that wait in line cover for a late one, but there is no safety margin left.
 

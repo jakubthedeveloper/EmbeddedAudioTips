@@ -28,7 +28,7 @@ An empty jack reads 255, above anything the pedal can give. The program treats e
 
 The finished value was checked on the box too: 0 at the heel, 1 at the toe and 1 with the jack empty. By ear the pedal works very well.
 
-The two ends come from readings in the finished box, not from the calculation, which gave 52 for the heel instead of 75. With 52 in the program, about 16 % of what SEND allows would still go into the echo with the heel all the way down (calculated). I also set both ends a few steps inside the travel, so the pedal always reaches a clean 0 and 1.
+The two ends come from readings in the finished box, not from the calculation, which gave 52 for the heel instead of 75. In your notes, [mark which number is which](44-measured-calculated-or-guessed.md). With 52 in the program, about 16 % of what SEND allows would still go into the echo with the heel all the way down (calculated). I also set both ends a few steps inside the travel, so the pedal always reaches a clean 0 and 1.
 
 ## Why this way
 

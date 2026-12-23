@@ -39,7 +39,7 @@ The numbers match the diagram. I judged the results by ear, and test 3 from a re
 
 ### Wrong turn 1: "Shorting the input removes it"
 
-Shorting an input means joining its signal contact to ground, so that nothing comes in. I noted that this removed the hum and began to suspect the mixer and its cables. But I had shorted the output instead.
+Shorting an input means joining its signal contact to ground, so that nothing comes in. My notes said that this removed the hum, so the mixer and its cables became the suspects. But the output had been shorted instead.
 
 ![The box with its IN and OUT jacks and the mixer, twice. With IN shorted the hum is still there, so it is not the input cable. With OUT shorted there is silence, but that silences anything the box makes.](../images/shorted_input_or_output.svg)
 
@@ -85,7 +85,7 @@ Then the hunt. After each step put everything back and check that the hum return
 
 ## Going deeper
 
-**A note for each test.** A few lines are enough, like this:
+**A note for each test.** What else is worth writing down is in [Measured, calculated or guessed?](44-measured-calculated-or-guessed.md) For one test a few lines are enough, like this:
 
 ```text
 Plugged in:        output to mixer channel 1, mains adapter, nothing else

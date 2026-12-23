@@ -4,7 +4,7 @@
 
 ## What I saw
 
-DubVoxBox, my echo and reverb box for voice and melodica, is built on an ESP32, but its effect also runs on a computer. There a test program plays sounds through it and measures how long the work takes.
+DubVoxBox, my echo and reverb box for voice and melodica, is built on an ESP32, but its effect [also runs on a computer](43-listen-before-you-flash.md). There a test program plays sounds through it and measures how long the work takes.
 
 One test plays a voice for two seconds and then nothing for thirty, so only the reverb fades. The part where nothing was left to hear took the most work.
 

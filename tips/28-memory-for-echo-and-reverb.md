@@ -80,7 +80,7 @@ You need only the board and a USB cable. The program below makes no sound, but *
 
 ## Going deeper
 
-**The test program.** It needs Arduino-ESP32 3.x and compiles with 3.3.9, with the outside memory switched on and without it. If the compiler can't find `esp_memory_utils.h`, your version is older. In PlatformIO, version 3 comes with the pioarduino platform. The program has not run on a board. DubVoxBox asks for its memory with the same calls and prints a similar report when it starts.
+**The test program.** It needs Arduino-ESP32 3.x and compiles with 3.3.9, with the outside memory switched on and without it. If the [compiler](glossary.md#compiler) can't find `esp_memory_utils.h`, your version is older. In PlatformIO, version 3 comes with the pioarduino platform. The program has not run on a board. DubVoxBox asks for its memory with the same calls and prints a similar report when it starts.
 
 ```cpp
 #include <Arduino.h>

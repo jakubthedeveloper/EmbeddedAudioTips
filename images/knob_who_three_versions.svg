@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 545" width="900" height="545" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Three versions, and no clear winner</title>
+<desc id="description">Bars of measured level in dBFS for three versions of a program that make a hum quieter. The 689 Hz tone: A -59.6, B -57.5, C -82.1, so C is the quietest. The 100 Hz tone: A -61.6, B -87.8, C -57.3, so B is the quietest. All noise together: A -50.5, B -50.2, C -48.8, almost the same. A repeat agreed within 0.5 dB, so A and B are equal there. By ear I chose C, because the 689 Hz tone annoyed me most. While the processor waits, A calls an empty function, B does useless work and C counts to 1,000. B also needs the watchdog timers off. Without a fix: 689 Hz -42.3, 100 Hz -46.5, all noise -37.9. Measured in one series, with VOLUME full.</desc>
+<rect width="900" height="545" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Three versions, and no clear winner</text>
+<text x="24" y="60" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Blue: clearly the quietest in its group. A repeat agreed within 0.5 dB, so A and B are equal in all noise.</text>
+<text x="24" y="78.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">By ear I chose C: the 689 Hz tone annoyed me most.</text>
+<path d="M70,354.286L870,354.286" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="358.286" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">−90</text>
+<path d="M70,282.857L870,282.857" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="286.857" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">−70</text>
+<path d="M70,211.429L870,211.429" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="215.429" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">−50</text>
+<path d="M70,140L870,140" stroke="#cfd8e0" stroke-width="1"/>
+<text x="61" y="144" font-size="14" font-weight="400" text-anchor="end" fill="#5b6874">−30</text>
+<text x="70" y="126" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Level in dBFS (a lower bar is quieter)</text>
+<path d="M114.667,390V249.714q0,-4 4,-4H154.667q4,0 4,4V390Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="136.667" y="237.714" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">−59.6</text>
+<path d="M181.333,390V242.214q0,-4 4,-4H221.333q4,0 4,4V390Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="203.333" y="230.214" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">−57.5</text>
+<path d="M248,390V330.071q0,-4 4,-4H288q4,0 4,4V390Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="270" y="318.071" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">−82.1</text>
+<text x="203.333" y="440" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">the 689 Hz tone</text>
+<path d="M381.333,390V256.857q0,-4 4,-4H421.333q4,0 4,4V390Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="403.333" y="244.857" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">−61.6</text>
+<path d="M448,390V350.429q0,-4 4,-4H488q4,0 4,4V390Z" fill="#8fc7e8" stroke="#3b8fc6" stroke-width="1.5"/>
+<text x="470" y="338.429" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">−87.8</text>
+<path d="M514.667,390V241.5q0,-4 4,-4H554.667q4,0 4,4V390Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="536.667" y="229.5" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">−57.3</text>
+<text x="470" y="440" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">the 100 Hz tone</text>
+<path d="M648,390V217.214q0,-4 4,-4H688q4,0 4,4V390Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="670" y="205.214" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">−50.5</text>
+<path d="M714.667,390V216.143q0,-4 4,-4H754.667q4,0 4,4V390Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="736.667" y="204.143" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">−50.2</text>
+<path d="M781.333,390V211.143q0,-4 4,-4H821.333q4,0 4,4V390Z" fill="#bac6d0" stroke="#738292" stroke-width="1.5"/>
+<text x="803.333" y="199.143" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">−48.8</text>
+<text x="736.667" y="440" font-size="14" font-weight="600" text-anchor="middle" fill="#26303a">all noise together</text>
+<path d="M70,390L870,390" stroke="#5b6874" stroke-width="1"/>
+<text x="136.667" y="409" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">A</text>
+<text x="203.333" y="409" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">B</text>
+<text x="270" y="409" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">C</text>
+<text x="403.333" y="409" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">A</text>
+<text x="470" y="409" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">B</text>
+<text x="536.667" y="409" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">C</text>
+<text x="670" y="409" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">A</text>
+<text x="736.667" y="409" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">B</text>
+<text x="803.333" y="409" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">C</text>
+<text x="24" y="478" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">While the processor waits: A calls an empty function, B does useless work, C counts to 1,000.</text>
+<text x="24" y="496.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">B also needs the watchdog timers off.</text>
+<text x="24" y="514.4" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Without a fix: 689 Hz −42.3, 100 Hz −46.5, all noise −37.9. Measured in one series, with VOLUME full.</text>
+</svg>

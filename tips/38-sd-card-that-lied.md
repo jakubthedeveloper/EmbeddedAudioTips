@@ -4,7 +4,7 @@
 
 ## What went wrong
 
-Samplotron is my sampler, built on an [ESP32](glossary.md#esp32) (a small processor board). Its sounds are WAV files on an SD card. The preset, a file that says which key plays which sound, is there too.
+Samplotron is my sampler, built on an [ESP32](glossary.md#esp32) (a small processor board). Its sounds are [WAV files](glossary.md#wav-file) on an SD card. The preset, a file that says which key plays which sound, is there too.
 
 At 4 MHz, the usual speed of the library that reads the card, the sampler could stutter with several long sounds at once, so the speed went up to 20 MHz. [Long samples from a slow card](37-long-samples-from-a-slow-card.md) tells the rest of that story.
 

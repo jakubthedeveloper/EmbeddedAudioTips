@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Who found it, or decided it?</title>
+<desc id="description">Examples from one echo box. Found by a reviewer, by reading, calculating and breaking the code on purpose: a wrong version of the ESP32 tools written into the task, a test that would miss a buzz, and a reverb too big for one piece of memory. Found on the real box: a program that stopped at the start, a hum at 689 hertz, and an echo that was often missing after power-on. Decided by listening: a finer way to read the echo that I couldn&#x27;t hear, and which hum fix to keep, the one that best removed the most annoying tone.</desc>
+<rect width="900" height="520" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Who found it, or decided it?</text>
+<text x="155" y="82" font-size="18" font-weight="600" text-anchor="middle" fill="#26303a">A reviewer</text>
+<text x="155" y="106" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">reads, calculates,</text>
+<text x="155" y="124.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">breaks the code on purpose</text>
+<rect x="35" y="148" width="240" height="84" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="155" y="179" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">wrong version</text>
+<text x="155" y="197" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">of the ESP32 tools,</text>
+<text x="155" y="215.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">written into the task</text>
+<rect x="35" y="253" width="240" height="84" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="155" y="284" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">a blind test</text>
+<text x="155" y="302" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">it would have</text>
+<text x="155" y="320.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">missed a buzz</text>
+<rect x="35" y="358" width="240" height="84" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="155" y="389" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">reverb too big</text>
+<text x="155" y="407" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">for one piece</text>
+<text x="155" y="425.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">of memory</text>
+<text x="450" y="82" font-size="18" font-weight="600" text-anchor="middle" fill="#26303a">The real box</text>
+<text x="450" y="106" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">I hear it,</text>
+<text x="450" y="124.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">or a tool measures it</text>
+<rect x="330" y="148" width="240" height="84" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="450" y="179" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">stops at start</text>
+<text x="450" y="197" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the big memory</text>
+<text x="450" y="215.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">was not switched on</text>
+<rect x="330" y="253" width="240" height="84" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="450" y="284" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">hum at 689 Hz</text>
+<text x="450" y="302" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the processor</text>
+<text x="450" y="320.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">sleeps and wakes</text>
+<rect x="330" y="358" width="240" height="84" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="450" y="389" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">no echo</text>
+<text x="450" y="407" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">often, after</text>
+<text x="450" y="425.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">power-on</text>
+<text x="745" y="82" font-size="18" font-weight="600" text-anchor="middle" fill="#26303a">My ears decided</text>
+<text x="745" y="106" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">by comparing versions</text>
+<rect x="625" y="148" width="240" height="84" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="745" y="179" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">no difference</text>
+<text x="745" y="197" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a finer way to read</text>
+<text x="745" y="215.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the echo, not worth it</text>
+<rect x="625" y="253" width="240" height="84" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="745" y="284" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">which hum fix</text>
+<text x="745" y="302" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the one that best removed</text>
+<text x="745" y="320.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the most annoying tone</text>
+<text x="24" y="490" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Examples from my echo box, not a count of everything that was found.</text>
+</svg>

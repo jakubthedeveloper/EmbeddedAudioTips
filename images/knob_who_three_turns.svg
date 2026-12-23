@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">One echo, three turns</title>
+<desc id="description">Three turns on the way to an echo with all its high tones. Turn 1: I put in a 20k resistor instead of 3.6k and took the first capacitor out. By ear there was little noise, but the echo was still a bit too quiet. AI measured 16 to 17.5 dB more than at the start, and high tones still about 12 dB weaker than low ones. Turn 2: I took the second capacitor out. AI measured no change, and single tones showed the same loss at the codec&#x27;s input. Turn 3: I took the third capacitor out. AI measured that the high tones were back, even within 0.5 dB from 63 Hz to 16 kHz. Turn 1 changed two things at once. The louder echo probably came from the resistor work, but that isn&#x27;t proven.</desc>
+<rect width="900" height="420" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">One echo, three turns</text>
+<text x="24" y="118" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Me</text>
+<text x="24" y="138" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">solder</text>
+<text x="24" y="288" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">AI</text>
+<text x="24" y="308" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">measures</text>
+<text x="233" y="72" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Turn 1</text>
+<rect x="115" y="85" width="236" height="90" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="233" y="135" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="233" y="107" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">20k instead of 3.6k,</text>
+<text x="233" y="126.5" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">1st capacitor out</text>
+<text x="233" y="147" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">By ear: little noise,</text>
+<text x="233" y="165.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">but still a bit too quiet</text>
+<rect x="115" y="255" width="236" height="90" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="233" y="289" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">16 to 17.5 dB louder</text>
+<text x="233" y="307" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">than at the start, but high tones</text>
+<text x="233" y="325.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">12 dB weaker than low ones</text>
+<polyline points="233,175 233,255" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(233 255) rotate(90)"/>
+<polyline points="351,300 367,300 367,216 471,216 471,175" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(471 175) rotate(-90)"/>
+<text x="501" y="72" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Turn 2</text>
+<rect x="383" y="85" width="236" height="90" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="501" y="135" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">2nd capacitor out</text>
+<rect x="383" y="255" width="236" height="90" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="501" y="289" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">No change</text>
+<text x="501" y="307" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">Single tones show the same</text>
+<text x="501" y="325.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">loss at the codec&#x27;s input</text>
+<polyline points="501,175 501,255" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(501 255) rotate(90)"/>
+<polyline points="619,300 635,300 635,216 739,216 739,175" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(739 175) rotate(-90)"/>
+<text x="769" y="72" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Turn 3</text>
+<rect x="651" y="85" width="236" height="90" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="769" y="135" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">3rd capacitor out</text>
+<rect x="651" y="255" width="236" height="90" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="769" y="289" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">High tones are back</text>
+<text x="769" y="307" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">Even within 0.5 dB,</text>
+<text x="769" y="325.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">from 63 Hz to 16 kHz</text>
+<polyline points="769,175 769,255" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(769 255) rotate(90)"/>
+<text x="24" y="384" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Turn 1 changed two things at once. The louder echo probably came from the resistor work, but that isn&#x27;t proven.</text>
+</svg>

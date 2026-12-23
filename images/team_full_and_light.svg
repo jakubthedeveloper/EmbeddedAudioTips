@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">Two sizes of team</title>
+<desc id="description">The full team, by its first rules: a written task, then an AI that writes the code, then an AI that runs the tests, then four reviewers who each read the change: one compares it with the task, one with the coding rules, one checks the sound math, if the sound changes, and one checks how it fits the whole project. Mistakes go back to the writer and everybody reads again, up to three rounds. At the end comes the test on the box, if the task needs one. The lighter team, used for three tasks on the device: a written task, one writer, only the tests of the changed part, one reviewer who knows the whole project, and a short test on the box. Mistakes go back to the writer here too.</desc>
+<rect width="900" height="610" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">Two sizes of team</text>
+<text x="24" y="72" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">The full team, by its first rules</text>
+<rect x="25" y="165" width="140" height="70" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="95" y="197" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">task</text>
+<text x="95" y="215" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">in writing</text>
+<polyline points="165,200 199,200" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(199 200) rotate(0)"/>
+<rect x="200" y="165" width="140" height="70" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="270" y="197" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">writer</text>
+<text x="270" y="215" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">tests and code</text>
+<polyline points="340,200 374,200" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(374 200) rotate(0)"/>
+<rect x="375" y="165" width="130" height="70" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="440" y="197" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">test runner</text>
+<text x="440" y="215" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">all tests</text>
+<polyline points="505,200 525,200" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="525,100 525,301" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="725,100 725,301" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="525,100 539,100" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(539 100) rotate(0)"/>
+<rect x="539" y="73" width="172" height="54" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="625" y="97" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">reviewer</text>
+<text x="625" y="115" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">against the task</text>
+<polyline points="711,100 725,100" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="525,167 539,167" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(539 167) rotate(0)"/>
+<rect x="539" y="140" width="172" height="54" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="625" y="164" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">reviewer</text>
+<text x="625" y="182" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">against the coding rules</text>
+<polyline points="711,167 725,167" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="525,234 539,234" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(539 234) rotate(0)"/>
+<rect x="539" y="207" width="172" height="54" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="625" y="231" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">reviewer</text>
+<text x="625" y="249" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">sound math, if it changes</text>
+<polyline points="711,234 725,234" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="525,301 539,301" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(539 301) rotate(0)"/>
+<rect x="539" y="274" width="172" height="54" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="625" y="298" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">reviewer</text>
+<text x="625" y="316" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">fit with the whole project</text>
+<polyline points="711,301 725,301" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="725,200 759,200" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(759 200) rotate(0)"/>
+<rect x="760" y="165" width="120" height="70" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="820" y="197" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">the box</text>
+<text x="820" y="215" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">if needed</text>
+<polyline points="625,328 625,352 270,352 270,237" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(270 237) rotate(-90)"/>
+<text x="285" y="374" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">mistakes go back, everybody reads again, up to three rounds</text>
+<polyline points="24,405 876,405" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="24" y="440" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">The lighter team, for three tasks on the device</text>
+<rect x="25" y="470" width="140" height="70" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="95" y="502" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">task</text>
+<text x="95" y="520" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">in writing</text>
+<polyline points="165,505 199,505" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(199 505) rotate(0)"/>
+<rect x="200" y="470" width="140" height="70" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="270" y="502" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">writer</text>
+<text x="270" y="520" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">tests and code</text>
+<polyline points="340,505 374,505" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(374 505) rotate(0)"/>
+<rect x="375" y="470" width="130" height="70" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="440" y="502" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">tests</text>
+<text x="440" y="520" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">of this part</text>
+<polyline points="505,505 529,505" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(529 505) rotate(0)"/>
+<rect x="531" y="470" width="188" height="70" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="625" y="502" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">one reviewer</text>
+<text x="625" y="520" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">fit with the whole project</text>
+<polyline points="719,505 759,505" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(759 505) rotate(0)"/>
+<rect x="760" y="470" width="120" height="70" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="820" y="502" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">the box</text>
+<text x="820" y="520" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">short test</text>
+<text x="24" y="572" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Mistakes go back to the writer here too.</text>
+<text x="24" y="590.2" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Gray: AI on the computer. Blue: the real device, with tests by AI, by hand and by ear.</text>
+</svg>

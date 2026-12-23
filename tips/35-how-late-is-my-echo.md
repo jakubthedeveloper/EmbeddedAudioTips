@@ -10,7 +10,7 @@ But the sound needs some time to get through the box, even if the program does n
 
 ## How it was measured
 
-The voice in my box is analog and goes straight to the output. Only the echo goes through the processor, so one recording of the output holds both, the voice on time and its copy late. The recorder has a delay of its own, but it's the same for both, so it drops out when you compare them.
+The voice in my box is analog and goes straight to the output. Only the echo goes through the processor, so one recording of the output holds both, the voice on time and its copy late. The recorder has a delay of its own, but it's the same for both, so it drops out when you compare them. How the box, the mixer and the computer were connected is in [Letting AI hear the device](41-letting-ai-hear-the-device.md).
 
 For the test, the program did only one thing: it held the sound back by exactly 250 ms. This kept the copy well apart from the voice. Everything above 250 was the delay of the box, and it was 6.29 ms, the same after a restart.
 

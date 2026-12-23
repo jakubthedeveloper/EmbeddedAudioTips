@@ -84,7 +84,7 @@ Sharing isn't only a matter of digital pins. On the same board the microphone si
 3. **If you run out of pins, use fewer wires.** The screen of my sampler had five signal wires. Now it has two, and GPIO21 belongs to the amplifiers alone.
 4. **Removing a part from the board comes last.** It's hard to undo, and the next person with the same board can't repeat your build.
 
-Then write every pin into one file, with one name for each wire. That's where you will look for the next one.
+Then write every pin into one file, with one name for each wire. That's where you will look for the next one. The same file can keep [the other facts about your board](44-measured-calculated-or-guessed.md), each with its source.
 
 ## Check it on your bench
 

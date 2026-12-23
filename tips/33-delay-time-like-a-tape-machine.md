@@ -44,7 +44,7 @@ In my box each fifth of the TIME knob's travel is about one octave (calculated).
 
 With the glide done, the echo was still very clean. Each repeat was an exact copy of the one before, only quieter and a bit darker, and with a lot of FEEDBACK you could hear that. Real tape wavers, hisses, softens the peaks and loses high tones. Which of that did I want, and how much?
 
-I didn't try to decide it from numbers. A program on the computer ran the same echo code as the box and saved the same sound as a file for each version, with one thing changed at a time.
+I didn't try to decide it from numbers. A program on the computer ran the same echo code as the box and saved the same sound as a file for each version, with one thing changed at a time. How to build your code so that it can do this is in [Listen before you flash](43-listen-before-you-flash.md).
 
 ![Five rows of versions, the one that stayed in blue. How much the tape wavers: not at all, a little (0.35 percent at most, stayed), a lot (1 percent at most, too obvious). Tape hiss: none (stayed), added on the way out, added inside the loop, where it builds up. Peaks rounded off: only the loud ones, each one a little with a cubic curve (stayed), another round curve called tanh. High tones cut above 6 kHz, 4.5 kHz (stayed) or 3.5 kHz (too dark). How the gap between two samples is filled: a straight line (stayed) or a smooth curve, where I heard no difference. Sound files made on a computer with the echo program of the box, compared by ear.](../images/tape_versions_by_ear.svg)
 

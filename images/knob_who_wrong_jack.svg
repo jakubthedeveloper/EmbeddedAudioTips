@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">One wrong word in the notes, and where it led</title>
+<desc id="description">Three rows. In the notes: input shorted, the hum is gone, so it comes from outside, so look at the mixer and its cables. Really done: output shorted, the hum is gone, but then any sound is gone, whatever makes it, so the test says nothing about the source. Done again: input shorted, the hum stays, so it comes neither from the input nor from its cable, so look inside the box, and that was right.</desc>
+<rect width="900" height="330" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">One wrong word in the notes, and where it led</text>
+<text x="24" y="93" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">In the notes</text>
+<rect x="137" y="57" width="206" height="62" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="240" y="85" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">INPUT shorted</text>
+<text x="240" y="103" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the hum is gone</text>
+<rect x="387" y="57" width="206" height="62" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="490" y="85" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">It comes from outside</text>
+<text x="490" y="103" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">not from the box</text>
+<polyline points="343,88 387,88" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(387 88) rotate(0)"/>
+<rect x="637" y="57" width="206" height="62" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="740" y="85" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Look at the mixer</text>
+<text x="740" y="103" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">and at its cables</text>
+<polyline points="593,88 637,88" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(637 88) rotate(0)"/>
+<text x="24" y="183" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Really done</text>
+<rect x="137" y="147" width="206" height="62" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="240" y="175" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">OUTPUT shorted</text>
+<text x="240" y="193" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the hum is gone</text>
+<rect x="387" y="147" width="206" height="62" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="490" y="175" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Any sound is gone</text>
+<text x="490" y="193" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">whatever makes it</text>
+<polyline points="343,178 387,178" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(387 178) rotate(0)"/>
+<rect x="637" y="147" width="206" height="62" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="740" y="175" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">It says nothing</text>
+<text x="740" y="193" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">about the source</text>
+<polyline points="593,178 637,178" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(637 178) rotate(0)"/>
+<text x="24" y="273" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">Done again</text>
+<rect x="137" y="237" width="206" height="62" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="240" y="265" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">INPUT shorted</text>
+<text x="240" y="283" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the hum stays</text>
+<rect x="387" y="237" width="206" height="62" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="490" y="265" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Not from the input</text>
+<text x="490" y="283" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">nor from its cable</text>
+<polyline points="343,268 387,268" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(387 268) rotate(0)"/>
+<rect x="637" y="237" width="206" height="62" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="740" y="265" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Look inside the box</text>
+<text x="740" y="283" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">that was right</text>
+<polyline points="593,268 637,268" fill="none" stroke="#3b8fc6" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#3b8fc6" transform="translate(637 268) rotate(0)"/>
+</svg>

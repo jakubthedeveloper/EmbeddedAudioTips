@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">From a question to an answer</title>
+<desc id="description">A question about the hardware goes first to the file of facts. If the line is there and fits the case, the answer comes with its source. If it isn&#x27;t there, the way goes down to the source: a datasheet, the code or a measurement. What the AI remembers only says where to look. What was found goes back up to the file as a new line, and then into the answer. If nothing was found, the answer says: not verified.</desc>
+<rect width="900" height="400" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">From a question to an answer</text>
+<rect x="30" y="85" width="220" height="70" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="140" y="117" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">The question</text>
+<text x="140" y="135" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">about the hardware</text>
+<rect x="340" y="85" width="220" height="70" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="450" y="117" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">The file of facts</text>
+<text x="450" y="135" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">is it there, and does it fit?</text>
+<rect x="650" y="85" width="220" height="70" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="760" y="117" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">The answer</text>
+<text x="760" y="135" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">with its source</text>
+<polyline points="252,120 336,120" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(336 120) rotate(0)"/>
+<polyline points="562,120 646,120" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(646 120) rotate(0)"/>
+<text x="604" y="106" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">yes</text>
+<rect x="30" y="255" width="220" height="70" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="140" y="287" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">What AI remembers</text>
+<text x="140" y="305" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a hint where to look</text>
+<rect x="340" y="255" width="220" height="70" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="450" y="287" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">The source</text>
+<text x="450" y="305" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">datasheet, code, measurement</text>
+<rect x="650" y="255" width="220" height="70" rx="7" fill="#e3e9ef" stroke="#2f4a63" stroke-width="2"/>
+<text x="760" y="287" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">The answer</text>
+<text x="760" y="305" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">&quot;not verified&quot;</text>
+<polyline points="252,290 336,290" fill="none" stroke="#738292" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#738292" transform="translate(336 290) rotate(0)"/>
+<polyline points="562,290 646,290" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(646 290) rotate(0)"/>
+<text x="604" y="276" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">nothing</text>
+<polyline points="410,157 410,251" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(410 251) rotate(90)"/>
+<text x="398" y="210" font-size="15" font-weight="600" text-anchor="end" fill="#26303a">no</text>
+<polyline points="490,253 490,159" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(490 159) rotate(-90)"/>
+<text x="504" y="210" font-size="15" font-weight="600" text-anchor="start" fill="#26303a">found: a new line</text>
+<text x="24" y="378" font-size="14" font-weight="400" text-anchor="start" fill="#5b6874">Simplified from the rules for the AI assistant in DubVoxBox. They work for people too.</text>
+</svg>

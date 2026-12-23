@@ -60,6 +60,14 @@ You don't need to know all three. Every page starts with what you hear or see, e
 - 39 [One stray letter silenced my echo](tips/39-one-stray-letter.md): how a single character on the serial port could mute the box, and why commands are now whole lines.
 - 40 [The bug that hides when you plug in USB](tips/40-bug-that-hides-on-usb.md): showing the failed step on the box's own screen, and saving a preset so that a failure doesn't destroy the old one.
 
+### Working with ESP32 and AI
+
+- 41 [Letting AI hear the device](tips/41-letting-ai-hear-the-device.md): how a mixer and a script turn the sound of a box into numbers, and how to check that the numbers are true.
+- 42 [Who turns the knob when AI writes the code?](tips/42-who-turns-the-knob.md): what AI can measure alone, what needs hands and ears, and how to do one test in turns.
+- 43 [Listen before you flash](tips/43-listen-before-you-flash.md): how the same sound code runs on a computer and saves a file that you can hear, and what still has to wait for the board.
+- 44 [Measured, calculated or guessed?](tips/44-measured-calculated-or-guessed.md): a file of facts with a source next to every number, for you and for your AI assistant.
+- 45 [How much process does an AI team need?](tips/45-how-much-process-for-an-ai-team.md): what tests, reviewers and the real box each find, and how to choose between them.
+
 More pages are planned.
 
 ## The devices behind these pages
@@ -75,7 +83,7 @@ More pages are planned.
 
 AI wrote the code for these devices, and I tested it on the real devices, not only with unit tests. I built the hardware, judged the sound by ear and made the decisions. So when a page says "my code", it means the code in my device, not code that I typed myself. [Do you type your code?](https://github.com/jakubthedeveloper/EmbeddedAudioTips/discussions)
 
-AI also ran some of the measurements, through a mixer connected to the device and the computer, and wrote the scripts that draw the diagrams.
+AI also ran some of the measurements, [through a mixer connected to the device and the computer](tips/41-letting-ai-hear-the-device.md), and wrote the scripts that draw the diagrams.
 
 The text of these pages was put together by AI too, so there may be mistakes. I try to catch them all, but if you find one that I missed, please [open an issue](https://github.com/jakubthedeveloper/EmbeddedAudioTips/issues).
 

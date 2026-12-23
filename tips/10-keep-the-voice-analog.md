@@ -64,7 +64,7 @@ To check that your own box doesn't send the voice twice:
 3. Wait until the last echo is gone.
 4. Speak into the microphone and watch the level meter of the mixer or the recorder, because you always hear your own voice in the room. The meter should not move with your voice. If it does, the voice has a second way out, through your program, a reverb mix or the codec itself.
 
-The same goes for an effect connected to the aux send of a mixer. The channel already carries the voice, so set the effect to 100% wet.
+The same goes for an effect connected to the [aux send](glossary.md#aux-send) of a mixer. The channel already carries the voice, so set the effect to 100% wet.
 
 ## Going deeper
 
@@ -92,7 +92,7 @@ The delays come from measurements and the dips are calculated. The last row show
 
 **Where 7.74 ms comes from.** 320 [samples](glossary.md#sample) wait in the audio buffers, which is 7.26 ms at 44,100 samples a second, and the rest is the codec. How it was measured, and why I don't subtract it from the echo time, is in [How late is my echo?](35-how-late-is-my-echo.md)
 
-**The codec's own shortcut.** The ES8388 can pass its input straight to its output without the processor. Bit 6 of [register](glossary.md#register) 39 (`0x27`) does this for the left channel, and bit 6 of register 42 (`0x2A`) for the right one. In my box both are 0.
+**The codec's own shortcut.** The ES8388 can pass its input straight to its output without the processor. Bit 6 of register 39 (`0x27`) does this for the left channel, and bit 6 of register 42 (`0x2A`) for the right one. In my box both are 0.
 
 ## Where this comes from
 

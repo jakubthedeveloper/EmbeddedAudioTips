@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">The same sound code in two places</title>
+<desc id="description">Two rows with one block in the middle that belongs to both, the sound code: numbers in, numbers out. On the board the numbers come from the input of the audio chip and from the knobs, and go to the output of the audio chip. On the computer the sound comes from a recording or a calculated note and the knob positions from a text file, and the result goes to a WAV file to listen to, a picture to look at and tests that say yes or no. The sound code never knows where it runs.</desc>
+<rect width="900" height="420" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">The same sound code in two places</text>
+<rect x="24" y="62" width="852" height="140" rx="10" fill="#dde4eb" opacity="0.55"/>
+<rect x="24" y="222" width="852" height="180" rx="10" fill="#dde4eb" opacity="0.55"/>
+<text x="40" y="86" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">On the ESP32</text>
+<text x="40" y="246" font-size="16" font-weight="600" text-anchor="start" fill="#26303a">On a computer</text>
+<rect x="50" y="103" width="200" height="38" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="150" y="127" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">audio chip, input</text>
+<rect x="50" y="153" width="200" height="38" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="150" y="177" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">knobs</text>
+<rect x="650" y="125" width="200" height="44" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="750" y="152" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">audio chip, output</text>
+<rect x="50" y="260" width="200" height="56" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="150" y="285" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">recording or note</text>
+<text x="150" y="303" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">made by a program</text>
+<rect x="50" y="334" width="200" height="56" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="150" y="359" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">knob positions</text>
+<text x="150" y="377" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">from a text file</text>
+<rect x="650" y="251" width="200" height="38" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="750" y="275" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">WAV file: listen</text>
+<rect x="650" y="301" width="200" height="38" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="750" y="325" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">picture: look</text>
+<rect x="650" y="351" width="200" height="38" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="750" y="375" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">tests: yes or no</text>
+<polyline points="250,122 355,122" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(355 122) rotate(0)"/>
+<polyline points="250,172 355,172" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(355 172) rotate(0)"/>
+<polyline points="250,288 355,288" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(355 288) rotate(0)"/>
+<polyline points="250,362 355,362" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(355 362) rotate(0)"/>
+<polyline points="545,147 650,147" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(650 147) rotate(0)"/>
+<polyline points="545,270 650,270" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(650 270) rotate(0)"/>
+<polyline points="545,320 650,320" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(650 320) rotate(0)"/>
+<polyline points="545,370 650,370" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(650 370) rotate(0)"/>
+<rect x="355" y="74" width="190" height="316" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="450" y="237" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a"></text>
+<text x="450" y="194" font-size="16" font-weight="600" text-anchor="middle" fill="#26303a">The sound code</text>
+<text x="450" y="222" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">numbers in,</text>
+<text x="450" y="240.2" font-size="14" font-weight="400" text-anchor="middle" fill="#26303a">numbers out</text>
+<text x="450" y="270" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">no pins, no chips,</text>
+<text x="450" y="288.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">no files</text>
+</svg>

@@ -6,7 +6,7 @@
 
 DubVoxBox is my echo box for voice and melodica. The direct voice stays analog, and a copy goes to an ESP32 Audio Kit V2.2. This is a ready-made board with the processor and the *codec* (the chip that turns sound into numbers and back).
 
-The echo was much too quiet. To measure it, I loaded a test program that only delays the sound by a quarter of a second, so I could record the echo apart from the direct sound and compare them. At 1 kHz the echo was 35 [dB](glossary.md#db) below the direct sound, and by my calculation it should have been about 7 dB below.
+The echo was much too quiet. To measure it, I loaded a test program that only delays the sound by a quarter of a second, so I could record the echo apart from the direct sound and compare them. The setup is in [Letting AI hear the device](41-letting-ai-hear-the-device.md). At 1 kHz the echo was 35 [dB](glossary.md#db) below the direct sound, and by my calculation it should have been about 7 dB below.
 
 It was also uneven. Low tones were about 27 dB down and high tones about 38 dB, and the high tones are where you hear the consonants of a voice.
 

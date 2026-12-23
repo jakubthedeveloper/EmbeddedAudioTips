@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="ui-sans-serif, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">A fault got through. Which step to add? (general advice)</title>
+<desc id="description">Start from the fault and ask who could have found it. If a computer can check it, add a test. If somebody could see it by reading, add that one point to the reviewer&#x27;s list. If it shows only on the device or by ear, add it to the short test on the box. Later look back at the reviewer&#x27;s point and the box check: if one has found nothing useful for a long time, keep it only for risky changes. Tests stay, and so do checks that protect ears and speakers. General advice.</desc>
+<rect width="900" height="480" rx="12" fill="#f3f6f9"/>
+<text x="24" y="34" font-size="19" font-weight="600" text-anchor="start" fill="#26303a">A fault got through. Which step to add? (general advice)</text>
+<rect x="285" y="62" width="330" height="56" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="450" y="87" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">a fault got through</text>
+<text x="450" y="105" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">who could have found it?</text>
+<polyline points="450,118 450,150" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="155,150 745,150" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="155,150 155,176" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(155 176) rotate(90)"/>
+<rect x="45" y="177" width="220" height="84" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="155" y="208" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">a computer</text>
+<text x="155" y="226" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">it is a number or</text>
+<text x="155" y="244.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">a yes or no</text>
+<polyline points="155,262 155,294" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(155 294) rotate(90)"/>
+<rect x="45" y="295" width="220" height="62" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="155" y="323" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">add a test</text>
+<text x="155" y="341" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">it runs every time</text>
+<polyline points="450,150 450,176" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(450 176) rotate(90)"/>
+<rect x="340" y="177" width="220" height="84" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="450" y="208" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">a reader</text>
+<text x="450" y="226" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">it shows in</text>
+<text x="450" y="244.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">the code or the plan</text>
+<polyline points="450,262 450,294" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(450 294) rotate(90)"/>
+<rect x="340" y="295" width="220" height="62" rx="7" fill="#e9eef2" stroke="#738292" stroke-width="2"/>
+<text x="450" y="323" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">add one point</text>
+<text x="450" y="341" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">to the reviewer&#x27;s list</text>
+<polyline points="450,358 450,378" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="745,150 745,176" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(745 176) rotate(90)"/>
+<rect x="635" y="177" width="220" height="84" rx="7" fill="#ffffff" stroke="#26303a" stroke-width="2"/>
+<text x="745" y="208" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">only the device</text>
+<text x="745" y="226" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">power, wires, time,</text>
+<text x="745" y="244.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">or how it sounds</text>
+<polyline points="745,262 745,294" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(745 294) rotate(90)"/>
+<rect x="635" y="295" width="220" height="62" rx="7" fill="#e4f2fb" stroke="#3b8fc6" stroke-width="2"/>
+<text x="745" y="323" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">add it to the box test</text>
+<text x="745" y="341" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">short, the same each time</text>
+<polyline points="745,358 745,378" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="450,378 745,378" fill="none" stroke="#26303a" stroke-width="2"/>
+<polyline points="597,378 597,398" fill="none" stroke="#26303a" stroke-width="2"/>
+<path d="M0,0L-11,-5.5V5.5Z" fill="#26303a" transform="translate(597 398) rotate(90)"/>
+<text x="597" y="420" font-size="15" font-weight="600" text-anchor="middle" fill="#26303a">Later: has this step found anything useful?</text>
+<text x="597" y="441" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">If not for a long time, keep it only for risky changes.</text>
+<text x="597" y="459.2" font-size="14" font-weight="400" text-anchor="middle" fill="#5b6874">Tests stay, and so do checks that protect ears and speakers.</text>
+</svg>
