@@ -3,7 +3,9 @@
 # _layouts/ and assets/ hold the page template and the dark mode.
 
 title: Embedded Audio Tips
-description: Problems met while building audio devices on the ESP32 and other microcontrollers, and what finally worked.
+description: Hum, clicks, latency, stuttering, MIDI, drum pads and knobs. Problems I met while building audio devices on the ESP32, and what finally worked.
+# The home page has this after its title in Google.
+tagline: ESP32 audio problems and how I fixed them
 lang: en
 
 url: https://jakubthedeveloper.github.io
@@ -26,6 +28,202 @@ defaults:
         width: 1200
         height: 630
         alt: Embedded Audio Tips
+
+  # What Google shows for each page: the title in the words people search for,
+  # and a description of the page. The heading on the page itself stays as it is.
+  # They stand here because GitHub would show them as a table above the text.
+  - scope: { path: tips/01-hum-from-my-own-code.md }
+    values:
+      title: "Constant hum in ESP32 audio: the idle CPU was the cause"
+      description: "My ESP32 echo box hummed because the processor fell asleep between blocks of audio. How I found it, and how a short loop made the main tone 40 dB quieter."
+  - scope: { path: tips/02-what-is-that-hum.md }
+    values:
+      title: "How to find the source of an audio hum by its frequency"
+      description: "Is it 50 Hz, 100 Hz or higher? Record the hum, read its frequency and compare it with everything in your device that repeats, from the mains to your own code."
+  - scope: { path: tips/03-unplug-it-until-it-goes-quiet.md }
+    values:
+      title: "How to find where the noise in an audio circuit comes from"
+      description: "Remove one thing at a time until the hum stops. The order I used on my ESP32 box, and three tests that led me to a wrong conclusion."
+  - scope: { path: tips/04-clicks-at-the-edges.md }
+    values:
+      title: "Why audio samples click when they start or stop"
+      description: "A sound cut in the middle of a wave makes a click. How short fades at both ends, and a fade-out of the old sound on a retrigger, removed the clicks in my sampler."
+  - scope: { path: tips/05-noise-at-switch-on.md }
+    values:
+      title: "Noise at power-on: when to unmute an ESP32 audio codec"
+      description: "My ESP32 sampler hummed when I switched it on. Keep the output muted until a stream of silence is running, then open it, and start the speaker amplifier last."
+  - scope: { path: tips/06-ground-loop-with-the-mixer.md }
+    values:
+      title: "Ground loop noise with a mixer: isolate the power supply"
+      description: "Why a DIY audio device gets noisy when you connect it to a mixer, how to check that it is a ground loop, and how a small isolator in the power path opens it."
+  - scope: { path: tips/07-one-ground-point-not-the-box.md }
+    values:
+      title: "Star ground in a DIY audio box: should the case be grounded?"
+      description: "In my low-voltage sampler all ground wires meet at one point, but not at the metal box. Why noise from the screen got into the sound, and how to check your own box."
+  - scope: { path: tips/08-speaker-terminals-are-not-a-line-output.md }
+    values:
+      title: "Can I connect a speaker output to a mixer line input?"
+      description: "No, if the amplifier is bridge-tied, because neither speaker terminal is ground. How to make a line output from the headphone socket of an audio board instead."
+  - scope: { path: tips/09-where-did-my-volume-go.md }
+    values:
+      title: "Audio output too quiet? Find where the level is lost"
+      description: "Record the same test tone in two places and compare the levels. That is how I found 23 dB missing between the headphone socket and the output jack of my sampler."
+  - scope: { path: tips/10-keep-the-voice-analog.md }
+    values:
+      title: "Comb filtering from latency: why my dry signal stays analog"
+      description: "A digital copy of a voice that comes out 7.74 ms late makes some tones louder and others quieter. Why my echo box sends out only the echo and the reverb."
+  - scope: { path: tips/11-board-between-microphone-and-esp32.md }
+    values:
+      title: "Op-amp preamp between a microphone and an ESP32 (TL074)"
+      description: "One TL074 on a 9 V supply gives a virtual ground, gain, a mixer and a volume knob. What each part does, and how to check the board with a multimeter."
+  - scope: { path: tips/12-di-box-used-backwards.md }
+    values:
+      title: "Using a DI box in reverse as a microphone input"
+      description: "A passive DI box works backwards too, and makes a microphone signal about ten times bigger. Which cables you need, and what the input behind it must be like."
+  - scope: { path: tips/13-protecting-an-input.md }
+    values:
+      title: "How to protect an audio input: clamp diodes or a divider"
+      description: "Two Schottky diodes are fine for a drum pad, but they flatten a voice. How to choose the resistors of a voltage divider that keeps a codec input safe."
+  - scope: { path: tips/14-microphone-on-my-line-input.md }
+    values:
+      title: "ESP32 Audio Kit line input loses high tones: the cause"
+      description: "On the ESP32 Audio Kit V2.2 the line input shares a pin with a microphone. In my box removing one capacitor brought back 14 dB at 4 kHz. How to test yours."
+  - scope: { path: tips/15-clip-light-comparator-or-code.md }
+    values:
+      title: "Clip indicator LED: comparator circuit or code?"
+      description: "Should a comparator or the program light the overload LED? Why I chose code in my ESP32 echo box, how to set the level, and which distortion the light can't see."
+  - scope: { path: tips/16-analog-volume-knob.md }
+    values:
+      title: "Analog or digital volume control: which one is less noisy?"
+      description: "A potentiometer after the DAC turns its noise down together with the music, and a volume in the code turns down only the music. What each of them can't fix."
+  - scope: { path: tips/17-connecting-a-drum-pad.md }
+    values:
+      title: "How to connect a drum pad to an ESP32: the input circuit"
+      description: "Two resistors, two Schottky diodes and two capacitors between an electronic drum pad and a line input. What each part does, and how to test it with a 9 V battery."
+  - scope: { path: tips/18-hit-or-spike.md }
+    values:
+      title: "Drum pad false triggers: how to tell a hit from a spike"
+      description: "My drum synth played drums that nobody hit. Now it watches the signal for 3 ms and checks if it lasts, so short spikes stay silent and light hits still play."
+  - scope: { path: tips/19-from-a-hard-hit-to-an-expressive-sound.md }
+    values:
+      title: "Drum pad velocity: how to measure how hard a hit was"
+      description: "Measure a hit too early and a strong one counts as a soft one. How a 3 ms window finds the peak, and how velocity then sets the loudness and pitch of a drum."
+  - scope: { path: tips/20-knobs-that-stand-still.md }
+    values:
+      title: "Potentiometer value jumps? Smooth it with a dead zone"
+      description: "Why the reading of a knob changes when nobody touches it, and how a filter and a dead zone keep it still. When a jump is fine, and when the value should glide."
+  - scope: { path: tips/21-expression-pedal.md }
+    values:
+      title: "How to connect an expression pedal to an ESP32"
+      description: "One pull-up resistor reads an expression pedal and keeps the effect at full strength when nothing is plugged in. The jack wiring, the values and a bench test."
+  - scope: { path: tips/22-knobs-on-their-own-bus.md }
+    values:
+      title: "Can I2C knobs share a bus with an ESP32 audio codec?"
+      description: "One stuck I2C wire can leave the codec without its settings and the box without sound. Which pins of the ESP32 Audio Kit to use for a separate bus."
+  - scope: { path: tips/23-screen-without-flicker.md }
+    values:
+      title: "ESP32 TFT display flicker: draw without clearing the screen"
+      description: "Clearing the whole screen before each picture causes flicker. How to erase and draw one column at a time with TFT_eSPI, and keep a wave steady on the screen."
+  - scope: { path: tips/24-sixteen-keys-on-two-wires.md }
+    values:
+      title: "How to connect a 4x4 keypad to an ESP32 with two wires"
+      description: "An MCP23017 expander reads sixteen keys over I2C. How to scan the matrix, stop one press from playing twice, and see where ghost keys come from."
+  - scope: { path: tips/25-midi-in-without-a-shared-ground.md }
+    values:
+      title: "MIDI input circuit for an ESP32 with a 6N137 optocoupler"
+      description: "How a MIDI input works without a shared ground, how to wire the 6N137 to a 3.3 V pin, and how to test the circuit with a battery before you plug in a keyboard."
+  - scope: { path: tips/26-pin-already-taken.md }
+    values:
+      title: "Which ESP32 pins are free? Check before you solder"
+      description: "A pin on the header can still belong to a light, to memory or to your own code. Four places to look, and a test with a multimeter that shows if a pin is taken."
+  - scope: { path: tips/27-audio-deadline.md }
+    values:
+      title: "ESP32 audio too slow? Compiler flags and fast memory"
+      description: "My echo and reverb needed 174 % of the time for one block of audio. How -O2, link-time optimization and IRAM brought it down to 93 %, and how to time your code."
+  - scope: { path: tips/28-memory-for-echo-and-reverb.md }
+    values:
+      title: "PSRAM or internal RAM for delay and reverb on an ESP32?"
+      description: "A delay line works well in slow PSRAM, and a reverb needs the fast memory inside. How to choose, how to ask for each one, and how to check where a buffer landed."
+  - scope: { path: tips/29-two-cores.md }
+    values:
+      title: "ESP32 dual core audio: sound on one core, knobs on the other"
+      description: "Reading knobs can make gaps in the sound. When to give the audio a core of its own on the ESP32, and how to pass the values without making it wait."
+  - scope: { path: tips/30-stuttering-when-sounds-overlap.md }
+    values:
+      title: "ESP32 I2S audio stutters when several sounds play at once"
+      description: "My sampler sent every sample to I2S in a separate call, and broke up with more sounds. Now it sends blocks of 128 samples, and the stutter is gone."
+  - scope: { path: tips/31-many-sounds-one-output.md }
+    values:
+      title: "How to mix several sounds without clipping: use a limiter"
+      description: "Dividing the mix by the number of sounds makes a drum loop quieter with every hit. How a limiter that looks 1.45 ms ahead keeps the loop at its own level."
+  - scope: { path: tips/32-knob-without-zipper-noise.md }
+    values:
+      title: "Zipper noise: how to smooth a knob in audio code"
+      description: "Why the sound rasps while you turn a knob, and how to let the value glide on every sample. About 50 ms hides the steps and still follows your hand."
+  - scope: { path: tips/33-delay-time-like-a-tape-machine.md }
+    values:
+      title: "Tape delay in code: pitch bend when the delay time changes"
+      description: "Changing a delay time at once makes a click. How to glide the speed of a virtual tape so that the repeats bend in pitch, and why the old tail stays out of tune."
+  - scope: { path: tips/34-when-silence-costs-more.md }
+    values:
+      title: "Denormal numbers: why a reverb tail slows the processor"
+      description: "A fading echo gets stuck at tiny numbers that some processors handle slowly, 15 to 17 times more work in a test on a computer. How to round them to zero."
+  - scope: { path: tips/35-how-late-is-my-echo.md }
+    values:
+      title: "ESP32 audio latency: how to measure it and keep it constant"
+      description: "My ESP32 echo box is 7.74 ms late from input to output. Where the time goes, how to measure the latency of your own box, and how to make it the same every time."
+  - scope: { path: tips/36-oscillator-from-an-led-timer.md }
+    values:
+      title: "ESP32 LEDC square wave oscillator: how to play in tune"
+      description: "Whole hertz put low notes up to 31 cents off. How to set the divider of the LEDC timer directly and get every piano key within 0.7 cents (calculated)."
+  - scope: { path: tips/37-long-samples-from-a-slow-card.md }
+    values:
+      title: "Playing long WAV files from an SD card on an ESP32"
+      description: "Why long samples start late or stutter when they are read from a card, and how a start kept in memory and a reader on the other core let the music go on."
+  - scope: { path: tips/38-sd-card-that-lied.md }
+    values:
+      title: "ESP32 SD card starts, but reading files fails"
+      description: "An SD card can start at 20 MHz without an error and then fail when you read it. How to test a speed before you trust it, and fall back to 10 or 4 MHz."
+  - scope: { path: tips/39-one-stray-letter.md }
+    values:
+      title: "Random character on ESP32 serial RX muted my echo"
+      description: "One stray letter on the serial input, probably noise, was enough to switch the echo off. Why commands should be whole lines, and what a pull-up does."
+  - scope: { path: tips/40-bug-that-hides-on-usb.md }
+    values:
+      title: "ESP32 bug disappears when USB is connected: how to find it"
+      description: "A USB cable changes the power and the ground and can restart the program. How to show the failed step on the device itself, and how to save a preset safely."
+  - scope: { path: tips/41-letting-ai-hear-the-device.md }
+    values:
+      title: "How to let an AI agent test an audio device"
+      description: "A script plays a test sound into my ESP32 echo box through a USB mixer, records it and turns it into numbers for AI. The setup, and how to check the numbers."
+  - scope: { path: tips/42-who-turns-the-knob.md }
+    values:
+      title: "Building ESP32 hardware with AI: who does what"
+      description: "AI can write code and measure, but it can't solder, turn a knob or judge an echo. How to do one hardware test in turns with an AI assistant."
+  - scope: { path: tips/43-listen-before-you-flash.md }
+    values:
+      title: "How to test ESP32 audio code on a computer"
+      description: "Keep pins and chips out of the sound code, and it runs on a computer and saves a WAV file you can hear. What you can test this way, and what needs the board."
+  - scope: { path: tips/44-measured-calculated-or-guessed.md }
+    values:
+      title: "How to stop an AI coding assistant from building on guesses"
+      description: "Keep a file of facts with a source next to every number: measured, calculated or guessed. How it works in my ESP32 project, and how to correct it."
+  - scope: { path: tips/45-how-much-process-for-an-ai-team.md }
+    values:
+      title: "AI agents for embedded code: how much review is enough?"
+      description: "What tests, AI reviewers and the real device each found in my ESP32 audio project, and how to choose the steps by what can go wrong."
+  - scope: { path: tips/46-drum-machine-and-car-engine.md }
+    values:
+      title: "MIDI clock from a car engine with an ESP32 and ELM327"
+      description: "An ESP32 reads the engine speed of a parked car over Bluetooth and sends a steady MIDI clock to a drum machine. The wiring, the code and a test without a car."
+  - scope: { path: tips/47-chip-setting-that-added-noise.md }
+    values:
+      title: "ES8388 codec noise: one register made my sampler noisy"
+      description: "Switching off the recording half of the ES8388 added noise to the output. How to find such a setting, and how to compare two values of a codec register."
+  - scope: { path: tips/glossary.md }
+    values:
+      title: "Audio electronics glossary: dBFS, line level, I2C, MIDI"
+      description: "Short explanations of the words you meet when you build audio devices with a microcontroller, with links to the pages that show them at work."
 
 plugins:
   - jekyll-seo-tag

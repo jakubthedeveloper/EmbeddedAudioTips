@@ -27,7 +27,7 @@
       <button type="button" id="theme-toggle" class="theme-toggle" hidden></button>
 
       {% if site.title and site.title != page.title %}
-      <h1><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></h1>
+      <p class="site-title"><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></p>
       {% endif %}
 
       {{ content }}

@@ -13,6 +13,9 @@
   cursor: pointer;
 }
 
+/* The name of the website above a page. Not a heading, because the page has its own. */
+.site-title { font-size: 20px; font-weight: 600; }
+
 @media print {
   .theme-toggle { display: none; }
 }
