@@ -165,4 +165,4 @@ If you found the setting that made your box noisy, you can [buy me a coffee](htt
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/47-chip-setting-that-added-noise.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/47-chip-setting-that-added-noise.html>

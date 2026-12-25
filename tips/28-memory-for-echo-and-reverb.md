@@ -162,4 +162,4 @@ If you now know where your echo and your reverb should live, you can [buy me a c
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/28-memory-for-echo-and-reverb.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/28-memory-for-echo-and-reverb.html>

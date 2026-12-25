@@ -191,4 +191,4 @@ If your keypad plays the right notes now, you can [buy me a coffee](https://www.
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/24-sixteen-keys-on-two-wires.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/24-sixteen-keys-on-two-wires.html>

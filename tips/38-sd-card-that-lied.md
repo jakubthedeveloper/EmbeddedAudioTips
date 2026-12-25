@@ -244,4 +244,4 @@ If all your sounds are back in the list and stay there, you can [buy me a coffee
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/38-sd-card-that-lied.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/38-sd-card-that-lied.html>

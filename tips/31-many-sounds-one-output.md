@@ -205,4 +205,4 @@ If your drum loop now stays as loud as it was when other sounds join in, you can
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/31-many-sounds-one-output.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/31-many-sounds-one-output.html>

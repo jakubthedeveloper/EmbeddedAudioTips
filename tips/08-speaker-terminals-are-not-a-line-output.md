@@ -102,4 +102,4 @@ If this page kept your speaker terminals away from a mixer, you can [buy me a co
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/08-speaker-terminals-are-not-a-line-output.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/08-speaker-terminals-are-not-a-line-output.html>

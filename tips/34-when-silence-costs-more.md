@@ -206,4 +206,4 @@ If your echoes now fade to a real zero, you can [buy me a coffee](https://www.bu
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/34-when-silence-costs-more.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/34-when-silence-costs-more.html>

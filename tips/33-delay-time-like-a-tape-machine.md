@@ -228,4 +228,4 @@ If your echo now bends instead of clicking, you can [buy me a coffee](https://ww
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/33-delay-time-like-a-tape-machine.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/33-delay-time-like-a-tape-machine.html>

@@ -154,4 +154,4 @@ If you and your AI now know who turns the knob, you can [buy me a coffee](https:
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/42-who-turns-the-knob.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/42-who-turns-the-knob.html>

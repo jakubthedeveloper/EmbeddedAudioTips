@@ -141,4 +141,4 @@ If this page helped you decide how many reviewers you need, you can [buy me a co
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/45-how-much-process-for-an-ai-team.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/45-how-much-process-for-an-ai-team.html>

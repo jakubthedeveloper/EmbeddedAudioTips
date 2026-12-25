@@ -239,4 +239,4 @@ If your ESP32 now plays its low notes in tune, you can [buy me a coffee](https:/
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/36-oscillator-from-an-led-timer.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/36-oscillator-from-an-led-timer.html>

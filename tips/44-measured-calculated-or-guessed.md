@@ -139,4 +139,4 @@ If you now know which of your numbers to trust, you can [buy me a coffee](https:
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/44-measured-calculated-or-guessed.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/44-measured-calculated-or-guessed.html>

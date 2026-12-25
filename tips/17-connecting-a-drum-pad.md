@@ -140,4 +140,4 @@ If your drum pad plays now, you can [buy me a coffee](https://www.buymeacoffee.c
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/17-connecting-a-drum-pad.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/17-connecting-a-drum-pad.html>

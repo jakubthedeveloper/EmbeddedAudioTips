@@ -129,4 +129,4 @@ If your pad no longer plays drums that nobody hit, you can [buy me a coffee](htt
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/18-hit-or-spike.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/18-hit-or-spike.html>

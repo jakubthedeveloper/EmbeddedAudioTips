@@ -125,4 +125,4 @@ If your DI box works backwards now, you can [buy me a coffee](https://www.buymea
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/12-di-box-used-backwards.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/12-di-box-used-backwards.html>

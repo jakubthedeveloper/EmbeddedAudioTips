@@ -137,4 +137,4 @@ If you found the part that hums, you can [buy me a coffee](https://www.buymeacof
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/03-unplug-it-until-it-goes-quiet.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/03-unplug-it-until-it-goes-quiet.html>

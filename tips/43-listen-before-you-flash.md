@@ -285,4 +285,4 @@ If you heard your program before the board did, you can [buy me a coffee](https:
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/43-listen-before-you-flash.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/43-listen-before-you-flash.html>

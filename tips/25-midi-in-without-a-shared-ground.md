@@ -162,4 +162,4 @@ If the notes from your keyboard reach your box now, you can [buy me a coffee](ht
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/25-midi-in-without-a-shared-ground.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/25-midi-in-without-a-shared-ground.html>

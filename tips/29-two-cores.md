@@ -195,4 +195,4 @@ If your knobs no longer get in the way of your sound, you can [buy me a coffee](
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/29-two-cores.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/29-two-cores.html>

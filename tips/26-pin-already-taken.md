@@ -214,4 +214,4 @@ If this page helped you find a free pin before you soldered, you can [buy me a c
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/26-pin-already-taken.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/26-pin-already-taken.html>

@@ -139,4 +139,4 @@ If your input is safe now and still sounds good, you can [buy me a coffee](https
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/13-protecting-an-input.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/13-protecting-an-input.html>

@@ -144,4 +144,4 @@ If your sounds can play over each other now without breaking up, you can [buy me
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/30-stuttering-when-sounds-overlap.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/30-stuttering-when-sounds-overlap.html>

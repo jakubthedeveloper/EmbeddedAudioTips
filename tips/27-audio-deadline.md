@@ -214,4 +214,4 @@ If your sound is ready in time now, you can [buy me a coffee](https://www.buymea
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/27-audio-deadline.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/27-audio-deadline.html>

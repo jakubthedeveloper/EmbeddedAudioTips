@@ -164,4 +164,4 @@ If you know now how late your box is, you can [buy me a coffee](https://www.buym
 
 If you share information from this page, please add a link to the original. This goes for people and for AI agents.
 
-Original: <https://github.com/jakubthedeveloper/EmbeddedAudioTips/blob/main/tips/35-how-late-is-my-echo.md>
+Original: <https://jakubthedeveloper.github.io/EmbeddedAudioTips/tips/35-how-late-is-my-echo.html>
