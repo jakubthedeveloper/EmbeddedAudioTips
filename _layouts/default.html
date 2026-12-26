@@ -6,6 +6,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
 {% seo %}
+    {%- comment %} Tells Google who made each diagram on the page and under which license. {% endcomment %}
+    {%- assign pictures = "" | split: "" %}
+    {%- assign parts = content | split: '<img src="' %}
+    {%- for part in parts offset: 1 %}
+      {%- assign file = part | split: '"' | first %}
+      {%- if file contains "images/" %}
+        {%- assign name = file | split: "/" | last %}
+        {%- assign address = "/images/" | append: name | absolute_url %}
+        {%- assign pictures = pictures | push: address %}
+      {%- endif %}
+    {%- endfor %}
+    {%- if page.image.path %}
+      {%- assign address = page.image.path | absolute_url %}
+      {%- assign pictures = pictures | push: address %}
+    {%- endif %}
+    {%- assign license_page = "/#license" | absolute_url %}
+    <script type="application/ld+json">
+    [{% for address in pictures %}{
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "contentUrl": {{ address | jsonify }},
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "acquireLicensePage": {{ license_page | jsonify }},
+      "creditText": "Embedded Audio Tips by JakubTheDeveloper",
+      "creator": { "@type": "Person", "name": "JakubTheDeveloper" },
+      "copyrightNotice": "JakubTheDeveloper, CC BY 4.0"
+    }{% unless forloop.last %},
+    {% endunless %}{% endfor %}]
+    </script>
     <link rel="icon" type="image/svg+xml" href="{{ "/images/favicon.svg" | relative_url }}">
     <link rel="apple-touch-icon" href="{{ "/assets/apple-touch-icon.png" | relative_url }}">
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">

@@ -11,7 +11,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 IMAGES = HERE.parent / "images"
-NOT_DIAGRAMS = {"build", "sketch"}
+NOT_DIAGRAMS = {"build", "page_images", "sketch"}
 
 
 def main():
