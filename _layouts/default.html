@@ -61,6 +61,13 @@
 
       {{ content }}
 
+      {% if page.path contains "tips/" %}
+      <footer class="signature">
+        {% if page.path contains "glossary" %}Compiled by{% else %}Experiments conducted by{% endif %}
+        <span class="signature-name">Jakub Krysakowski</span>
+      </footer>
+      {% endif %}
+
       <button type="button" id="consent-settings" class="consent-settings" hidden>Cookie settings</button>
     </div>
     <div id="consent" class="consent markdown-body" role="region" aria-label="Cookies" hidden>

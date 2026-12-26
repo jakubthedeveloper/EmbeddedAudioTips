@@ -16,6 +16,18 @@
 /* The name of the website above a page. Not a heading, because the page has its own. */
 .site-title { font-size: 20px; font-weight: 600; }
 
+/* Who did the experiments, at the end of a page, like in a scientific paper. */
+.signature {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid #cfd8e0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  text-align: right;
+}
+.signature-name { font-style: normal; font-variant: small-caps; letter-spacing: 0.04em; white-space: nowrap; }
+[data-theme="dark"] .signature { border-top-color: #30363d; }
+
 @media print {
   .theme-toggle { display: none; }
 }
